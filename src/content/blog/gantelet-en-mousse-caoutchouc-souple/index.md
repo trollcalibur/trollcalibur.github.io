@@ -31,7 +31,7 @@ Voici une liste, plus ou moins exhaustive, du matériel utilisé :
 -   Un gant noir
     Ce n’est pas un gant simple qui arrive jusqu’au poignet, mais la version tenue de soirée. J’ai déniché le mien pendant le moment le plus propice, quelques jours avant le Réveillon. Il doit être possible d’en trouver toute l’année dans les friperies, chez Emmaüs, etc…
 -   De la mousse souple
-    Elle est vendue sous l’appellation « caoutchouc souple » dans le magasin où je l’ai achetée (rayon Loisirs Créatifs du Bricomarché du coin). D’après un sujet du forum de l’époque, ce produit est connu également sous le nom de « créamousse » ou « plastimousse ». Il s’agit tout bêtement de plastazote de faible épaisseur (3 mm) et de faible densité.
+    Elle est vendue sous l’appellation « caoutchouc souple » dans le magasin où je l’ai achetée (rayon Loisirs Créatifs du Bricomarché du coin). D’après cette discussion, ce produit est connu également sous le nom de « créamousse » ou « plastimousse ». Il s’agit tout bêtement de plastazote de faible épaisseur (3 mm) et de faible densité.
 -   De la colle néoprène, en gel de préférence
 -   Une paire de ciseaux. Pour la découpe des pièces c’est l’idéal. Le cutter n’est nullement nécessaire.
 -   Papier, crayon, règle, imprimante – pour toute l’étape de la confection du patron.
