@@ -1,20 +1,32 @@
 ---
+import { Image } from 'astro:assets';
+import logo from '../assets/logo.png';
 import { SITE_TAGLINE, SITE_TITLE } from '../consts';
 
 const year = new Date().getFullYear();
 ---
 
 <footer>
-	{SITE_TITLE} — {SITE_TAGLINE}<br />
-	2003 – {year} · <a href="/rss.xml">Flux RSS</a> · <a href="https://cloud.umami.is/share/JpdxoY6FWH4Ud4ty" target="_blank" rel="noopener">Statistiques de visite</a>
+	<Image src={logo} alt="" width={56} height={56} />
+	<p>
+		{SITE_TITLE} — {SITE_TAGLINE}<br />
+		2003 – {year} · <a href="/rss.xml">Flux RSS</a> · <a href="https://cloud.umami.is/share/JpdxoY6FWH4Ud4ty" target="_blank" rel="noopener">Statistiques de visite</a>
+	</p>
 </footer>
 <style>
 	footer {
-		padding: 2em 1em 4em 1em;
-		background: #000;
-		border-top: 3px solid var(--accent);
-		color: rgb(var(--gray));
+		padding: 2.5em 1em;
+		background: #080707;
+		border-top: 1px solid var(--bordure);
+		color: var(--gris-texte);
 		text-align: center;
 		font-size: 0.9em;
+	}
+	footer img {
+		opacity: 0.8;
+		border-radius: 0;
+	}
+	footer p {
+		margin: 0.5em 0 0 0;
 	}
 </style>

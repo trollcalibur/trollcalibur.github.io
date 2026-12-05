@@ -7,11 +7,11 @@ import HeaderLink from './HeaderLink.astro';
 
 <header>
 	<nav>
-		<a href="/" class="brand">
-			<Image src={logo} alt="" width={48} height={48} />
+		<a href="/" class="marque">
+			<Image src={logo} alt="" width={44} height={44} loading="eager" />
 			<span>{SITE_TITLE}</span>
 		</a>
-		<div class="internal-links">
+		<div class="liens">
 			<HeaderLink href="/">Accueil</HeaderLink>
 			<HeaderLink href="/blog">Articles</HeaderLink>
 			<HeaderLink href="/forum">Archives du forum</HeaderLink>
@@ -22,36 +22,78 @@ import HeaderLink from './HeaderLink.astro';
 </header>
 <style>
 	header {
-		margin: 0;
-		padding: 0 1em;
-		background: #000;
-		border-bottom: 3px solid var(--accent);
+		position: sticky;
+		top: 0;
+		z-index: 10;
+		background: rgba(13, 12, 11, 0.92);
+		backdrop-filter: blur(6px);
+		border-bottom: 1px solid var(--bordure);
 	}
 	nav {
+		max-width: var(--largeur);
+		margin: 0 auto;
+		padding: 0.4em 1em;
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
 		flex-wrap: wrap;
+		gap: 0.3em 1.5em;
 	}
-	nav a {
-		padding: 1em 0.5em;
-		color: rgb(var(--gray-light));
-		border-bottom: 4px solid transparent;
+	.marque {
+		display: flex;
+		align-items: center;
+		gap: 0.6em;
+		margin-right: auto;
+		text-decoration: none;
+		font: 800 1.3em var(--font-titre);
+		letter-spacing: 0.04em;
+		color: var(--vert);
+	}
+	.marque img {
+		border-radius: 0;
+	}
+	.liens {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 1.4em;
+	}
+	.liens :global(a) {
+		position: relative;
+		padding: 0.3em 0;
+		color: var(--texte);
+		font-weight: 500;
 		text-decoration: none;
 	}
-	nav a.active {
-		border-bottom-color: var(--accent);
+	.liens :global(a::after) {
+		content: '';
+		position: absolute;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		height: 2px;
+		background: var(--orange);
+		transform: scaleX(0);
+		transition: transform 0.2s;
 	}
-	.brand {
-		display: flex;
-		align-items: center;
-		gap: 0.5em;
-		padding: 0.4em 0;
-		font-weight: 700;
-		font-size: 1.1em;
-		text-transform: uppercase;
-		letter-spacing: 0.05em;
-		color: var(--accent);
-		border-bottom: none;
+	.liens :global(a:hover::after),
+	.liens :global(a.active::after) {
+		transform: scaleX(1);
+	}
+	.liens :global(a.active) {
+		font-weight: 500;
+		text-decoration: none;
+		color: #fff;
+	}
+	@media (max-width: 720px) {
+		nav {
+			justify-content: center;
+		}
+		.marque {
+			margin-right: 0;
+		}
+		.liens {
+			justify-content: center;
+			font-size: 0.9em;
+			gap: 0 1em;
+		}
 	}
 </style>

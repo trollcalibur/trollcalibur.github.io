@@ -31,7 +31,9 @@ const { title, description, image = FallbackImage } = Astro.props;
 />
 <meta name="generator" content={Astro.generator} />
 
-<Font cssVariable="--font-atkinson" preload />
+<Font cssVariable="--font-titre" preload />
+<Font cssVariable="--font-texte" preload />
+<Font cssVariable="--font-lecture" />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />

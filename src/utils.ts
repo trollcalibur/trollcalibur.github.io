@@ -1,3 +1,53 @@
+import type { ImageMetadata } from 'astro';
+
 // Titre affiché. Point unique pour signaler un jour les contenus mis en avant (featured) :
 // pour l'instant, aucun symbole (décision de Golum du 05/12/2026).
 export const displayTitle = (data: { title: string; featured?: boolean }) => data.title;
+
+// Vignette d'un article : son heroImage s'il en a une, sinon la première image citée dans le texte
+// (format Markdown « ![…](./images/fichier.jpg) »). Les articles sans image n'ont pas de vignette.
+const imagesArticles = import.meta.glob<{ default: ImageMetadata }>(
+	'./content/blog/*/images/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp}',
+	{ eager: true },
+);
+
+export const vignette = (post: {
+	id: string;
+	body?: string;
+	data: { heroImage?: ImageMetadata };
+}): ImageMetadata | undefined => {
+	if (post.data.heroImage) return post.data.heroImage;
+	const trouve = post.body?.match(/!\[[^\]]*\]\(<?\.\/images\/([^)>\s]+)/);
+	if (!trouve) return undefined;
+	let fichier = trouve[1];
+	try {
+		fichier = decodeURI(fichier);
+	} catch {}
+	return imagesArticles[`./content/blog/${post.id}/images/${fichier}`]?.default;
+};
+
+// Pagination de la liste des articles : page 1 sur /blog/, les suivantes sur /blog/page/N/
+export const ARTICLES_PAR_PAGE = 24;
+
+const urlPage = (n: number) => (n === 1 ? '/blog/' : `/blog/page/${n}/`);
+
+export const paginer = <T>(elements: T[], numero: number, parPage: number) => {
+	const nbPages = Math.max(Math.ceil(elements.length / parPage), 1);
+	const debut = (numero - 1) * parPage;
+	return {
+		data: elements.slice(debut, debut + parPage),
+		start: debut,
+		end: Math.min(debut + parPage, elements.length) - 1,
+		size: parPage,
+		total: elements.length,
+		currentPage: numero,
+		lastPage: nbPages,
+		url: {
+			current: urlPage(numero),
+			prev: numero > 1 ? urlPage(numero - 1) : undefined,
+			next: numero < nbPages ? urlPage(numero + 1) : undefined,
+			first: urlPage(1),
+			last: urlPage(nbPages),
+		},
+	};
+};

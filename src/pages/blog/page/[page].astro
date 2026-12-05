@@ -1,0 +1,20 @@
+---
+// Pages 2 et suivantes de la liste des articles
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import ListeArticles from '../../../components/ListeArticles.astro';
+import { ARTICLES_PAR_PAGE, paginer } from '../../../utils';
+
+export const getStaticPaths = (async () => {
+	const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+	const nbPages = Math.ceil(posts.length / ARTICLES_PAR_PAGE);
+	return Array.from({ length: Math.max(nbPages - 1, 0) }, (_, i) => ({
+		params: { page: String(i + 2) },
+		props: { page: paginer(posts, i + 2, ARTICLES_PAR_PAGE) },
+	}));
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<ListeArticles page={page} />

@@ -38,8 +38,10 @@ const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.l
 				align-items: center;
 				justify-content: center;
 				height: 260px;
-				background: #1a1a1a;
-				border-radius: 8px;
+				background: radial-gradient(circle, rgba(242, 122, 71, 0.15), var(--pierre) 70%);
+				border: 1px solid var(--bordure);
+				border-radius: 6px;
+				transition: 0.2s;
 				overflow: hidden;
 				color: rgb(var(--gray));
 				font-size: 3em;
@@ -51,11 +53,15 @@ const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.l
 			}
 			.title {
 				margin: 0.5em 0 0 0;
-				font-size: 1em;
+				font-size: 1.15em;
 				color: rgb(var(--black));
 			}
 			li a:hover .title {
-				color: var(--link);
+				color: var(--vert-clair);
+			}
+			li a:hover .cover {
+				border-color: var(--orange);
+				box-shadow: var(--box-shadow);
 			}
 			.meta {
 				margin: 0;
@@ -67,7 +73,7 @@ const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.l
 	<body>
 		<Header />
 		<main>
-			<h1>Médiathèque</h1>
+			<div class="titre-section"><h1>Médiathèque</h1></div>
 			<p>
 				Les livres et DVD qui ont nourri nos fabrications, avec l'avis qu'en donnait la communauté.
 				Pas de lien marchand : l'ISBN suffit pour les retrouver chez votre libraire ou en

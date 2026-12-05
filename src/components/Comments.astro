@@ -41,7 +41,7 @@ const comments = files[`../content/${collection}/${slug}/comments.json`]?.defaul
 <style>
 	.comments {
 		margin-top: 3em;
-		border-top: 1px solid #333;
+		border-top: 1px solid var(--bordure);
 		padding-top: 1em;
 	}
 	.comments h2 {
@@ -50,12 +50,14 @@ const comments = files[`../content/${collection}/${slug}/comments.json`]?.defaul
 	.comment {
 		margin: 1.5em 0;
 		padding: 0.5em 1em;
-		background: #1a1a1a;
-		border-left: 3px solid var(--accent-dark);
+		background: var(--pierre-2);
+		border-left: 3px solid var(--vert-sombre);
+		border-radius: 0 6px 6px 0;
 		font-size: 0.9em;
 	}
 	.meta {
 		margin: 0 0 0.5em 0;
-		color: rgb(var(--gray));
+		font-family: var(--font-texte);
+		color: var(--gris-texte);
 	}
 </style>

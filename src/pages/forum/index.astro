@@ -25,24 +25,38 @@ const replyCount = (id: string) => replies[`../../content/forum/${id}/comments.j
 			ul {
 				list-style: none;
 				padding: 0;
-			}
-			li {
-				margin: 0 0 1.2em 0;
+				margin: 1.5em 0 0 0;
+				display: grid;
+				gap: 0.8em;
 			}
 			li a {
+				display: block;
+				padding: 0.9em 1.3em;
+				background: var(--pierre);
+				border: 1px solid var(--bordure);
+				border-left: 3px solid var(--vert);
+				border-radius: 6px;
 				text-decoration: none;
+				transition: 0.2s;
+			}
+			li a:hover {
+				border-color: var(--orange);
+				border-left-color: var(--orange);
+				box-shadow: var(--box-shadow);
 			}
 			.title {
 				margin: 0;
-				font-size: 1.2em;
-				color: rgb(var(--black));
+				font-size: 1.3em;
 			}
 			li a:hover .title {
-				color: var(--link);
+				color: var(--vert-clair);
 			}
 			.meta {
 				margin: 0;
-				color: rgb(var(--gray));
+				color: var(--gris-texte);
+				font-size: 0.85em;
+			}
+			.meta .pastille {
 				font-size: 0.85em;
 			}
 		</style>
@@ -50,7 +64,7 @@ const replyCount = (id: string) => replies[`../../content/forum/${id}/comments.j
 	<body>
 		<Header />
 		<main>
-			<h1>Archives du forum</h1>
+			<div class="titre-section"><h1>Archives du forum</h1></div>
 			<p>
 				Le forum, c'était le creuset de Trollcalibur : des discussions spontanées, parfois
 				enflammées, souvent passionnantes. Voici une sélection des meilleurs fils, avec leurs
@@ -63,7 +77,7 @@ const replyCount = (id: string) => replies[`../../content/forum/${id}/comments.j
 						<a href={`/forum/${t.id}/`}>
 							<h2 class="title">{displayTitle(t.data)}</h2>
 							<p class="meta">
-								{t.data.category && <>{t.data.category} · </>}
+								{t.data.category && <><span class="pastille">{t.data.category}</span> · </>}
 								<FormattedDate date={t.data.pubDate} /> · par {t.data.author} · {replyCount(t.id)} réponse(s)
 							</p>
 						</a>

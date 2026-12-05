@@ -1,41 +1,67 @@
 /*
-  The CSS in this style tag is based off of Bear Blog's default CSS.
-  https://github.com/HermanMartinus/bearblog/blob/297026a877bc2ab2b3bdfbd6b9f7961c350917dd/templates/styles/blog/default.css
-  License MIT: https://github.com/HermanMartinus/bearblog/blob/master/LICENSE.md
+  Thème « La Forge » : fond sombre et chaleureux, lueur orange reprise du disque du logo.
+  Couleurs de l'ancien site Trollcalibur : fond noir, vert #62b131, liens orange #f27a47.
  */
 
 :root {
-	/* Couleurs de l'ancien site Trollcalibur : fond noir, accents verts, liens orange */
-	--accent: #62b131;
-	--accent-dark: #3f7a1c;
-	--link: #f27a47;
-	--black: 98, 177, 49; /* titres en vert */
-	--gray: 150, 150, 150;
-	--gray-light: 221, 221, 221;
-	--gray-dark: 221, 221, 221; /* texte courant clair */
-	--gray-gradient: #1c1c1c, #111;
 	color-scheme: dark;
-	--box-shadow:
-		0 2px 6px rgba(var(--gray), 25%), 0 8px 24px rgba(var(--gray), 33%),
-		0 16px 32px rgba(var(--gray), 33%);
+
+	/* Palette */
+	--vert: #62b131;
+	--vert-clair: #8fdc5a;
+	--vert-sombre: #3f7a1c;
+	--orange: #f27a47;
+	--orange-brule: #d54a05;
+	--fond: #0d0c0b;
+	--pierre: #1a1816;
+	--pierre-2: #24211e;
+	--bordure: #2c2925;
+	--texte: #e4ddd2;
+	--gris-texte: #9a9188;
+
+	/* Anciens noms, conservés pour les composants existants */
+	--accent: var(--vert);
+	--accent-dark: var(--vert-sombre);
+	--link: var(--orange);
+	--black: 98, 177, 49; /* titres en vert */
+	--gray: 154, 145, 136;
+	--gray-light: 60, 55, 50; /* filets */
+	--gray-dark: 228, 221, 210; /* texte courant clair */
+	--box-shadow: 0 0 0 1px var(--orange), 0 12px 30px rgba(242, 122, 71, 0.15);
+
+	--largeur: 1100px;
+	--largeur-lecture: 760px;
+}
+
+* {
+	box-sizing: border-box;
 }
 body {
-	font-family: var(--font-atkinson);
+	font-family: var(--font-texte);
 	margin: 0;
 	padding: 0;
 	text-align: left;
-	background: #111;
+	background-color: var(--fond);
+	/* Lueur de forge en haut de page + léger grain */
+	background-image:
+		radial-gradient(ellipse at 50% -10%, rgba(242, 122, 71, 0.16), transparent 55%),
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+	background-repeat: no-repeat, repeat;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
-	color: rgb(var(--gray-dark));
-	font-size: 20px;
+	color: var(--texte);
+	font-size: 19px;
 	line-height: 1.7;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
 }
 main {
-	width: 720px;
+	width: var(--largeur-lecture);
 	max-width: calc(100% - 2em);
-	margin: auto;
+	margin: 0 auto;
 	padding: 3em 1em;
+	flex: 1;
 }
 h1,
 h2,
@@ -44,39 +70,40 @@ h4,
 h5,
 h6 {
 	margin: 0 0 0.5rem 0;
-	color: rgb(var(--black));
-	line-height: 1.2;
+	font-family: var(--font-titre);
+	font-weight: 700;
+	color: var(--vert);
+	line-height: 1.15;
 }
 h1 {
-	font-size: 3.052em;
+	font-size: 2.8em;
 }
 h2 {
-	font-size: 2.441em;
+	font-size: 1.8em;
 }
 h3 {
-	font-size: 1.953em;
+	font-size: 1.45em;
 }
 h4 {
-	font-size: 1.563em;
+	font-size: 1.25em;
 }
 h5 {
-	font-size: 1.25em;
+	font-size: 1.1em;
 }
 strong,
 b {
 	font-weight: 700;
 }
 a {
-	color: var(--link);
+	color: var(--orange);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
 }
 a:hover {
-	color: var(--accent);
+	color: var(--vert);
 }
 p {
-	margin-bottom: 1em;
-}
-.prose p {
-	margin-bottom: 2em;
+	margin: 0 0 1em 0;
 }
 textarea {
 	width: 100%;
@@ -87,40 +114,86 @@ input {
 }
 table {
 	width: 100%;
+	border-collapse: collapse;
+}
+th,
+td {
+	padding: 0.3em 0.6em;
+	border-bottom: 1px solid var(--bordure);
 }
 img {
 	max-width: 100%;
 	height: auto;
-	border-radius: 8px;
+	border-radius: 6px;
 }
 code {
 	padding: 2px 5px;
-	background-color: #2a2a2a;
-	border-radius: 2px;
+	background-color: var(--pierre-2);
+	border-radius: 3px;
 }
 pre {
 	padding: 1.5em;
-	border-radius: 8px;
+	border-radius: 6px;
 }
 pre > code {
 	all: unset;
 }
 blockquote {
-	border-left: 4px solid var(--accent);
-	padding: 0 0 0 20px;
-	margin: 0;
-	font-size: 1.333em;
+	border-left: 3px solid var(--vert);
+	padding: 0.2em 0 0.2em 1.2em;
+	margin: 1em 0;
+	color: var(--texte);
+	font-style: italic;
 }
 hr {
 	border: none;
-	border-top: 1px solid #333;
+	border-top: 1px solid var(--bordure);
 }
+
+/* Titre de section avec filet orange qui s'estompe */
+.titre-section {
+	display: flex;
+	align-items: center;
+	gap: 1em;
+	margin: 0 0 1.2em 0;
+}
+.titre-section::after {
+	content: '';
+	flex: 1;
+	height: 1px;
+	background: linear-gradient(90deg, var(--orange), transparent);
+}
+.titre-section h1,
+.titre-section h2 {
+	margin: 0;
+}
+
+/* Pastille de rubrique (petites capitales orange) */
+.pastille {
+	display: inline-block;
+	font-size: 0.72em;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--orange);
+}
+
+/* Bloc « pierre » : fond légèrement plus clair que la page */
+.pierre {
+	background: var(--pierre);
+	border: 1px solid var(--bordure);
+	border-radius: 8px;
+}
+
 @media (max-width: 720px) {
 	body {
-		font-size: 18px;
+		font-size: 17px;
 	}
 	main {
-		padding: 1em;
+		padding: 1.5em 0.5em;
+	}
+	h1 {
+		font-size: 2.1em;
 	}
 }
 
@@ -132,12 +205,8 @@ hr {
 	height: 1px;
 	width: 1px;
 	overflow: hidden;
-	/* IE6, IE7 - a 0 height clip, off to the bottom right of the visible 1px box */
 	clip: rect(1px 1px 1px 1px);
-	/* maybe deprecated but we need to support legacy browsers */
 	clip: rect(1px, 1px, 1px, 1px);
-	/* modern browsers, clip-path works inwards from each corner */
 	clip-path: inset(50%);
-	/* added line to stop words getting smushed together (as they go onto separate lines and some screen readers do not understand line feeds as a space */
 	white-space: nowrap;
 }

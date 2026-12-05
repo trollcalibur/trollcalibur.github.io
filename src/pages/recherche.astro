@@ -19,12 +19,12 @@ import { SITE_TITLE } from '../consts';
 			#recherche {
 				--pagefind-ui-scale: 1;
 				--pagefind-ui-primary: #62b131;
-				--pagefind-ui-text: rgb(221, 221, 221);
-				--pagefind-ui-background: #111;
+				--pagefind-ui-text: #e4ddd2;
+				--pagefind-ui-background: #1a1816;
 				--pagefind-ui-border: #3f7a1c;
-				--pagefind-ui-tag: #1c1c1c;
+				--pagefind-ui-tag: #24211e;
 				--pagefind-ui-border-width: 2px;
-				--pagefind-ui-border-radius: 8px;
+				--pagefind-ui-border-radius: 6px;
 				--pagefind-ui-font: inherit;
 			}
 			#recherche .pagefind-ui__result-link {
@@ -32,7 +32,7 @@ import { SITE_TITLE } from '../consts';
 			}
 			#recherche .pagefind-ui__result-excerpt,
 			#recherche .pagefind-ui__message {
-				color: rgb(221, 221, 221);
+				color: #e4ddd2;
 			}
 			#recherche mark {
 				background: #62b131;
@@ -49,7 +49,7 @@ import { SITE_TITLE } from '../consts';
 	<body>
 		<Header />
 		<main>
-			<h1>Recherche</h1>
+			<div class="titre-section"><h1>Recherche</h1></div>
 			<p>Fouillez les articles, les archives du forum et la médiathèque.</p>
 			<div id="recherche"></div>
 			<noscript>La recherche a besoin de JavaScript pour fonctionner.</noscript>

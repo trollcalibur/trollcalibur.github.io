@@ -1,17 +1,17 @@
 ---
 import { Image } from 'astro:assets';
-import { getEntry, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import logo from '../assets/logo.png';
 import BaseHead from '../components/BaseHead.astro';
+import CarteArticle from '../components/CarteArticle.astro';
 import Footer from '../components/Footer.astro';
-import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TAGLINE, SITE_TITLE } from '../consts';
 
-// Le texte de la page d'accueil est dans src/content/pages/accueil.md
-const accueil = await getEntry('pages', 'accueil');
-if (!accueil) throw new Error('src/content/pages/accueil.md introuvable');
-const { Content } = await render(accueil);
+const articles = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const nbForum = (await getCollection('forum')).length;
+const nbMediatheque = (await getCollection('mediatheque')).length;
+const pluriel = (n: number, s: string, p: string) => `${n} ${n > 1 ? p : s}`;
 ---
 
 <!doctype html>
@@ -19,45 +19,175 @@ const { Content } = await render(accueil);
 	<head>
 		<BaseHead title={`${SITE_TITLE} | ${SITE_TAGLINE}`} description={SITE_DESCRIPTION} />
 		<style>
-			.hero {
-				text-align: center;
-				margin-bottom: 2em;
+			main {
+				width: var(--largeur);
 			}
-			.hero h1 {
-				margin: 0.3em 0 0 0;
-				text-transform: uppercase;
-				letter-spacing: 0.05em;
+			.heros {
+				display: grid;
+				grid-template-columns: auto 1fr;
+				gap: 3em;
+				align-items: center;
+				padding: 1.5em 0 3em;
 			}
-			.tagline {
-				color: rgb(var(--gray));
-				font-style: italic;
+			.disque {
+				width: 240px;
+				height: 240px;
+				border-radius: 50%;
+				display: grid;
+				place-items: center;
+				background: radial-gradient(circle, rgba(242, 122, 71, 0.35), transparent 70%);
+			}
+			.disque img {
+				border-radius: 0;
+				filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.6));
+			}
+			.heros h1 {
+				font-size: 4em;
+				font-weight: 800;
+				margin: 0;
+				letter-spacing: 0.02em;
+				background: linear-gradient(180deg, var(--vert-clair), var(--vert) 60%, var(--vert-sombre));
+				-webkit-background-clip: text;
+				background-clip: text;
+				color: transparent;
+			}
+			.slogan {
+				font: italic 1.35em var(--font-lecture);
+				color: var(--orange);
+				margin: 0.1em 0 0.8em;
+			}
+			.heros p.intro {
+				max-width: 36em;
+			}
+			.boutons {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.6em;
+			}
+			.btn {
+				display: inline-block;
+				padding: 0.55em 1.3em;
+				border-radius: 4px;
+				font-weight: 700;
+				text-decoration: none;
+				transition: 0.2s;
+			}
+			.btn.plein {
+				background: var(--orange);
+				color: #140a04;
+			}
+			.btn.plein:hover {
+				background: var(--vert);
+				color: #000;
+			}
+			.btn.creux {
+				border: 1px solid var(--vert);
+				color: var(--vert);
+			}
+			.btn.creux:hover {
+				background: rgba(98, 177, 49, 0.12);
+			}
+			.rubriques {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 1em;
+				margin-bottom: 3.5em;
+			}
+			.rub {
+				background: linear-gradient(160deg, var(--pierre-2), var(--pierre));
+				border: 1px solid var(--bordure);
+				border-top: 3px solid var(--vert);
+				border-radius: 6px;
+				padding: 1.1em 1.4em;
+				text-decoration: none;
+				color: var(--texte);
+				transition: 0.2s;
+			}
+			.rub:hover {
+				border-top-color: var(--orange);
+				transform: translateY(-3px);
+				color: var(--texte);
+			}
+			.rub h2 {
+				font-size: 1.35em;
 				margin: 0;
 			}
-			.prose h2 {
-				font-size: 1.6em;
-				margin-top: 1.5em;
+			.rub span {
+				color: var(--gris-texte);
+				font-size: 0.9em;
 			}
-			.signature {
+			.grille {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 1.5em;
+				list-style: none;
+				margin: 0;
+				padding: 0;
+			}
+			.tous {
 				text-align: right;
-				color: rgb(var(--gray));
+				margin: 1em 0 0;
+			}
+			@media (max-width: 860px) {
+				.heros {
+					grid-template-columns: 1fr;
+					text-align: center;
+					gap: 1em;
+				}
+				.disque {
+					margin: auto;
+					width: 200px;
+					height: 200px;
+				}
+				.heros h1 {
+					font-size: 2.8em;
+				}
+				.heros p.intro {
+					margin: 0 auto 1em;
+				}
+				.boutons {
+					justify-content: center;
+				}
+				.rubriques,
+				.grille {
+					grid-template-columns: 1fr;
+				}
 			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<div class="hero">
-				<Image src={logo} alt="Le troll forgeron de Trollcalibur" width={150} height={150} loading="eager" />
-				<h1>{SITE_TITLE}</h1>
-				<p class="tagline">{SITE_TAGLINE}</p>
-			</div>
-			<article class="prose">
-				<h2>{accueil.data.title}</h2>
-				<Content />
-				<p class="signature">
-					{accueil.data.author}, <FormattedDate date={accueil.data.pubDate} />
-				</p>
-			</article>
+			<section class="heros">
+				<div class="disque">
+					<Image src={logo} alt="Le troll forgeron de Trollcalibur" width={200} height={200} loading="eager" />
+				</div>
+				<div>
+					<h1>{SITE_TITLE}</h1>
+					<p class="slogan">{SITE_TAGLINE}</p>
+					<p class="intro">{SITE_DESCRIPTION}</p>
+					<div class="boutons">
+						<a class="btn plein" href="/blog/">Entrer dans l'atelier</a>
+						<a class="btn creux" href="/si-vous-avez-manque-le-debut/">Si vous avez manqué le début</a>
+					</div>
+				</div>
+			</section>
+
+			<nav class="rubriques" aria-label="Rubriques">
+				<a class="rub" href="/blog/"><h2>Articles</h2><span>{pluriel(articles.length, 'article', 'articles')}</span></a>
+				<a class="rub" href="/forum/"><h2>Archives du forum</h2><span>{pluriel(nbForum, 'fil de discussion choisi', 'fils de discussion choisis')}</span></a>
+				<a class="rub" href="/mediatheque/"><h2>Médiathèque</h2><span>{pluriel(nbMediatheque, 'fiche', 'fiches')} de livres et DVD</span></a>
+			</nav>
+
+			<section>
+				<div class="titre-section"><h2>Sortis de la forge</h2></div>
+				<ul class="grille">
+					{articles.slice(0, 6).map((post) => (
+						<li><CarteArticle post={post} /></li>
+					))}
+				</ul>
+				<p class="tous"><a href="/blog/">Tous les articles →</a></p>
+			</section>
 		</main>
 		<Footer />
 	</body>

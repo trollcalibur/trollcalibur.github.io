@@ -1,0 +1,14 @@
+---
+// Petite histoire de Trollcalibur : texte dans src/content/pages/accueil.md,
+// annoncé par le bouton « Si vous avez manqué le début » de la page d'accueil.
+import { getEntry, render } from 'astro:content';
+import BlogPost from '../layouts/BlogPost.astro';
+
+const histoire = await getEntry('pages', 'accueil');
+if (!histoire) throw new Error('src/content/pages/accueil.md introuvable');
+const { Content } = await render(histoire);
+---
+
+<BlogPost {...histoire.data}>
+	<Content />
+</BlogPost>

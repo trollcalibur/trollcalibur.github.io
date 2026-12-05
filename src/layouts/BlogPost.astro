@@ -25,48 +25,64 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 		<BaseHead title={`${title} | ${SITE_TITLE}`} description={description} />
 		<style>
 			main {
-				width: calc(100% - 2em);
-				max-width: 100%;
-				margin: 0;
-			}
-			.hero-image {
-				width: 100%;
+				width: var(--largeur-lecture);
 			}
 			.hero-image img {
 				display: block;
-				margin: 0 auto;
-				border-radius: 12px;
-				box-shadow: var(--box-shadow);
+				margin: 0 auto 1.5em;
+				border-radius: 8px;
 			}
 			.prose {
-				width: 720px;
-				max-width: calc(100% - 2em);
-				margin: auto;
-				padding: 1em;
-				color: rgb(var(--gray-dark));
+				padding: 2.5em;
+				font-family: var(--font-lecture);
+				font-size: 1.05em;
 			}
 			.title {
-				margin-bottom: 1em;
-				padding: 1em 0;
+				margin-bottom: 1.5em;
 				text-align: center;
-				line-height: 1;
+				font-family: var(--font-texte);
 			}
 			.title h1 {
-				margin: 0 0 0.5em 0;
+				margin: 0.25em 0 0 0;
 			}
 			.date {
-				margin-bottom: 0.5em;
-				color: rgb(var(--gray));
+				color: var(--gris-texte);
+				font-size: 0.85em;
+				line-height: 1.5;
 			}
 			.kicker {
-				margin-bottom: 0.5em;
-				color: var(--accent);
+				margin-bottom: 0.3em;
 				font-size: 0.8em;
-				text-transform: uppercase;
-				letter-spacing: 0.05em;
 			}
 			.last-updated-on {
 				font-style: italic;
+			}
+			.contenu > :global(p:first-of-type::first-letter) {
+				float: left;
+				font: 800 3.6em/0.8 var(--font-titre);
+				color: var(--orange);
+				padding: 0.08em 0.1em 0 0;
+			}
+			.contenu :global(h2) {
+				font-size: 1.6em;
+				margin-top: 1.4em;
+				padding-bottom: 0.2em;
+				border-bottom: 1px solid #3a3530;
+			}
+			.contenu :global(h3) {
+				margin-top: 1.2em;
+			}
+			.contenu :global(ul li::marker) {
+				color: var(--vert);
+			}
+			.contenu :global(img) {
+				display: block;
+				margin: 0.5em auto;
+			}
+			@media (max-width: 720px) {
+				.prose {
+					padding: 1.3em;
+				}
 			}
 		</style>
 	</head>
@@ -78,9 +94,9 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 				<div class="hero-image">
 					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
 				</div>
-				<div class="prose">
+				<div class="prose pierre">
 					<div class="title">
-						{kicker && <div class="kicker" data-pagefind-ignore>{kicker}</div>}
+						{(kicker ?? rubrique) && <div class="kicker pastille" data-pagefind-ignore>{kicker ?? rubrique}</div>}
 						<div class="date" data-pagefind-ignore>
 							<FormattedDate date={pubDate} />
 							{author && <span class="author"> · par {author}</span>}
@@ -91,9 +107,10 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 							)}
 						</div>
 						<h1>{title}</h1>
-						<hr />
 					</div>
-					<slot />
+					<div class="contenu">
+						<slot />
+					</div>
 				</div>
 			</article>
 		</main>

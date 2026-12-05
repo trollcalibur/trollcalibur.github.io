@@ -76,7 +76,7 @@ const mediatheque = defineCollection({
 		}),
 });
 
-// Pages fixes du site (ex. texte de la page d'accueil).
+// Pages fixes du site (ex. accueil.md : « Si vous avez manqué le début », page /si-vous-avez-manque-le-debut/).
 const pages = defineCollection({
 	loader: glob({ base: './src/content/pages', pattern: '**/*.{md,mdx}' }),
 	schema: z.object({
