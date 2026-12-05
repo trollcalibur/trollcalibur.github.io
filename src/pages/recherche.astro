@@ -1,0 +1,80 @@
+---
+// Moteur de recherche : index Pagefind généré après le build (`pagefind --site dist`).
+// En développement (`npm run dev`), l'index n'existe pas : tester avec `npm run build && npm run preview`.
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={`Recherche | ${SITE_TITLE}`}
+			description="Rechercher dans les articles, les archives du forum et la médiathèque de Trollcalibur."
+		/>
+		<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+		<style is:global>
+			#recherche {
+				--pagefind-ui-scale: 1;
+				--pagefind-ui-primary: #62b131;
+				--pagefind-ui-text: rgb(221, 221, 221);
+				--pagefind-ui-background: #111;
+				--pagefind-ui-border: #3f7a1c;
+				--pagefind-ui-tag: #1c1c1c;
+				--pagefind-ui-border-width: 2px;
+				--pagefind-ui-border-radius: 8px;
+				--pagefind-ui-font: inherit;
+			}
+			#recherche .pagefind-ui__result-link {
+				color: #f27a47;
+			}
+			#recherche .pagefind-ui__result-excerpt,
+			#recherche .pagefind-ui__message {
+				color: rgb(221, 221, 221);
+			}
+			#recherche mark {
+				background: #62b131;
+				color: #000;
+			}
+		</style>
+		<style>
+			main {
+				width: 720px;
+				max-width: calc(100% - 2em);
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Recherche</h1>
+			<p>Fouillez les articles, les archives du forum et la médiathèque.</p>
+			<div id="recherche"></div>
+			<noscript>La recherche a besoin de JavaScript pour fonctionner.</noscript>
+		</main>
+		<Footer />
+		<script is:inline>
+			// En `npm run dev`, l'index Pagefind n'existe pas : on le dit au lieu d'afficher une page vide
+			window.pagefindAbsent = () => {
+				document.getElementById('recherche').innerHTML =
+					"<p><strong>Index de recherche introuvable.</strong> En local, il n'existe qu'après <code>npm run build</code> : tester avec <code>npm run preview</code>.</p>";
+			};
+		</script>
+		<script is:inline src="/pagefind/pagefind-ui.js" onerror="pagefindAbsent()"></script>
+		<script is:inline>
+			window.addEventListener('DOMContentLoaded', () => {
+				if (typeof PagefindUI === 'undefined') return;
+				const ui = new PagefindUI({
+					element: '#recherche',
+					showSubResults: true,
+					showImages: false,
+				});
+				// Permet les liens du type /recherche/?q=latex
+				const q = new URLSearchParams(window.location.search).get('q');
+				if (q) ui.triggerSearch(q);
+			});
+		</script>
+	</body>
+</html>

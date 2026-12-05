@@ -14,6 +14,10 @@ type Props = Omit<CollectionEntry<'blog'>['data'], 'legacy' | 'updatedDate' | 'h
 	};
 
 const { title, description, author, pubDate, updatedDate, heroImage, kicker } = Astro.props;
+
+// Rubrique pour le filtre du moteur de recherche (Pagefind), déduite de l'URL
+const rubriques: Record<string, string> = { blog: 'Articles', forum: 'Archives du forum', mediatheque: 'Médiathèque' };
+const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? ''];
 ---
 
 <html lang="fr">
@@ -70,14 +74,14 @@ const { title, description, author, pubDate, updatedDate, heroImage, kicker } = 
 	<body>
 		<Header />
 		<main>
-			<article>
+			<article data-pagefind-body data-pagefind-filter={rubrique ? `rubrique:${rubrique}` : undefined}>
 				<div class="hero-image">
 					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
 				</div>
 				<div class="prose">
 					<div class="title">
-						{kicker && <div class="kicker">{kicker}</div>}
-						<div class="date">
+						{kicker && <div class="kicker" data-pagefind-ignore>{kicker}</div>}
+						<div class="date" data-pagefind-ignore>
 							<FormattedDate date={pubDate} />
 							{author && <span class="author"> · par {author}</span>}
 							{updatedDate && (
