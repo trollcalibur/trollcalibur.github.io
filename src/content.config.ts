@@ -23,6 +23,9 @@ const blog = defineCollection({
 			featured: z.boolean().optional(),
 			// Site personnel de l'auteur, toujours en ligne : lien affiché sous l'article
 			authorSite: z.object({ name: z.string(), url: z.string().url() }).optional(),
+			// Licence libre accordée par l'auteur (seulement si l'auteur l'a choisie : textes de Golum).
+			// Sans ce champ : propriété de l'auteur, mention générale du pied de page.
+			license: z.literal('CC BY-NC-SA 4.0').optional(),
 			legacy,
 		}),
 });

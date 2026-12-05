@@ -2,6 +2,7 @@
 title: "Réparer une pointe d’épée percée"
 description: "Quand l'armature perce la mousse et le latex à la pointe d'une épée de GN : une réparation simple et définitive, sans recouper la lame."
 author: "Golum"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-01-17T00:20:00+01:00
 legacy:
   nodeId: 6480

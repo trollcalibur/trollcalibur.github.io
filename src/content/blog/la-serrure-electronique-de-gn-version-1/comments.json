@@ -1,0 +1,20 @@
+[
+	{
+		"id": 83182,
+		"author": "briareos",
+		"date": "2017-01-20T00:20:00+01:00",
+		"text": "justement, je cherchais comment connecter une gache électrique de ce type : [http://www.conrad.fr/ce/fr/overview/0801101/Ouvertures-de-portes-electri...](http://www.conrad.fr/ce/fr/overview/0801101/Ouvertures-de-portes-electriques \"http://www.conrad.fr/ce/fr/overview/0801101/Ouvertures-de-portes-electriques\")"
+	},
+	{
+		"id": 83189,
+		"author": "Mathurin",
+		"date": "2017-01-22T23:13:00+01:00",
+		"text": "tu ne pourras pas la connecter directement à l'arduino (la carte délivre du 5v / 20mA, la gâche que tu indiques demande du 8-12v/500mA) mais tu peux la contrôler via un relais ou un mosfet"
+	},
+	{
+		"id": 83294,
+		"author": "Mathurin",
+		"date": "2017-06-12T13:55:00+02:00",
+		"text": "quelques liens amazon pour la BOM (Bill Of Material)\n\nil ne faut pas hésiter à chercher sur amazon, ebay ou vendeur chonois type aliexpress pour trouver les meilleur prix (qui vont souvent avec un allongement des délais de livraisons pare contre)\n\n1 arduino nano (ou clone)\namazon.fr\n\n1 terminal board\namazon.fr\n\n1 clavier matriciel 4\\*4\namazon.fr\n\n2 led 5mm rouge & verte\namazon.fr\n\n2 resistance 2200 ohms 1/4 w\namazon.fr\n\n1 buzzer 5 volts\namazon.fr\n\n1 connecteur 9 v\namazon.fr"
+	}
+]

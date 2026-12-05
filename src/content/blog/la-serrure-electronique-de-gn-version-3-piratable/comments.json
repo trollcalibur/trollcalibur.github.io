@@ -1,0 +1,26 @@
+[
+	{
+		"id": 83286,
+		"author": "briareos",
+		"date": "2017-05-19T09:16:00+02:00",
+		"text": "c'est vraiment super !\n\nje suppose que tu as des adresses de fournisseur et la référence précises des pièces utilisés. tu voudrais pas nous les lister, pour faciliter la reproduction de tes mécanismes ?"
+	},
+	{
+		"id": 83295,
+		"author": "Mathurin",
+		"date": "2017-06-14T10:00:00+02:00",
+		"text": "quelques liens amazon pour la BOM (Bill Of Material)\n\nil ne faut pas hésiter à chercher sur amazon, ebay ou vendeur chinois type aliexpress pour trouver les meilleur prix (qui vont souvent avec un allongement des délais de livraisons pare contre)\n\nPour la serrure de base :\n1 arduino nano (ou clone)\namazon.fr\n\n1 terminal board\namazon.fr\n\n1 clavier matriciel 4\\*4\namazon.fr\n\n2 led 5mm rouge & verte\namazon.fr\n\n2 resistance 2200 ohms 1/4 w\namazon.fr\n\n1 buzzer 5 volts\namazon.fr\n\n1 connecteur 9 v\namazon.fr\n\npour les fonctions évoluées de piratage\n\n3 diodes\namazon.fr\n\n3 capteur reed\namazon.fr\n\naimants neodyme\namazon.fr\n\n1 fiche jack male\namazon.fr\n\n1 prise jack femelle\namazon.fr\n\n1 nappe IDE\nca se trouve tres facilement dans des vieilles tours de PC\namazon.fr"
+	},
+	{
+		"id": 83296,
+		"author": "briareos",
+		"date": "2017-06-26T10:13:00+02:00",
+		"text": "...et comme je suis une grosse feignasse, tu aurais  le schéma du circuit sur plaque à pastille, histoire de rendre le tout plus compact et avec moins de fils partout ?\n\nen tout cas merci pour les adresses."
+	},
+	{
+		"id": 83298,
+		"author": "Mathurin",
+		"date": "2017-07-05T14:43:00+02:00",
+		"text": "nope, je n'ai pas fait de PCB (pas eu besoin et quantité trop faible pour les faire fabriquer)\n\nj'ai précisé les connexions dans le texte de l'article.\n\nici j'utilise une protoboard avec des termiaux à vis, c'est pratique et ca ne coute pas tres cher\n\nsinon, en général, quand je finalise un projet, j'utilise une plaque à trou de prototypage dansce genre\n\n[https://www.aliexpress.com/item/20pcs-lot-3cm-x-7cm-Double-Side-prototype-pcb-3-7-Proto-Board/32683786152.html?ws\\_ab\\_test=searchweb0\\_0,searchweb201602\\_1\\_10152\\_10065\\_10151\\_10068\\_10305\\_10304\\_10306\\_10136\\_10137\\_10060\\_10302\\_10155\\_437\\_10154\\_10056\\_10055\\_10054\\_10059\\_303\\_100031\\_10099\\_10103\\_10102\\_10052\\_10053\\_10142\\_10107\\_10050\\_10051\\_10084\\_10083\\_10119\\_10080\\_10082\\_10081\\_10177\\_10110\\_519\\_10111\\_10112\\_10113\\_10114\\_10182\\_10184\\_10078\\_10079\\_10073\\_10120\\_10189\\_142-10120,searchweb201603\\_16,ppcSwitch\\_7&btsid=023ff075-6629-4e42-9232-f9497ca041cd&algo\\_expid=246db697-1e9c-474a-b387-e9ff94a39243-0&algo\\_pvid=246db697-1e9c-474a-b387-e9ff94a39243](https://www.aliexpress.com/item/20pcs-lot-3cm-x-7cm-Double-Side-prototype-pcb-3-7-Proto-Board/32683786152.html?ws_ab_test=searchweb0_0,searchweb201602_1_10152_10065_10151_10068_10305_10304_10306_10136_10137_10060_10302_10155_437_10154_10056_10055_10054_10059_303_100031_10099_10103_10102_10052_10053_10142_10107_10050_10051_10084_10083_10119_10080_10082_10081_10177_10110_519_10111_10112_10113_10114_10182_10184_10078_10079_10073_10120_10189_142-10120,searchweb201603_16,ppcSwitch_7&btsid=023ff075-6629-4e42-9232-f9497ca041cd&algo_expid=246db697-1e9c-474a-b387-e9ff94a39243-0&algo_pvid=246db697-1e9c-474a-b387-e9ff94a39243)\n\navec des barettes dupont femelle pour accueillir l'arduino nano. les plaques 10\\*3 ont le bon format pour l'arduino nano\n\napres je soude des fils pour faire office de pistes. Ca donne ça (ca vient d'un autre projet)\n\n![](/images/legacy/8142/528898pcb1.png)\n\n![](/images/legacy/8142/533668pcb2.png)"
+	}
+]

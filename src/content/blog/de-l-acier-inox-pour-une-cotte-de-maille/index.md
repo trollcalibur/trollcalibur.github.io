@@ -2,6 +2,7 @@
 title: "De l'acier inox pour une cotte de maille"
 description: "Une cotte de mailles en acier inoxydable : avantages et inconvénients de l'inox pour une cotte de GN, retour d'expérience de fabrication."
 author: "Golum"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-03-28T12:21:00+01:00
 legacy:
   nodeId: 6219

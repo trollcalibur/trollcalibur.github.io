@@ -2,6 +2,7 @@
 title: "De la recherche de nouveaux materiaux"
 description: "Remplacer la fibre de verre ou le plastazote : une méthode pour dénicher de nouveaux matériaux pour vos armes et costumes de GN, de l'idée au fournisseur."
 author: "Golum"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-01-02T13:46:00+01:00
 legacy:
   nodeId: 6363

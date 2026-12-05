@@ -2,6 +2,7 @@
 title: "Capuchon facile"
 description: "Une capuche de gobelin en trois coutures : un capuchon facile à coudre pour votre costume de GN, même en débutant en couture."
 author: "Golum"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2005-06-14T17:20:00+02:00
 legacy:
   nodeId: 6360
