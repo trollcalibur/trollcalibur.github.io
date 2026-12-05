@@ -8,7 +8,7 @@ legacy:
   type: article
   title: "Maquillage: Cicatrices"
 ---
-Cet article reprend l'un des points présentés lors d'un cours de maquillage organisé dans le cadre de [GN'Idée 2012](http://orcidee.ch), en Suisse. Vous pouvez retrouver le polycopié complêt du cours en suivant [\>>ce lien<<](/blog/support-de-cours-maquillage-de-blessures/).
+Cet article reprend l'un des points présentés lors d'un cours de maquillage organisé dans le cadre de [GN'Idée 2012](http://orcidee.ch), en Suisse. Vous pouvez retrouver le polycopié complêt du cours en suivant >>ce lien<<.
 
 ## Matériel
 
