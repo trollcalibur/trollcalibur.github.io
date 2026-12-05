@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2003-03-02T18:20:00+01:00
 legacy:
   nodeId: 6300
+  type: article
+  title: "Le Tabard simplifié"
 ---
 C'est peut être l'élément de costume le plus simple. Il consiste en un long rectangle de tissu avec un trou pour la tête. Il peut être réalisé très rapidement.
 

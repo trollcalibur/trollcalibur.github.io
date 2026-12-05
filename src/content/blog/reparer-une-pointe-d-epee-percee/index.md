@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2003-01-17T00:20:00+01:00
 legacy:
   nodeId: 6480
+  type: article
+  title: "Réparer une pointe d’épée percée"
 ---
 Problème rencontré avec la majorité des épées artisanales : à force de chocs et de torsions, l’armature solide perce la mousse et affleure sous la couche de latex. Il existe une façon simple et définitive pour réparer une épée ainsi endommagée. Et nul besoin de couper la lame sur 15 cm …
 

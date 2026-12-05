@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2003-12-17T07:40:00+01:00
 legacy:
   nodeId: 6362
+  type: article
+  title: "Fabriquer ses anneaux de cotte de mailles"
 ---
 Cet article entend donner au débutant les bases nécessaires à la fabrication d'anneaux de cotte de maille. Ecrit par et pour des débutants, il laisse volontairement de coté une grande partie des techniques possibles pour se concentrer sur le « facilement accessible ».
 

@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2012-02-27T14:25:00+01:00
 legacy:
   nodeId: 6883
+  type: article
+  title: "Cervelière en cuir : un essai"
 ---
 Je n'ai jamais osé poster ça comme tutoriel tellement c'est approximatif et moche, mais une demande sur le forum m'en donne aujourd'hui l'occasion ... Voici quelques photos d'un essai de fabrication d'un casque type "bol de cuir" ou "cervelière" que j'avais fais à l'époque avec des restes d'une belle pièce de cuir végétal dans lequel nous avions fait des pièces d'armure.
 

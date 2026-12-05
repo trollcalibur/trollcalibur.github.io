@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2011-10-18T19:43:00+02:00
 legacy:
   nodeId: 6601
+  type: article
+  title: "Découpe des tranchants à la scie sauteuse"
 ---
 Pour découper les tranchants d'une épée, chacun a sa méthode : au cutter, à la pyroscie, à la ponceuse à bande … Personnellement, la méthode que j'ai trouvé la plus accessible restait la découpe à la scie sauteuse.
 

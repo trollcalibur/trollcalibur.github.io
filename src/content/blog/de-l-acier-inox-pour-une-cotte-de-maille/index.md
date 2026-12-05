@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2003-03-28T12:21:00+01:00
 legacy:
   nodeId: 6219
+  type: article
+  title: "De l'acier inox pour une cotte de maille"
 ---
 Pour fabriquer ma première cotte de maille, j'ai voulu faire dans l'original et le durable. J'ai d'abord pensé à de l'aluminium riveté, mais faute de pouvoir trouver un alliage assez rigide, je me suis rabattu sur l'acier inoxydable. Ce métal a des avantages incontestables mais aussi des inconvénients à prendre en compte si vous voulez l'utiliser pour votre prochaine cotte de maille. Voici quelques infos qui pourront vous être utile si vous vous sentez le courage de travailler ce mithrill.
 

@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2003-03-04T23:02:00+01:00
 legacy:
   nodeId: 6789
+  type: article
+  title: "Armure en skaï"
 ---
 Certainement l'élément de costume de guerrier le plus simple et le moins cher à fabriquer. Issue d'un patron relativement épuré et composée de matériaux peu o­néreux, cette armure de cuir clouté fera son effet dans vos GNs.
 

@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2004-01-14T21:07:00+01:00
 legacy:
   nodeId: 6725
+  type: article
+  title: "Les unités de mesure anglo-saxonnes"
 ---
 Si vous avez ne serait-ce qu'une seule fois visité un site anglophone, vous avez pu constater que les unités sont différentes des notres. J'ai tenté d'éclaircir tout cela dans cette page.
 

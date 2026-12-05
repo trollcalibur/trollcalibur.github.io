@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2005-06-14T17:20:00+02:00
 legacy:
   nodeId: 6360
+  type: article
+  title: "Capuchon facile"
 ---
 L’idée de faire une capuche m’est venue lors de la préparation d’un costume de gobelin. J’ai choisi de m’inspirer pour ce rôle de l’apparence des gobelins de la nuit de Warhammer. La capuche était donc un élément essentiel de la composition du costume.
 

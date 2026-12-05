@@ -5,6 +5,8 @@ author: "Golum"
 pubDate: 2003-01-02T13:46:00+01:00
 legacy:
   nodeId: 6363
+  type: article
+  title: "De la recherche de nouveaux materiaux"
 ---
 Vous voulez sortir des sentiers battus ? Remplacer la sacro-sainte fibre de verre ou l’indetrônable plastazote par des matériaux plus performants ou meilleur marché ? Cela est parfois possible, à condition d’être prêt à consacrer à la fois du temps et de l’argent en investigations et en tests. Afin de trouver le mouton à cinq pattes, voici une méthodologie de recherche pour vous guider.
 
