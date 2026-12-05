@@ -1,0 +1,23 @@
+# Trollcalibur — https://trollcalibur.github.io
+#
+# Les moteurs de recherche et les assistants IA sont les bienvenus pour lire,
+# citer et renvoyer vers ce site. En revanche, son contenu ne doit pas servir
+# à entraîner des modèles d'IA.
+
+# Signaux de contenu (https://contentsignals.org) :
+# recherche oui, réponses d'IA avec citation oui, entraînement non.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Robots dédiés à l'entraînement de modèles : refusés.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://trollcalibur.github.io/sitemap-index.xml
