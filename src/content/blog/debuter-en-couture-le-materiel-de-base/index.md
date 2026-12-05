@@ -99,7 +99,7 @@ En général on ajoute 1 ou 1.5 cm pour les marges de couture, et 3 ou 4 cm pour
 
 **Une roulette à patron et du papier carbone spécial couture :**
 
-Ces outils permettent de reporter facilement et proprement les patrons, [je vous conseille de jeter un oeil sur cet article pour en apprendre davantage.](http://www.threadandneedles.fr/blog/11790-technique-le-papier-carbone/)
+Ces outils permettent de reporter facilement et proprement les patrons, je vous conseille de jeter un oeil sur le blog [Thread & Needles](https://www.threadandneedles.fr/) pour en apprendre davantage.
 
 **Un cutter rotatif et une planche de découpe :**
 
@@ -125,7 +125,7 @@ Franchement pour coudre pour du gn ça n'a pas grand intérêt, donc vu le prix 
 
 ![](./images/10.jpg)
 
-**Un mannequin :** on peut en acheter des réglables mais cela coûte très cher, [donc je conseille cette technique](http://www.threadandneedles.fr/blog/16846-tuto-video-un-mannequin-en-scotch/) pour obtenir à vil prix un mannequin sur mesure. Cela permet de faire des essayages réguliers seul et sans prise de tête.
+**Un mannequin :** on peut en acheter des réglables mais cela coûte très cher, donc je conseille la technique du mannequin en scotch, vue sur le blog [Thread & Needles](https://www.threadandneedles.fr/), pour obtenir à vil prix un mannequin sur mesure. Cela permet de faire des essayages réguliers seul et sans prise de tête.
 
 ![](./images/11.jpg)
 
