@@ -2,6 +2,7 @@
 title: "Sénéchal"
 description: "Rôle de sénéchal pour le GN médiéval : background et missions d'un PNJ chargé de faire appliquer la loi du seigneur, adaptable en rôle de joueur."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-07-29T00:20:00+02:00
 legacy:
   nodeId: 6425

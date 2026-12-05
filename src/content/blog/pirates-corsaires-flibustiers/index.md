@@ -2,6 +2,7 @@
 title: "Pirates, Corsaires & Flibustiers"
 description: "Jouer un pirate, un corsaire ou un flibustier en GN : histoire de la piraterie, costume et conseils pour vivre à la manière des frères de la côte."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-07-16T00:27:00+02:00
 legacy:
   nodeId: 6427

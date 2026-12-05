@@ -2,6 +2,7 @@
 title: "Tolkien - ARL (2002)"
 description: "Livret de règles du GN Tolkien d'Alteratio Realitatis Lyon (2002) : personnage, santé, combat, sécurité, classes et races, poisons et magie. PDF à télécharger."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-05-29T11:23:00+02:00
 legacy:
   nodeId: 6410

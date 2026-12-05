@@ -2,6 +2,7 @@
 title: "Killer - La Chasse au gob’"
 description: "Killer « La chasse au gob' » : une règle de jeu de 1995 pour convention, où un joueur déguisé en gobelin cherche quatre ingrédients cachés dans les locaux."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-04-28T11:38:00+02:00
 legacy:
   nodeId: 6413

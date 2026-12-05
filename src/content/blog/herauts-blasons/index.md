@@ -2,6 +2,7 @@
 title: "Hérauts & Blasons"
 description: "Jouer un héraut en GN médiéval fantastique : porter les messages entre factions, flatter son seigneur, connaître le blason et ses règles."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-10-14T22:32:00+02:00
 legacy:
   nodeId: 6424

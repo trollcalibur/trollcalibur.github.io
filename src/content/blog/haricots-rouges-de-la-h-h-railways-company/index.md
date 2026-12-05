@@ -2,6 +2,7 @@
 title: "Haricots rouges de la H&H Railways Company"
 description: "Recette des haricots rouges façon Far West, économique et facile, qui cuit tout seul : le plat des pionniers pour un GN western."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2004-05-27T00:00:00+02:00
 legacy:
   nodeId: 6948

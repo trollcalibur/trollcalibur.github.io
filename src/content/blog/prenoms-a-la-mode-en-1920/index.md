@@ -2,6 +2,7 @@
 title: "Prénoms à la mode en 1920"
 description: "Prénoms à la mode en 1920, féminins et masculins : une sélection pour nommer les personnages d'un huis-clos ou d'un GN années 20."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2003-11-03T22:17:00+01:00
 legacy:
   nodeId: 6421

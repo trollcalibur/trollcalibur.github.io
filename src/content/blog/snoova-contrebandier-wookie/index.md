@@ -2,6 +2,7 @@
 title: "Snoova, contrebandier Wookie"
 description: "Snoova, contrebandier wookie : un personnage complet du GN Star Wars Jedi Knight de l'association Wargs, avec son background et ses objectifs."
 author: "AuFilduGN"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2004-05-27T21:56:00+02:00
 legacy:
   nodeId: 6419
