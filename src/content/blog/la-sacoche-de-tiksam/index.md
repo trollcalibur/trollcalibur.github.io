@@ -1,6 +1,6 @@
 ---
 title: "La sacoche de Tiksam"
-description: "Après s’être attaqué aux aumônières : Fabrication d'une aumônière Je vous propose de suivre la fabrication d’une sacoche cette fois ci. Comme d’habitude, pour…"
+description: "Fabrication pas à pas d'une sacoche en cuir pour le GN, du modèle en carton à la finition, en complément de la Bible du cuir."
 author: "Tiksam"
 pubDate: 2014-02-27T14:02:00+01:00
 legacy:

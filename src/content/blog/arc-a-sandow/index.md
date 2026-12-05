@@ -1,6 +1,6 @@
 ---
 title: "Arc à sandow"
-description: "L'arc en GN est une arme compliquée à fabriquer, chere à l'achat, et suivant la puissance du materiel, pas franchement sûre. Nous avons récemment expérimenté…"
+description: "Arc de GN à sandow : construction pas à pas d'un arc facile, peu coûteux (environ 6 €) et peu puissant, pour une portée d'environ 12 m en jeu."
 author: "Golum"
 pubDate: 2003-04-29T18:22:00+02:00
 legacy:

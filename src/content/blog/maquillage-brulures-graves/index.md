@@ -1,6 +1,6 @@
 ---
 title: "Maquillage: Brûlures graves"
-description: "Cet article reprend l'un des points présentés lors d'un cours de maquillage organisé dans le cadre de GN'Idée 2012, en Suisse. Vous pouvez retrouver le…"
+description: "Maquillage de brûlures graves pour le GN : Derma Wax, latex, papier et fards Aquacolor, les étapes de réalisation et le démaquillage."
 author: "bomber-marc"
 pubDate: 2012-03-20T00:40:00+01:00
 legacy:

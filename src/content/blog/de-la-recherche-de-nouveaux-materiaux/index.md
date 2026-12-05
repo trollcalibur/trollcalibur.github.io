@@ -1,6 +1,6 @@
 ---
 title: "De la recherche de nouveaux materiaux"
-description: "Vous voulez sortir des sentiers battus ? Remplacer la sacro sainte fibre de verre ou l’indetrônable plastazote par des matériaux plus performants ou meilleur…"
+description: "Remplacer la fibre de verre ou le plastazote : une méthode pour dénicher de nouveaux matériaux pour vos armes et costumes de GN, de l'idée au fournisseur."
 author: "Golum"
 pubDate: 2003-01-02T13:46:00+01:00
 legacy:

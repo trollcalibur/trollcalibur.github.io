@@ -1,6 +1,6 @@
 ---
 title: "Haricots blancs à la mode de Boston"
-description: "Les haricots à la mode de Boston tirent leur nom de la mélasse, qui est l'un de leur ingrédients principaux. Au temps de colonies, Boston était la plaque…"
+description: "Recette des haricots blancs à la mode de Boston, à la mélasse : un peu d'histoire, les ingrédients et la marche à suivre pour la cuisine de camp."
 author: "bomber-marc"
 pubDate: 2013-08-08T21:40:00+02:00
 legacy:

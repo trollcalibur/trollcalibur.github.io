@@ -1,6 +1,6 @@
 ---
 title: "Images de musée à disposition"
-description: "Le J. Paul Getty Museum a entrepris de numériser un gros paquet de vieilles oeuvres et de les mettre à disposition du public gratuitement. Les détails par…"
+description: "Le musée J. Paul Getty met ses œuvres numérisées en libre accès : manuscrits et peintures en haute définition pour vos décors et accessoires de GN."
 author: "bomber-marc"
 pubDate: 2013-09-18T00:07:00+02:00
 legacy:

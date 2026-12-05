@@ -1,6 +1,6 @@
 ---
 title: "Un GN sans combat ?"
-description: "Bonjour à vous :) Je ne suis pas sûre de poster au bon endroit, je laisse aux modos le soin de déplacer mon sujet si besoin. Sur les quelques sujets que j'ai…"
+description: "Un GN peut-il se passer de combat ? Époques, contextes et scénarios où la violence n'a pas sa place : les réponses des joueurs."
 author: "Lyse"
 pubDate: 2011-03-12T22:13:00+01:00
 category: "FAQ du GN"

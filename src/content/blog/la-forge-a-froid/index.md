@@ -1,6 +1,6 @@
 ---
 title: "La forge à froid"
-description: "Découvrez et expérimentez la forge a froid. Allez y, c'est facile ! Les outils C’est système D, il faut avoir à l’esprit que le matériel à acheter est difficile…"
+description: "La forge à froid pour le GN : fabriquer soi-même enclumes et outils, puis mettre le métal en forme sans forge, pas à pas."
 author: "Tiksam"
 pubDate: 2006-02-23T23:00:00+01:00
 legacy:

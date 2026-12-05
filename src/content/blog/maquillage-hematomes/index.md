@@ -1,6 +1,6 @@
 ---
 title: "Maquillage: Hématomes"
-description: "Cet article reprend l'un des points présentés lors d'un cours de maquillage organisé dans le cadre de GN'Idée 2012, en Suisse. Vous pouvez retrouver le…"
+description: "Maquillage d'hématomes réalistes pour le GN : les couleurs à mélanger sur la peau selon le stade du bleu, avec des fards Aquacolor ou Supracolor."
 author: "bomber-marc"
 pubDate: 2012-03-20T00:51:00+01:00
 legacy:

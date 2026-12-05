@@ -1,6 +1,6 @@
 ---
 title: "L'assurance est-elle importante en GN ?"
-description: "on peut \"facilement\" éviter une flèche, meme a trois metres: il ne faut pas regarder la flèche mais les doigts de l' archer et lancer son esquive au moment ou…"
+description: "L'assurance en GN : responsabilité des organisateurs et des joueurs en cas de blessure, un débat entre membres de Trollcalibur."
 author: "Isilnor"
 pubDate: 2005-07-14T21:31:00+02:00
 category: "FAQ du GN"

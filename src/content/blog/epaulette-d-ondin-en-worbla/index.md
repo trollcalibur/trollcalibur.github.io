@@ -1,6 +1,6 @@
 ---
 title: "Épaulette d'ondin en Worbla"
-description: "Cet article détaille la création d'une épaulette d'ondin que j'ai réalisé cette semaine. Sa création a demandé environ 20 25 heures de travail, et requiert peu…"
+description: "Épaulette d'ondin en Worbla : forme de base, thermoplastique, décor, poulpe et fixations, une réalisation complète en 20 à 25 heures."
 author: "bomber-marc"
 pubDate: 2015-11-01T20:14:00+01:00
 legacy:

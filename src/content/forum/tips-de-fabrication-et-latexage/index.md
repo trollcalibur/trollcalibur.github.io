@@ -1,6 +1,6 @@
 ---
 title: "Tips de fabrication et latexage"
-description: "Histoire de montrez comment chacun travail et contourne les difficultés. Ca peut donner des idées quand on est coincé sur quelque chose.... Sujet en court. Ici…"
+description: "Astuces de fabrication et de latexage des armes de GN : outils de paysans, séchage suspendu, pinceaux et brosses, les conseils de Tiksam."
 author: "Tiksam"
 pubDate: 2014-10-31T12:43:00+01:00
 category: "Armes"

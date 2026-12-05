@@ -1,6 +1,6 @@
 ---
 title: "Les unités de mesure anglo-saxonnes"
-description: "Si vous avez ne serait ce qu'une seule fois visité un site anglophone, vous avez pu constater que les unités sont différentes des notres. J'ai tenté d'éclaircir…"
+description: "Pouces, livres, gauges AWG et SWG : la conversion des unités de mesure anglo-saxonnes pour suivre les tutoriels de fabrication anglophones."
 author: "Golum"
 pubDate: 2004-01-14T21:07:00+01:00
 legacy:

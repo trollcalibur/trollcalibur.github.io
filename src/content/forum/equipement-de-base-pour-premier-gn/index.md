@@ -1,6 +1,6 @@
 ---
 title: "Equipement de base pour premier GN"
-description: "Bonjour! Voilà, j'aimerais me mettre au gn avec un ami, mais nous ne savons pas trop ce qu'il faut comme équipement pour commencer correctement. Nous avons déjà…"
+description: "Équipement de base pour un premier GN : costume, braies, accessoires et armes, ce qu'il faut prévoir selon l'univers du jeu."
 author: "Morigana"
 pubDate: 2012-01-31T15:27:00+01:00
 category: "FAQ du GN"

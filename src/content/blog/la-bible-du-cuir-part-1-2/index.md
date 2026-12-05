@@ -1,6 +1,6 @@
 ---
 title: "La Bible du Cuir - Part.1/2"
-description: "Une compilation du savoir accumulé par Tiksam sur le travail du cuir. Cette première partie traitera du choix du cuir, des outils pour le travailler, et de son…"
+description: "Bible du cuir, partie 1 : pourquoi le cuir, choisir entre cuir chromé, végétal ou d'ameublement, outils et entretien, pour vos costumes de GN."
 author: "Tiksam"
 pubDate: 2005-08-07T23:52:00+02:00
 legacy:

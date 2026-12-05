@@ -1,6 +1,6 @@
 ---
 title: "Armure en skaï"
-description: "Certainement l'élément de costume de guerrier le plus simple et le moins cher à fabriquer. Issue d'un patron relativement épuré et composée de matériaux peu…"
+description: "Armure de cuir clouté en skaï pour le GN : patron, mensurations, rembourrage et cloutage d'une armure de guerrier simple et bon marché."
 author: "Golum"
 pubDate: 2003-03-04T23:02:00+01:00
 legacy:

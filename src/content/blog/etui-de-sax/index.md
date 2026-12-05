@@ -1,6 +1,6 @@
 ---
 title: "Etui de Sax"
-description: "Bricolage du moment: réalisation d'un étui pour mon sax de GN (le sax étant une lame/ un couteau chez les vikings). En plus haute définition ici…"
+description: "Fourreau en cuir pour un sax viking de GN : gabarit en bois et plastique, enrobage dans un cuir épais, réalisation en photos."
 author: "Tiksam"
 pubDate: 2014-10-29T17:17:00+01:00
 legacy:

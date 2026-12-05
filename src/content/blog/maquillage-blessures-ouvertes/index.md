@@ -1,6 +1,6 @@
 ---
 title: "Maquillage: Blessures ouvertes"
-description: "Cet article reprend l'un des points présentés lors d'un cours de maquillage organisé dans le cadre de GN'Idée 2012, en Suisse. Vous pouvez retrouver le…"
+description: "Maquillage de blessures ouvertes pour le GN : latex, papier toilette, fards et faux sang pour une plaie réaliste, étape par étape."
 author: "bomber-marc"
 pubDate: 2012-03-26T22:59:00+02:00
 legacy:

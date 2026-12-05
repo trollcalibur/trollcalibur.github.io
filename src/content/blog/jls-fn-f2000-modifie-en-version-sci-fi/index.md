@@ -1,6 +1,6 @@
 ---
 title: "JLS FN F2000 modifié en version sci-fi"
-description: "Modification d'une réplique de FN F2000 de chez JLS histoire de le transformé en réplique de SF. Avant: Après: La réplique de JLS étant ce qu'elle est, j'ai…"
+description: "Transformer une réplique airsoft FN F2000 de JLS en arme de science-fiction : renforts en pâte durcissante et modifications pour le GN."
 author: "Tiksam"
 pubDate: 2014-11-01T22:20:00+01:00
 legacy:

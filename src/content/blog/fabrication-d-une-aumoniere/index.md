@@ -1,6 +1,6 @@
 ---
 title: "Fabrication d’une aumônière."
-description: "L’aumônière c’est la petite sacoche fixée à la ceinture. Elle sert en GN ou en reconstit comme un sac à main ou pour remplacer les poches qui n'existent pas sur…"
+description: "Aumônière en cuir « cul de vilain » : patrons et fabrication de deux modèles, petit et grand, avec motifs pyrogravés, pour le GN ou la reconstitution."
 author: "Tiksam"
 pubDate: 2014-02-28T12:53:00+01:00
 legacy:

@@ -1,6 +1,6 @@
 ---
 title: "Maquillage: Cicatrices"
-description: "Cet article reprend l'un des points présentés lors d'un cours de maquillage organisé dans le cadre de GN'Idée 2012, en Suisse. Vous pouvez retrouver le…"
+description: "Maquillage de cicatrices au collodion pour le GN : cicatrice simple ou profonde, matériel et précautions avec ce produit inflammable."
 author: "bomber-marc"
 pubDate: 2012-03-20T00:28:00+01:00
 legacy:

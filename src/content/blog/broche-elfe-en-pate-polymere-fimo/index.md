@@ -1,6 +1,6 @@
 ---
 title: "Broche elfe en pâte polymère (Fimo)"
-description: "Cet article détaille la construction d'une broche elfe en pâte polymer, en une heure environ. Préambule Cet article est la traduction d'un article publié sous…"
+description: "Broche elfique en pâte polymère (Fimo) : sculpter une feuille, la colorer aux pastels et la cuire, en une heure environ."
 author: "bomber-marc"
 pubDate: 2013-04-19T17:05:00+02:00
 legacy:

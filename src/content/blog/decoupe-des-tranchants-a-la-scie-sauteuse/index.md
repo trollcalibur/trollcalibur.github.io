@@ -1,6 +1,6 @@
 ---
 title: "Découpe des tranchants à la scie sauteuse"
-description: "Pour découper les tranchants d'une épée, chacun a sa méthode : au cutter, à la pyroscie, à la ponceuse à bande … Personnellement, la méthode que j'ai trouvé la…"
+description: "Découper les tranchants d'une épée en mousse à la scie sauteuse inclinée à 45° : matériel, mode opératoire et conseils pour vos armes de GN."
 author: "Golum"
 pubDate: 2011-10-18T19:43:00+02:00
 legacy:

@@ -1,6 +1,6 @@
 ---
 title: "Le martelage - repoussage du cuir"
-description: "Les bases du martelage/repoussage du cuir par Xarkhan. Ou comment faire de beaux motifs dans vos cuirs tannés végétaux. Les outils Le marbre (ou plutôt du…"
+description: "Martelage et repoussage du cuir tanné végétal : les outils (marbre, lissettes, swivel knife, matoirs) et les bases pour réaliser de beaux motifs."
 author: "xarkhan"
 pubDate: 2011-01-10T14:51:00+01:00
 legacy:

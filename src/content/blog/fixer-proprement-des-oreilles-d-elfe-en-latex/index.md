@@ -1,6 +1,6 @@
 ---
 title: "Fixer proprement des oreilles d'elfe en latex"
-description: "Préambule Cet article est la traduction d'un article publié sous license CC BY NC SA par Kalessaradan. Vous pouvez trouver l'original (en anglais) sur…"
+description: "Poser des oreilles d'elfe en latex de façon réaliste et rapide : matériel, peinture selon la carnation et raccord invisible avant le GN."
 author: "bomber-marc"
 pubDate: 2013-04-19T16:53:00+02:00
 legacy:

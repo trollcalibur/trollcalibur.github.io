@@ -1,6 +1,6 @@
 ---
 title: "Où trouver du cuir?"
-description: "Où trouver du cuir ? Question existentielle de tout Troll qui se respecte! :arrow: Sur les pages jaunes : Cherchez \"mégisserie\", \"cuir gros\" : ce sont des…"
+description: "Où trouver du cuir pour le GN : mégisseries, grossistes, Emmaüs, vieux vêtements et boutiques en ligne, les bonnes adresses de la communauté."
 author: "sylicer"
 pubDate: 2005-04-12T21:55:00+02:00
 category: "Outils Materiaux & Produits"

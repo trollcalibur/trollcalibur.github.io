@@ -1,6 +1,6 @@
 ---
 title: "Mouler des cornes en latex"
-description: "Matériel De la plastiline, de la pâte Fimo, de la glaise; En bref, de quoi sculpter une corne. Du plâtre dur (trouvable dans la plupart des magasins de…"
+description: "Mouler des cornes en latex : sculpture du positif, moule en plâtre, tirage de la prothèse en latex et peinture, pour vos costumes de GN."
 author: "bomber-marc"
 pubDate: 2012-04-13T09:38:00+02:00
 legacy:

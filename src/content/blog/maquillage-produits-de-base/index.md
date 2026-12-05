@@ -1,6 +1,6 @@
 ---
 title: "Maquillage : Produits de base"
-description: "Cette article a pour but de recenser les produits de maquillage que j'utilise souvent, et les usages qu'on peut en faire. Largement non exausthif, il se veut…"
+description: "Collodion, faux sang, fixateurs, poudre transparente : les produits de maquillage de base pour le GN et leurs usages, pour bien débuter."
 author: "bomber-marc"
 pubDate: 2011-12-14T16:17:00+01:00
 legacy:

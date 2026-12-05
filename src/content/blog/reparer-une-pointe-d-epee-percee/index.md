@@ -1,6 +1,6 @@
 ---
 title: "Réparer une pointe d’épée percée"
-description: "Problème rencontré avec la majorité des épées artisanales : à force de chocs et de torsions, l’armature solide perce la mousse et affleure sous la couche de…"
+description: "Quand l'armature perce la mousse et le latex à la pointe d'une épée de GN : une réparation simple et définitive, sans recouper la lame."
 author: "Golum"
 pubDate: 2003-01-17T00:20:00+01:00
 legacy:

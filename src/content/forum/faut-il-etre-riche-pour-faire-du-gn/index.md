@@ -1,6 +1,6 @@
 ---
 title: "Faut-il etre riche pour faire du GN ?"
-description: "Bonjour à tous ! Je viens à peine de m'inscrire sur trollcalibur car en fait cela fait longtemps que j'entend parler de GN et j'éspère me lancer un jour, donc…"
+description: "Faut-il être riche pour faire du GN ? Débuter avec peu, costumes faits maison et récup : le GN reste accessible à tous les budgets."
 author: "Anonyme"
 pubDate: 2005-03-14T19:23:00+01:00
 category: "FAQ du GN"

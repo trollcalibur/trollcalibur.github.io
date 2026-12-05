@@ -1,6 +1,6 @@
 ---
 title: "Sangsues en latex"
-description: "Ce tutorial explique comment fabriquer un moule permettant de créer des sangsues en latex. Elles seront un accessoire original pour tout soigneur dans un…"
+description: "Sangsues en latex pour soigneur de GN : fabriquer un moule en pâte polymère, puis couler et peindre des sangsues réalistes."
 author: "bomber-marc"
 pubDate: 2013-04-22T19:54:00+02:00
 legacy:

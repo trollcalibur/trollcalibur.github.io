@@ -1,6 +1,6 @@
 ---
 title: "Besoin de conseils pour débuter"
-description: "Bonjour à tous, Depuis peu, j’ai décidé de me lancer avec un ami dans l’univers du GN orienté médiéval fantastique. Nous avons fait pas mal de recherches…"
+description: "Débuter en GN médiéval fantastique : budget, personnage, armure et choix d'un premier jeu, les conseils des membres de Trollcalibur."
 author: "khorne95"
 pubDate: 2014-04-05T19:21:00+02:00
 category: "FAQ du GN"

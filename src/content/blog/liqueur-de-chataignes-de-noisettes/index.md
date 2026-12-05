@@ -1,6 +1,6 @@
 ---
 title: "Liqueur de châtaignes / de noisettes"
-description: "Recette d'une liqueur alcoolisée à base de châtaignes ou de noisettes (à consommer avec modération). Timing La liqueur doit se préparer au minimum trois…"
+description: "Recette de liqueur de châtaignes ou de noisettes grillées à la vanille, à préparer trois semaines avant le GN. À consommer avec modération."
 author: "bomber-marc"
 pubDate: 2013-08-07T22:56:00+02:00
 legacy:

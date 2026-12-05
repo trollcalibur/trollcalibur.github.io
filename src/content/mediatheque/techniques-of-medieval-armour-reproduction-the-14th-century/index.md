@@ -1,6 +1,6 @@
 ---
 title: "Techniques Of Medieval Armour Reproduction: The 14th Century"
-description: "Un livre détaillant pièce par pièce la création d'une armure médiévale. Regorgeant de photos, c'est une véritable mine d'or d'informations détaillées. Seul…"
+description: "Techniques of Medieval Armour Reproduction, de Brian R. Price : un livre en anglais pour reproduire pièce par pièce une armure du XIVe siècle."
 author: "bomber-marc"
 pubDate: 2011-12-14T01:22:00+01:00
 book:

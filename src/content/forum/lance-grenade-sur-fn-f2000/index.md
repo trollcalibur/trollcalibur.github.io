@@ -1,6 +1,6 @@
 ---
 title: "Lance-grenade sur FN F2000"
-description: "Alors voilà, je vais vous présentai la customisation de ma réplique en photo. Au fil du temps, il prendra un look assez SF j'espère. J'avais envie de…"
+description: "Lance-grenade sous une réplique airsoft FN F2000 : fabrication d'un garde-main en PVC et pâte durcissante, pas à pas en photos."
 author: "Tiksam"
 pubDate: 2008-02-23T19:30:00+01:00
 category: "Airsoft"

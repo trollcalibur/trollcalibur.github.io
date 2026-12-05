@@ -1,6 +1,6 @@
 ---
 title: "Fixation des manches de cotte de mailles"
-description: "Comment inverser facilement, esthetiquement et solidement le sens de la maille des manches d'un haubert? Ce grand mystere est ici élucidé en quelques étapes…"
+description: "Monter les manches d'une cotte de mailles : inverser le sens de la maille d'un haubert facilement, proprement et solidement. Techniques de base et avancée."
 author: "Golum"
 pubDate: 2003-08-29T15:23:00+02:00
 legacy:

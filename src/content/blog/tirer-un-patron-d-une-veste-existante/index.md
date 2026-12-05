@@ -1,6 +1,6 @@
 ---
 title: "Tirer un patron d'une veste existante."
-description: "Comme moi, vous avez une veste qui vous va à ravir et vous aimeriez en récupérer le patron pour vous la refaire en GN sans devoir la découdre? Et bien c'est…"
+description: "Relever le patron d'une veste existante sans la découdre : une méthode pas à pas pour reproduire en version GN un vêtement qui vous va."
 author: "Tiksam"
 pubDate: 2014-11-02T10:41:00+01:00
 legacy:

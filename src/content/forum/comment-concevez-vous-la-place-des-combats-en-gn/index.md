@@ -1,6 +1,6 @@
 ---
 title: "Comment concevez-vous la place des combats en GN ?"
-description: "Comment concevez vous le visage que devraient avoir les combats en Gn ? Je ne parle pas de l'aspect technique ( coups interdits, etc...), sujets déja abordé et…"
+description: "Quelle place pour les combats en GN ? Combat beau et théâtral, réaliste, incertain, ou pas de combat du tout : le débat des joueurs."
 author: "Rohirim"
 pubDate: 2008-06-10T17:44:00+02:00
 category: "FAQ du GN"

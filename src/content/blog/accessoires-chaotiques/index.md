@@ -1,6 +1,6 @@
 ---
 title: "Accessoires chaotiques"
-description: "Note for anybody who don't understand French: you can find the English version of this tutorial on the following Facebook page. Dans cet article, vous trouverez…"
+description: "Vieillir des accessoires de GN à la chaleur : une technique simple et rapide pour des objets décrépits façon Chaos de Warhammer, de la tasse à l'armure."
 author: "bomber-marc"
 pubDate: 2017-07-16T16:29:00+02:00
 legacy:

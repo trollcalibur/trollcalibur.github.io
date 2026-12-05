@@ -1,6 +1,6 @@
 ---
 title: "prix du métal"
-description: "Salut tout le monde, Je suis en train de préparer une petite FT sur la forge à froid, histoire que les non anglophones ne se sentent pas lésés. Aussi je…"
+description: "Prix de la tôle d'aluminium et d'acier : des ordres de prix relevés par les membres pour préparer une fiche technique sur la forge à froid."
 author: "Tiksam"
 pubDate: 2005-09-10T17:42:00+02:00
 category: "Outils Materiaux & Produits"

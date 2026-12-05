@@ -1,6 +1,6 @@
 ---
 title: "Cervelière en cuir : un essai"
-description: "Je n'ai jamais osé poster ça comme tutoriel tellement c'est approximatif et moche, mais une demande sur le forum m'en donne aujourd'hui l'occasion ... Voici…"
+description: "Cervelière en cuir végétal moulé : fabrication d'un casque « bol de cuir » pour le GN, du creux de formage au trempage, à la découpe et aux finitions."
 author: "Golum"
 pubDate: 2012-02-27T14:25:00+01:00
 legacy:

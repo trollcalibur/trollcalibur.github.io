@@ -1,6 +1,6 @@
 ---
 title: "Fabrication d'épées (ici des courtes)"
-description: "Histoire de voir pas à pas, ou de voir les \"tips\" et astuces qu'on chacun peut avoir. Je vous montre comment je fais, histoire de partager. Vous aurez surtout…"
+description: "Fabrication d'épées courtes en mousse pour le GN : gabarit, découpe et tranchants, les étapes et astuces en photos."
 author: "Tiksam"
 pubDate: 2014-10-29T16:31:00+01:00
 legacy:

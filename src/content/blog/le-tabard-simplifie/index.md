@@ -1,6 +1,6 @@
 ---
 title: "Le Tabard simplifié"
-description: "C'est peut être l'élément de costume le plus simple. Il consiste en un long rectangle de tissu avec un trou pour la tête. Il peut être réalisé très rapidement…"
+description: "Tabard simplifié pour le GN : un rectangle de tissu et un trou pour la tête, aux couleurs de votre maison, par-dessus cotte de mailles ou plastron."
 author: "Golum"
 pubDate: 2003-03-02T18:20:00+01:00
 legacy:

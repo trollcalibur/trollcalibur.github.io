@@ -1,6 +1,6 @@
 ---
 title: "Apprendre à manier l'épée"
-description: "Désolé si ce n'est pas ici qu'il fallait poster ce topic... si c'est le cas, dites le moi je le posterais où il faut :D Voilà : je me disais que ça doit être…"
+description: "Apprendre à manier l'épée en GN : trouver quelqu'un pour enseigner les bases, travailler déplacements et parades, combattre sans blesser."
 author: "MissUndomiel."
 pubDate: 2007-04-12T13:40:00+02:00
 category: "FAQ du GN"

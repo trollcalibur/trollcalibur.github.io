@@ -1,6 +1,6 @@
 ---
 title: "Peut on faire du GN à tout age ?"
-description: "En vue de l'ecriture de la FAQ du GN, quelle serait votre réponse ?"
+description: "Peut-on faire du GN à tout âge ? Mineurs, accord des parents, assurance, GN d'initiation : plus de cent réponses de la communauté Trollcalibur."
 author: "Golum"
 pubDate: 2003-04-07T15:49:00+02:00
 category: "FAQ du GN"

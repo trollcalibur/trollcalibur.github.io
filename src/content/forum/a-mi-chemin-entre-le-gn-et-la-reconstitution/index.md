@@ -1,6 +1,6 @@
 ---
 title: "A mi chemin entre le GN et la reconstitution"
-description: "Bonsoir à tous. Je découvre tout juste l'univers du GN, et après pas mal de recherche je me pose quelques questions. Est ce qu'il existe une pratique ou des…"
+description: "Entre GN et reconstitution historique : SCA, GN historiques et exigences de costume, des pistes pour un jeu plus réaliste."
 author: "Skilgannon"
 pubDate: 2012-12-06T22:48:00+01:00
 category: "FAQ du GN"

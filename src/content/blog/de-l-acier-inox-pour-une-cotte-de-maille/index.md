@@ -1,6 +1,6 @@
 ---
 title: "De l'acier inox pour une cotte de maille"
-description: "Pour fabriquer ma première cotte de maille, j'ai voulu faire dans l'original et le durable. J'ai d'abord pensé à de l'aluminium riveté, mais faute de pouvoir…"
+description: "Une cotte de mailles en acier inoxydable : avantages et inconvénients de l'inox pour une cotte de GN, retour d'expérience de fabrication."
 author: "Golum"
 pubDate: 2003-03-28T12:21:00+01:00
 legacy:

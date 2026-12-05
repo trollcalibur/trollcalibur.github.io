@@ -1,6 +1,6 @@
 ---
 title: "Capuchon facile"
-description: "L’idée de faire une capuche m’est venue lors de la préparation d’un costume de gobelin. J’ai choisi de m’inspirer pour ce rôle de l’apparence des gobelins de la…"
+description: "Une capuche de gobelin en trois coutures : un capuchon facile à coudre pour votre costume de GN, même en débutant en couture."
 author: "Golum"
 pubDate: 2005-06-14T17:20:00+02:00
 legacy:

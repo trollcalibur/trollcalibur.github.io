@@ -1,6 +1,6 @@
 ---
 title: "Blessure interactive"
-description: "Cet article décrit la création d'une blessure interactive très simple, qu'on peut déposer sur un patient afin de ne pas faire semblant d'opérer \"dans le vide\"…"
+description: "Blessure interactive pour soigneur de GN : une fausse plaie souple, à rouler et à transporter, pour opérer un patient sans mimer dans le vide."
 author: "bomber-marc"
 pubDate: 2013-04-22T11:27:00+02:00
 legacy:

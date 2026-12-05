@@ -1,6 +1,6 @@
 ---
 title: "La Bible du Cuir - Part.2/2"
-description: "Cet article fait suite à La Bible du Cuir Part.1/2 et traite cette fois des différentes possibilités de mise en forme et décoration du materiau. On y abordera…"
+description: "Bible du cuir, partie 2 : couture, rivetage, mise en forme, gravure, teinture et incrustations pour travailler et décorer le cuir en GN."
 author: "Tiksam"
 pubDate: 2005-08-07T23:33:00+02:00
 legacy:

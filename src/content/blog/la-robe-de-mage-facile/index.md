@@ -1,6 +1,6 @@
 ---
 title: "La robe de mage facile"
-description: "Pour mon premier GN, j’avais choisi d’endosser le rôle d’un élémentaliste. Je me suis assez vite rendu compte que je n’avait rien pour me vêtir et que les…"
+description: "Robe de mage facile pour un premier GN : une technique de couture très simple, à partir d'un grand morceau de tissu, sans patron."
 author: "Sheppy"
 pubDate: 2006-09-22T14:12:00+02:00
 legacy:

@@ -1,6 +1,6 @@
 ---
 title: "Demi grèves en cuir bouilli"
-description: "Voici comment fabriquer de très belles grèves en cuir durci pour protéger vos tibias et cacher un peu vos « rangers » sous des dehors plus médiévaux. Moulées…"
+description: "Demi-grèves en cuir bouilli moulées sur la jambe : choix du cuir végétal, patron, bain durcisseur et mise en forme pour protéger les tibias en GN."
 author: "Golum"
 pubDate: 2004-01-07T19:51:00+01:00
 legacy:

@@ -1,6 +1,6 @@
 ---
 title: "Digicode électronique"
-description: "Ce système de simulation sert à représenter les serrures électroniques dans des contextes futuristes ou contemporains techniques. Il a été conçu à l’origine par…"
+description: "Digicode de GN : un boîtier à diode et des cartes-clés pour simuler serrures électroniques, crochetage et passe-partout en jeu futuriste."
 author: "bomber-marc"
 pubDate: 2013-04-16T21:05:00+02:00
 legacy:
