@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import { SITE_TITLE } from '../../consts';
+import { displayTitle } from '../../utils';
 
 const threads = (await getCollection('forum')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -60,7 +61,7 @@ const replyCount = (id: string) => replies[`../../content/forum/${id}/comments.j
 				{threads.map((t) => (
 					<li>
 						<a href={`/forum/${t.id}/`}>
-							<h2 class="title">{t.data.title}</h2>
+							<h2 class="title">{displayTitle(t.data)}</h2>
 							<p class="meta">
 								{t.data.category && <>{t.data.category} · </>}
 								<FormattedDate date={t.data.pubDate} /> · par {t.data.author} · {replyCount(t.id)} réponse(s)

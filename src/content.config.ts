@@ -19,6 +19,8 @@ const blog = defineCollection({
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
 			heroImage: z.optional(image()),
+			// Contenu de qualité (ex. anciens « [RESUM] ») ; pas de signe visible pour l'instant
+			featured: z.boolean().optional(),
 			legacy,
 		}),
 });
@@ -34,8 +36,42 @@ const forum = defineCollection({
 		pubDate: z.coerce.date(),
 		// Rubrique de l'ancien forum (ex. « FAQ du GN »)
 		category: z.string().optional(),
+		// Résumé soigné (ancien « [RESUM] ») ; pas de signe visible pour l'instant
+		featured: z.boolean().optional(),
 		legacy,
 	}),
+});
+
+// Médiathèque : livres et DVD utiles à l'activité. Une fiche = la notice bibliographique
+// (bloc book, complétée depuis une source ouverte) + l'avis d'époque (texte) + ses commentaires.
+// Pas de liens marchands. Publiés sous /mediatheque/.
+const mediatheque = defineCollection({
+	loader: glob({ base: './src/content/mediatheque', pattern: '**/*.{md,mdx}' }),
+	schema: ({ image }) =>
+		z.object({
+			title: z.string(),
+			description: z.string(),
+			// Auteur de l'avis (pseudo sur l'ancien site)
+			author: z.string(),
+			pubDate: z.coerce.date(),
+			featured: z.boolean().optional(),
+			book: z
+				.object({
+					kind: z.enum(['livre', 'DVD', 'autre']).default('livre'),
+					subtitle: z.string().optional(),
+					creators: z.array(z.string()).default([]),
+					publisher: z.string().optional(),
+					year: z.number().optional(),
+					pages: z.number().optional(),
+					isbn: z.string().optional(),
+					language: z.string().optional(),
+					cover: image().optional(),
+					// D'où viennent ces informations (ex. « Open Library, consulté le 05/12/2026 »)
+					source: z.string(),
+				})
+				.optional(),
+			legacy,
+		}),
 });
 
 // Pages fixes du site (ex. texte de la page d'accueil).
@@ -49,4 +85,4 @@ const pages = defineCollection({
 	}),
 });
 
-export const collections = { blog, forum, pages };
+export const collections = { blog, forum, mediatheque, pages };

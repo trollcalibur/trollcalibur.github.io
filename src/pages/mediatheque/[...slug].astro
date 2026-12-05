@@ -1,0 +1,88 @@
+---
+import { Image } from 'astro:assets';
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import Comments from '../../components/Comments.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
+import BlogPost from '../../layouts/BlogPost.astro';
+import { displayTitle } from '../../utils';
+
+export async function getStaticPaths() {
+	const items = await getCollection('mediatheque');
+	return items.map((item) => ({ params: { slug: item.id }, props: item }));
+}
+type Props = CollectionEntry<'mediatheque'>;
+
+const item = Astro.props;
+const { Content } = await render(item);
+const b = item.data.book;
+const isbnFmt = (isbn: string) =>
+	isbn.length === 13 ? `${isbn.slice(0, 3)}-${isbn.slice(3, 4)}-${isbn.slice(4, 9)}-${isbn.slice(9, 12)}-${isbn.slice(12)}` : isbn;
+---
+
+<BlogPost {...item.data} title={displayTitle(item.data)} kicker={`Médiathèque${b ? ` · ${b.kind}` : ''}`}>
+	{
+		b && (
+			<section class="fiche">
+				{b.cover && <Image src={b.cover} alt={`Couverture : ${item.data.title}`} width={220} />}
+				<dl>
+					{b.subtitle && (<><dt>Sous-titre</dt><dd>{b.subtitle}</dd></>)}
+					{b.creators.length > 0 && (<><dt>Auteur(s)</dt><dd>{b.creators.join(', ')}</dd></>)}
+					{b.publisher && (<><dt>Éditeur</dt><dd>{b.publisher}{b.year && `, ${b.year}`}</dd></>)}
+					{!b.publisher && b.year && (<><dt>Année</dt><dd>{b.year}</dd></>)}
+					{b.pages && (<><dt>Pages</dt><dd>{b.pages}</dd></>)}
+					{b.language && (<><dt>Langue</dt><dd>{b.language}</dd></>)}
+					{b.isbn && (<><dt>ISBN</dt><dd>{isbnFmt(b.isbn)}</dd></>)}
+				</dl>
+				<p class="source">Source de la notice : {b.source}</p>
+			</section>
+		)
+	}
+	<h2 class="avis">L'avis de {item.data.author} <small>(<FormattedDate date={item.data.pubDate} />)</small></h2>
+	<Content />
+	<Comments collection="mediatheque" slug={item.id} />
+</BlogPost>
+
+<style>
+	.fiche {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.5em;
+		align-items: flex-start;
+		margin-bottom: 2em;
+		padding: 1em;
+		background: #1a1a1a;
+		border-radius: 8px;
+	}
+	.fiche img {
+		border-radius: 4px;
+	}
+	dl {
+		display: grid;
+		grid-template-columns: auto 1fr;
+		gap: 0.2em 1em;
+		margin: 0;
+		font-size: 0.9em;
+		flex: 1;
+		min-width: 220px;
+	}
+	dt {
+		color: rgb(var(--gray));
+	}
+	dd {
+		margin: 0;
+	}
+	.source {
+		flex-basis: 100%;
+		margin: 0;
+		font-size: 0.75em;
+		color: rgb(var(--gray));
+	}
+	.avis {
+		font-size: 1.3em;
+	}
+	.avis small {
+		color: rgb(var(--gray));
+		font-weight: normal;
+		font-size: 0.7em;
+	}
+</style>

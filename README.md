@@ -34,7 +34,13 @@ Les articles sont listés du plus récent au plus ancien, selon `pubDate`. Ceux 
 
 Une sélection des meilleurs fils de l'ancien forum, séparée des articles, se trouve dans `src/content/forum/` (publiée sous `/forum/`). Même structure qu'un article : le premier message dans `index.md`, les réponses dans `comments.json`, et la rubrique d'origine dans le champ `category`.
 
-Le flux RSS (`/rss.xml`) réunit articles et fils du forum.
+Les fils avec `featured: true` sont des résumés : des sujets où la communauté avait fait un gros travail de synthèse (pas de signe visible pour l'instant).
+
+## Médiathèque
+
+Les livres et DVD utiles à l'activité, dans `src/content/mediatheque/` (publiés sous `/mediatheque/`). Chaque fiche contient la notice dans un bloc `book:` du frontmatter (couverture `cover.jpg`, auteurs, éditeur, année, pages, langue, ISBN, et source de la notice), puis l'avis d'époque. Pas de lien marchand.
+
+Le flux RSS (`/rss.xml`) réunit articles, fils du forum et fiches de la médiathèque.
 
 ## Accueil
 

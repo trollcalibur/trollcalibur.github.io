@@ -1,15 +1,21 @@
 import { getCollection } from 'astro:content';
 import rss from '@astrojs/rss';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { displayTitle } from '../utils';
 
-// Flux commun aux articles et aux archives du forum, du plus récent au plus ancien.
+// Flux commun aux articles, aux archives du forum et à la médiathèque, du plus récent au plus ancien.
 export async function GET(context) {
 	const items = [
-		...(await getCollection('blog')).map((p) => ({ ...p.data, link: `/blog/${p.id}/` })),
+		...(await getCollection('blog')).map((p) => ({ ...p.data, title: displayTitle(p.data), link: `/blog/${p.id}/` })),
 		...(await getCollection('forum')).map((p) => ({
 			...p.data,
-			title: `[Forum] ${p.data.title}`,
+			title: `[Forum] ${displayTitle(p.data)}`,
 			link: `/forum/${p.id}/`,
+		})),
+		...(await getCollection('mediatheque')).map((p) => ({
+			...p.data,
+			title: `[Médiathèque] ${displayTitle(p.data)}`,
+			link: `/mediatheque/${p.id}/`,
 		})),
 	].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 	return rss({

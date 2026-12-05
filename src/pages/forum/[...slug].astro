@@ -2,6 +2,7 @@
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import Comments from '../../components/Comments.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
+import { displayTitle } from '../../utils';
 
 export async function getStaticPaths() {
 	const threads = await getCollection('forum');
@@ -17,7 +18,7 @@ const { Content } = await render(thread);
 const kicker = ['Archives du forum', thread.data.category].filter(Boolean).join(' · ');
 ---
 
-<BlogPost {...thread.data} kicker={kicker}>
+<BlogPost {...thread.data} title={displayTitle(thread.data)} kicker={kicker}>
 	<Content />
 	<Comments collection="forum" slug={thread.id} heading="Réponses" />
 </BlogPost>

@@ -6,6 +6,7 @@ import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+import { displayTitle } from '../../utils';
 
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -99,7 +100,7 @@ const posts = (await getCollection('blog')).sort(
 								{post.data.heroImage && (
 									<Image width={720} height={360} src={post.data.heroImage} alt="" />
 								)}
-								<h4 class="title">{post.data.title}</h4>
+								<h4 class="title">{displayTitle(post.data)}</h4>
 								<p class="date">
 									<FormattedDate date={post.data.pubDate} /> · par {post.data.author}
 								</p>
