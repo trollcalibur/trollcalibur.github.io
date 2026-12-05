@@ -128,9 +128,13 @@ pour graver des motifs, 3 méthode possible :
 
 ![](./images/161220122330.jpg)
 
+[Vidéo YouTube : gravure mousse à la fraiseuse](https://www.youtube.com/watch?v=BAS708Yhr24)
+
 \-la pyrogravure, avec un fer à souder ou un pyrograveur : c'est très rapide, mais ça pue et il y a un risque de brulure.
 
 ![](./images/161220122325.jpg)
+
+[Vidéo YouTube : pyrogravure mousse effet bois](https://www.youtube.com/watch?v=Sv_rk2GVmfE)
 
 ... c'est un peut laissé au choix de l'utilisateur... et aussi selon la qualité des mousses, certaine se pyrograve facilement ou se déchiquète avec une fraise ou l'inverse.
 

@@ -48,6 +48,8 @@ Ceci dit ça marche aussi pour les adultes :
 
 ## Démonstration avec propulseur mâle
 
+[Vidéo YouTube : demopropulseur](https://www.youtube.com/watch?v=0Ilox4KBeG4)
+
 ![](./images/bottepaille1.jpg)
 
 Pour la fabrication du javelot (sagaie), je vous renvoi sur [http://paleosite.free.fr/propulseur/fabrication/fabragai.htm](http://paleosite.free.fr/propulseur/fabrication/fabragai.htm "http://paleosite.free.fr/propulseur/fabrication/fabragai.htm") qui explique ça très bien.
