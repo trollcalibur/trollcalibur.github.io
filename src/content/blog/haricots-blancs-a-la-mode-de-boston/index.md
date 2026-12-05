@@ -2,6 +2,7 @@
 title: "Haricots blancs à la mode de Boston"
 description: "Recette des haricots blancs à la mode de Boston, à la mélasse : un peu d'histoire, les ingrédients et la marche à suivre pour la cuisine de camp."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2013-08-08T21:40:00+02:00
 legacy:
   nodeId: 7529

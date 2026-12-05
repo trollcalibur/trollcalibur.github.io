@@ -2,6 +2,7 @@
 title: "Mouler des cornes en latex"
 description: "Mouler des cornes en latex : sculpture du positif, moule en plâtre, tirage de la prothèse en latex et peinture, pour vos costumes de GN."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2012-04-13T09:38:00+02:00
 legacy:
   nodeId: 6945

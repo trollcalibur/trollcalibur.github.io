@@ -2,6 +2,7 @@
 title: "Images de musée à disposition"
 description: "Le musée J. Paul Getty met ses œuvres numérisées en libre accès : manuscrits et peintures en haute définition pour vos décors et accessoires de GN."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2013-09-18T00:07:00+02:00
 legacy:
   nodeId: 7657

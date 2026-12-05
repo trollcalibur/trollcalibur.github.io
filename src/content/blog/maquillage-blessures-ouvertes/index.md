@@ -2,6 +2,7 @@
 title: "Maquillage: Blessures ouvertes"
 description: "Maquillage de blessures ouvertes pour le GN : latex, papier toilette, fards et faux sang pour une plaie réaliste, étape par étape."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2012-03-26T22:59:00+02:00
 legacy:
   nodeId: 6970

@@ -2,6 +2,7 @@
 title: "Maquillage : Produits de base"
 description: "Collodion, faux sang, fixateurs, poudre transparente : les produits de maquillage de base pour le GN et leurs usages, pour bien débuter."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2011-12-14T16:17:00+01:00
 legacy:
   nodeId: 6710

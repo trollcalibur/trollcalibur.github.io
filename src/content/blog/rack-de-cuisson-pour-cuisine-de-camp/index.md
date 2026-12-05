@@ -2,6 +2,7 @@
 title: "Rack de cuisson pour cuisine de camp"
 description: "Rack de cuisson pour la cuisine de camp : un support en tuyaux d'acier et chaînes pour suspendre les marmites au-dessus du feu en GN."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2013-04-11T19:10:00+02:00
 legacy:
   nodeId: 7452

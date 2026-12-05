@@ -2,6 +2,7 @@
 title: "Fixer proprement des oreilles d'elfe en latex"
 description: "Poser des oreilles d'elfe en latex de façon réaliste et rapide : matériel, peinture selon la carnation et raccord invisible avant le GN."
 author: "bomber-marc"
+license: "CC BY-NC-SA 4.0"
 pubDate: 2013-04-19T16:53:00+02:00
 legacy:
   nodeId: 7481
