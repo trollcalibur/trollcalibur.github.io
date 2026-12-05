@@ -1,6 +1,7 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import Comments from '../../components/Comments.astro';
+import Licence from '../../components/Licence.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
 import { displayTitle } from '../../utils';
 
@@ -24,6 +25,7 @@ const { Content } = await render(post);
 			Retrouvez {post.data.author} sur son site : <a href={post.data.authorSite.url} rel="noopener">{post.data.authorSite.name}</a>
 		</p>
 	)}
+	{post.data.license && <Licence author={post.data.author} license={post.data.license} />}
 	<Comments collection="blog" slug={post.id} />
 </BlogPost>
 

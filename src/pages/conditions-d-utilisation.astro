@@ -1,0 +1,14 @@
+---
+// Conditions d'utilisation (mention d'origine de l'ancien site, avec « sauf mention contraire ») :
+// texte dans src/content/pages/conditions-d-utilisation.md, lien dans le pied de page.
+import { getEntry, render } from 'astro:content';
+import BlogPost from '../layouts/BlogPost.astro';
+
+const page = await getEntry('pages', 'conditions-d-utilisation');
+if (!page) throw new Error('src/content/pages/conditions-d-utilisation.md introuvable');
+const { Content } = await render(page);
+---
+
+<BlogPost {...page.data}>
+	<Content />
+</BlogPost>

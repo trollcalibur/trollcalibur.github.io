@@ -1,0 +1,68 @@
+---
+// Encart de licence sous un article dont l'auteur a choisi une licence libre (champ `license`).
+interface Props {
+	author: string;
+	license: 'CC BY-NC-SA 4.0';
+}
+const { author } = Astro.props;
+const url = 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr';
+---
+
+<aside class="licence" id="licence" data-pagefind-ignore>
+	<a class="pictos" href={url} rel="license noopener" target="_blank" aria-label="Licence Creative Commons BY-NC-SA 4.0">
+		<span title="Creative Commons">cc</span>
+		<span title="Attribution">by</span>
+		<span title="Pas d'utilisation commerciale">nc</span>
+		<span title="Partage dans les mêmes conditions">sa</span>
+	</a>
+	<p>
+		Texte de {author} sous licence <a href={url} rel="license noopener" target="_blank">Creative Commons BY-NC-SA 4.0</a>.
+		Vous pouvez le copier, l'adapter et le partager, sans usage commercial, en citant {author} et Trollcalibur,
+		et sous la même licence.
+	</p>
+</aside>
+
+<style>
+	.licence {
+		display: flex;
+		align-items: center;
+		gap: 1em;
+		margin-top: 2.5em;
+		padding: 0.9em 1.1em;
+		background: var(--pierre-2);
+		border-left: 3px solid var(--vert);
+		border-radius: 4px;
+		font-family: var(--font-texte);
+		font-size: 0.82em;
+		line-height: 1.5;
+		color: var(--gris-texte);
+	}
+	.licence p {
+		margin: 0;
+	}
+	.pictos {
+		display: flex;
+		gap: 0.25em;
+		flex-shrink: 0;
+		text-decoration: none;
+	}
+	.pictos span {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.9em;
+		height: 1.9em;
+		border: 1.5px solid var(--vert);
+		border-radius: 50%;
+		color: var(--vert);
+		font-weight: 700;
+		font-size: 0.85em;
+		letter-spacing: -0.02em;
+	}
+	@media (max-width: 520px) {
+		.licence {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+	}
+</style>
