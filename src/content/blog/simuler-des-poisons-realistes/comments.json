@@ -1,0 +1,44 @@
+[
+	{
+		"id": 74264,
+		"author": "Neeshka",
+		"date": "2011-12-20T11:54:00+01:00",
+		"text": "Euh je serais pour limiter l'accès à cet article si possible, parceque tu décrit quand même les méthodes de fabrication ..."
+	},
+	{
+		"id": 74265,
+		"author": "Tilleul",
+		"date": "2011-12-20T12:15:00+01:00",
+		"text": "Ce sont des informations que toute personne avec un tant soit peu de culture générale connait. Rien de secret la dedans.\n\nEt il est gentil, il n'a pas parlé du ricin, de l'insuline, du potassium et de la toxine botulique ;)"
+	},
+	{
+		"id": 74267,
+		"author": "orion",
+		"date": "2011-12-20T12:20:00+01:00",
+		"text": "allez, rappelez vous votre jeunesse :\n\nDans un grand bol de strychnine\nDélayez de la morphine\nFaites tiédir à la casserole\nUn bon verre de pétrole\nOh, je vais en mettre deux !\n\nQuelques gouttes de ciguë\nDe la bave de sangsue\nUn scorpion coupé très fin\n\\>Et un peu de poivre en grains\nNon !\n\\>Ah ?! Bon...\n\nÉmiettez votre arsenic\nDans un verre de narcotique\nDeux cuillères de purgatif\nOn fait bouillir à feu vif\nOh, je vais en mettre trois\n\nDans un petit plat à part\nTiédir du sang de lézard\nLa valeur d'un dé à coudre\n\\>Et un peu de sucre en poudre\nNon !\n\\>Ah ?! bon !\n\nVous versez la mort aux rats\nDans du venin de cobra\nPour adoucir le mélange\nPressez trois quartiers d'orange\nOh, je vais en mettre un seul\n\nDécorez de fruits confits\nMoisis dans du vert de gris\nTant que votre patte est molle\n\\>Et un peu de vitriol\nNon ! euh ... Oui !!!\n\\>Ah, je savais bien que ça serait bon\n\nLe pudding à l'arsenic\nNous permet ce pronostic\nDemain sur les bords du Nil\nQue mangeront les crocodiles ?\n\nDes-Gau-lois !"
+	},
+	{
+		"id": 74271,
+		"author": "Arphyss",
+		"date": "2011-12-20T13:44:00+01:00",
+		"text": "Ouais le puding à l'arsenic ! Je vais avoir la chanson dans la tête toute l'après-midi...\n\nSinon je suis assez d'accord de faire disparaître les vraies recettes trop explicites. (il faut néanmoins laisser certains renseignements qui peuvent être utiles pour le gameplay si les empoisonneurs ont la possibilité de fabriquer leur faux poison en jeu). C'est surtout pour éviter toute confusion auprès d'un public novice ou peu averti. Et je ne peux pas le faire moi-même."
+	},
+	{
+		"id": 74273,
+		"author": "Golum",
+		"date": "2011-12-20T14:00:00+01:00",
+		"text": "Propose les modifs, je ferai les modifications ;)"
+	},
+	{
+		"id": 74275,
+		"author": "Tilleul",
+		"date": "2011-12-20T16:13:00+01:00",
+		"text": "J'imagine effectivement que ce serai fâcheux d'avoir un sombre décérébré confondant la recette du poison avec la fausse recette -\\_-"
+	},
+	{
+		"id": 74282,
+		"author": "briareos",
+		"date": "2011-12-20T23:04:00+01:00",
+		"text": "dison que les détails sur l'extraction devrais être : \"extrait de tel plante\", sans précision sur la partie de la plante et sur le mode d'extraction.\n\nNotez que dans les bouquin de Jules Verne, il y a des description très précise de la fabrication de la nitroglycérine et du TNT... et j'ai trouvé le protocole de fabrication de la poudre noire dans un roman de la bibliothèque verte.\n\npour l'arsenic (et certains métaux lourd), un symptôme spécifique d'empoisonnement (pour des empoisonnement à dose subaigue) est l'apparition de bande blanchatre sur les ongles."
+	}
+]
