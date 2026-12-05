@@ -3,6 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "0 4 */3 * *" # tous les 3 jours vers 4 h UTC : nouveau tirage de « Sortis de la forge »
   workflow_dispatch:
 
 permissions:

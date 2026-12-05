@@ -9,6 +9,22 @@ import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TAGLINE, SITE_TITLE } from '../consts';
 
 const articles = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+// « Sortis de la forge » : 6 articles tirés au sort à chaque construction du site
+// (reconstruction automatique tous les 3 jours, voir .github/workflows/deploy.yml).
+// Le tirage se fait parmi les articles marqués `featured: true` ; s'il y en a moins
+// de 6, on complète au hasard avec les autres articles.
+const melanger = <T,>(liste: T[]) => {
+	const copie = [...liste];
+	for (let i = copie.length - 1; i > 0; i--) {
+		const j = Math.floor(Math.random() * (i + 1));
+		[copie[i], copie[j]] = [copie[j], copie[i]];
+	}
+	return copie;
+};
+const enAvant = [
+	...melanger(articles.filter((a) => a.data.featured)),
+	...melanger(articles.filter((a) => !a.data.featured)),
+].slice(0, 6);
 const nbForum = (await getCollection('forum')).length;
 const nbMediatheque = (await getCollection('mediatheque')).length;
 const pluriel = (n: number, s: string, p: string) => `${n} ${n > 1 ? p : s}`;
@@ -182,7 +198,7 @@ const pluriel = (n: number, s: string, p: string) => `${n} ${n > 1 ? p : s}`;
 			<section>
 				<div class="titre-section"><h2>Sortis de la forge</h2></div>
 				<ul class="grille">
-					{articles.slice(0, 6).map((post) => (
+					{enAvant.map((post) => (
 						<li><CarteArticle post={post} /></li>
 					))}
 				</ul>
