@@ -1,0 +1,110 @@
+[
+	{
+		"id": 80456,
+		"author": "Arphyss",
+		"date": "2013-09-10T19:52:00+02:00",
+		"text": "Le coup du tape à l'envers, c'est juste du pur génie !! Bravo !\n\nEn plus on peut réutiliser l'idée pour des textures différentes pour le fourreau, pas que bois."
+	},
+	{
+		"id": 80457,
+		"author": "briareos",
+		"date": "2013-09-10T20:37:00+02:00",
+		"text": "effectivement en collant des petits morceaux de mousse au lieu de bandes, on doit pouvoir faire un rendu écaille : poisson, tortue, dragon... il faudrait essayer.\n\ntu es volontaire ? :D"
+	},
+	{
+		"id": 80458,
+		"author": "Arphyss",
+		"date": "2013-09-11T09:10:00+02:00",
+		"text": "J'avais même pas pensé à des rendus organiques, plutôt métal ou cuir avec du vrai cuir; c'est plus facile pour le cuir avec cette méthode qu'en fabriquant une chaussette approximative et mal ajustée, surtout si on utilise des chutes. Mais un rendu écaille, que oui ! Pour un homme-lézard c'est le top ! Ou un héros tueur de monstre, etc.\n\nL'intérêt de cette méthode est qu'on peut utiliser de la mousse mais aussi d'autres matériaux très facilement, comme des papiers déco texturés ou des tissus fantaisies. On peut aussi intégrer du lino ou un autre matériau semi-rigide pour pas que le fourreau devienne tout mou une fois la lame retirée. Et on a aussi la possibilité de parer voir même frapper avec un foureau imitation bois peut-être !"
+	},
+	{
+		"id": 80460,
+		"author": "Grom",
+		"date": "2013-09-11T19:44:00+02:00",
+		"text": "C'est vraiment sympa ça: j'avais il y a longtemps vu une arme équipée d'un tel fourreau, et du coup le joueur s'en servait comme seconde main; En incorporant une fibre sur une des faces ça devrait même pouvoir tenir aussi bien qu'une épée...\n\nPetite question: du coup, l'intérieur du fourreau, qui est en contact avec la lame de ton épée, est donc en tape (face lisse)? Le tissu sert donc de renfort à l'ensemble?"
+	},
+	{
+		"id": 80462,
+		"author": "briareos",
+		"date": "2013-09-11T21:43:00+02:00",
+		"text": "le fourreau est effectivement suffisament rigide pour parrer. la mousse evazote est un peu trop dense pour faire une arme de gn habituellement, mais comme justement il n'y a pas d'âme dedans, le foureau se déforme lors de la frappe et ça ne fait pas mal.\n\nle tissu sert surtout de suport pour coller la mousse ou un autre matériaux à sa surface."
+	},
+	{
+		"id": 80520,
+		"author": "moloch",
+		"date": "2013-09-20T16:06:00+02:00",
+		"text": "C'est un peu hors sujet mais il y aurait moyen d'avoir quelques photos, voir une petite ft pour la fabrication de ton épée canne.\n\nElle est très intéressante et je me pose quelques interrogation concernant sa réalisation.\n\nJe suppose que tu utilise une ame de fibre de verre mais quelle forme ?\n\n\\- latte, âme carré, jonc ?\n\nLe nombre de couche, les épaisseurs et le type de mousse ?\n\n\\- plastazote, evazote, autre ?"
+	},
+	{
+		"id": 80524,
+		"author": "Bigoute",
+		"date": "2013-09-20T22:32:00+02:00",
+		"text": "La fabrication de l'épée est très probablement comme toute épée de base, je ne pense pas qu'il y ait là une formule différente du traditionnel jonc FdV + plastazote. Après, je laisse à Briareos le soin de confirmer."
+	},
+	{
+		"id": 80526,
+		"author": "briareos",
+		"date": "2013-09-20T23:49:00+02:00",
+		"text": "jonc classique fibre de verre, Sandwitch de 3 couches de mousse plastazote densité 40, pointe renforcé avec 2 feuilles d'éva 3 mm insèrées autour de la couche de plastazote centrale et renfort de bande de toile coton sur chaque face  de la couche de plastazote centrale. Comme il y a 6 mm d'évazote en plus sur la pointe, après collage, elle est plus épaisse : j'enlève 3mm de plastazote de chaque côté de la pointe avec une ponceuse à bande pour faire disparaitre ce bourrelet à la pointe.\n\nconcernant la forme de la lame, je suis parti de rectangles de plastazote, puis une fois assemblés et colés, j'ai tracé la forme de la lame souhaitée et abrasé la mousse à la ponceuse à bande juqu'à obtenir la forme tracée. une fois que j'ai eu la bonne forme, j'ai tracé les limites des tranchants avec un feutre, puis aiguisé les tranchants avec la ponceuse à bande : la taille des tranchants à la ponçeuse donne un finis très propre, mais il nécessite un peu de pratique (on peut facilement foirer les premières lames) pour le maitriser.\n\naprès sculpture de la lame à la ponceuse, j'ai recouvert la lame d'un bas nylon (technique de gurglash), non pas pour cacher des défauts mais parce que je trouve que la durabilité du latexage est meilleur et que la restauration d'une lame est facilitée. la lame a ensuite été latexée avec du latex teinté en noir avec de l'encre de chine, et une dernière couche de peinture acrylique élastomère teinté dans la masse avec de la poudre d'alu  a été appliqué au pinceau brosse par tapotage. j'ai également brossé à sec les tranchant avec la peinture élastomère alu.\n\nmais j'ai pas fait de photo de la fabrication."
+	},
+	{
+		"id": 80528,
+		"author": "moloch",
+		"date": "2013-09-21T11:22:00+02:00",
+		"text": "Merci bien briareos, j'avais un petit doute sur le type d'âme suite au discussion qu'il y avait eu sur la fabrication d'épée fine.\n\nJe compte me préparer un Zatoichi avec un effet bois laqué en m'inspirant de ton idée de fourreau ajusté.\n\nJe comptais utilisais de la latte de fibre de verre de manière à limité la fléxibilité de l'arme au minimum afin d'éviter l'effet fouettage et ainsi pouvoir travaillé avec une épaisseur approchant les 30 mm pour rester 'safe'.\n\nSi mon projet cet hiver avance bien je posterai un rendu de tout ça ( du moins si j'arrive à trouver le carton ou l'appareil photo à été rangé; vive les joies des déménagement imprévu et de la marmaille qui court partout ^^ ).\n\nEn tout cas félicitations pour cette idée de fourreau ajusté et encore bravo pour tes réalisations !"
+	},
+	{
+		"id": 80530,
+		"author": "briareos",
+		"date": "2013-09-21T13:54:00+02:00",
+		"text": "merci, mais en quoi une latte limite le fouettage ?\n\net Zatoichi, c'est un film, je ne crois pas que ça designe un sabre."
+	},
+	{
+		"id": 80532,
+		"author": "moloch",
+		"date": "2013-09-21T16:49:00+02:00",
+		"text": "Il me semble que la latte de fibre de verre soit moins souple qu'un jonc de fibre de verre à épaisseur égale, ce qui m'aurait permis de ne pas utikliser une jonc de 10mm mais une latte (donc de forme rectangulaire) de 8mmsur sa plus petite dimension, pour un poids proche.\n\nCe qui était resortit de la lecture d'un sujet sur les épées sur l'estoc, la technique permetté de fabriqué une épée 'safe' mais plus fine.\n\nC'est avant tout un essai hivernale, je verrai bien ce qui en ressort de cette tentative.\n\nEffectivement pour le nom c'est plus un Shirasaya que je cherche à produire, j'avoue ne pas avoir tellement chercher sur le web concernant le nom d'une telle arme :P ."
+	},
+	{
+		"id": 80533,
+		"author": "briareos",
+		"date": "2013-09-21T18:54:00+02:00",
+		"text": "probalement que la latte fouettera moins dans la direction ou elle est plus épaisse, mais plus dans la direction où elle est moins épaisse.\n\npar contre, réaliser une arme courbe est toujours délicat... mais il me semble que les lattes courbes existent."
+	},
+	{
+		"id": 80535,
+		"author": "moloch",
+		"date": "2013-09-21T23:28:00+02:00",
+		"text": "Merci bien pour la confirmation."
+	},
+	{
+		"id": 81777,
+		"author": "Kardan",
+		"date": "2014-07-07T20:29:00+02:00",
+		"text": "Désolé de déterrer ce post ^^' , mais est'ce que tu pence que cette technique puisse être appliquable pour faire un manche  (de hache par exemble) immitation bois, Briareos?"
+	},
+	{
+		"id": 81778,
+		"author": "ptite-patate",
+		"date": "2014-07-07T21:56:00+02:00",
+		"text": "Kardan, il y a une FT sur l'imitation bois: [https://trollcalibur.github.io/blog/imitation-bois/](/blog/imitation-bois/)"
+	},
+	{
+		"id": 81779,
+		"author": "Kardan",
+		"date": "2014-07-10T23:37:00+02:00",
+		"text": "Oui, je l'avais déjà lu, je me demandais juste si la technique utilisée pouvais constituer une deuxième méthode d'imitation du bois pour les manches. Aprés tout, vive la diversité =)\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nBon alors j'ai tenté sur un manche,, voilà le résultat (je n'ai réussit qu'à mettre un lien vers un hébergeur désolé):\n\n[http://www.hostingpics.net/viewer.php?id=215942IMG0508.jpg](http://www.hostingpics.net/viewer.php?id=215942IMG0508.jpg)\n\nPour une première arme de gn (hé oui que voulez vous ... ), je trouve le résultat assez réussit =). Merci Briareos pour l'astuce =). Plus qu'à voir si ça vas tenir à l'usage, mais ça à l'air solide, et avec du latex par dessus, ça risque d'encore mieux tenir =)"
+	},
+	{
+		"id": 81791,
+		"author": "briareos",
+		"date": "2014-07-10T23:49:00+02:00",
+		"text": "pour poster une image :  appui sur le bouton image , puis \"explorer le serveur\", puis \"transfert de fichier\", puis choisir le fichier image (maximum 600x480 pixels), puis \"insèrer fichier\" et \"OK\"."
+	},
+	{
+		"id": 81793,
+		"author": "Kardan",
+		"date": "2014-07-11T13:03:00+02:00",
+		"text": "Merci, bon bah voilà le résultat =)\n\n[![](/images/legacy/7637/Manche_m_thode_Briareos.jpg)](/images/legacy/7637/Manche_m_thode_Briareos.jpg)"
+	}
+]
