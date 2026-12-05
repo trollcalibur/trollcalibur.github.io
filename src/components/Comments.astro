@@ -1,5 +1,6 @@
 ---
-// Affiche les commentaires d'un article, lus dans src/content/blog/<slug>/comments.json
+// Affiche les commentaires d'un article ou les réponses d'un sujet de forum,
+// lus dans src/content/<collection>/<slug>/comments.json
 import { marked } from 'marked';
 import FormattedDate from './FormattedDate.astro';
 
@@ -10,17 +11,21 @@ interface Comment {
 	text: string;
 }
 interface Props {
+	collection: 'blog' | 'forum';
 	slug: string;
+	// Titre de la section : « Commentaires » (articles) ou « Réponses » (forum)
+	heading?: string;
 }
 
-const files = import.meta.glob<{ default: Comment[] }>('../content/blog/*/comments.json', { eager: true });
-const comments = files[`../content/blog/${Astro.props.slug}/comments.json`]?.default ?? [];
+const { collection, slug, heading = 'Commentaires' } = Astro.props;
+const files = import.meta.glob<{ default: Comment[] }>('../content/{blog,forum}/*/comments.json', { eager: true });
+const comments = files[`../content/${collection}/${slug}/comments.json`]?.default ?? [];
 ---
 
 {
 	comments.length > 0 && (
 		<section class="comments">
-			<h2>Commentaires ({comments.length})</h2>
+			<h2>{heading} ({comments.length})</h2>
 			{comments.map((c) => (
 				<article class="comment" id={c.id ? `comment-${c.id}` : undefined}>
 					<p class="meta">

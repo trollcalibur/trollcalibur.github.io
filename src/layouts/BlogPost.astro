@@ -7,9 +7,13 @@ import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
 
-type Props = CollectionEntry<'blog'>['data'];
+type Props = Omit<CollectionEntry<'blog'>['data'], 'legacy' | 'updatedDate' | 'heroImage'> &
+	Partial<Pick<CollectionEntry<'blog'>['data'], 'updatedDate' | 'heroImage'>> & {
+		// Bandeau au-dessus du titre (ex. « Archives du forum · FAQ du GN »)
+		kicker?: string;
+	};
 
-const { title, description, author, pubDate, updatedDate, heroImage } = Astro.props;
+const { title, description, author, pubDate, updatedDate, heroImage, kicker } = Astro.props;
 ---
 
 <html lang="fr">
@@ -50,6 +54,13 @@ const { title, description, author, pubDate, updatedDate, heroImage } = Astro.pr
 				margin-bottom: 0.5em;
 				color: rgb(var(--gray));
 			}
+			.kicker {
+				margin-bottom: 0.5em;
+				color: var(--accent);
+				font-size: 0.8em;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+			}
 			.last-updated-on {
 				font-style: italic;
 			}
@@ -65,6 +76,7 @@ const { title, description, author, pubDate, updatedDate, heroImage } = Astro.pr
 				</div>
 				<div class="prose">
 					<div class="title">
+						{kicker && <div class="kicker">{kicker}</div>}
 						<div class="date">
 							<FormattedDate date={pubDate} />
 							{author && <span class="author"> · par {author}</span>}

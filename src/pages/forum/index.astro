@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
+import Header from '../../components/Header.astro';
+import { SITE_TITLE } from '../../consts';
+
+const threads = (await getCollection('forum')).sort(
+	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+const replies = import.meta.glob<{ default: unknown[] }>('../../content/forum/*/comments.json', { eager: true });
+const replyCount = (id: string) => replies[`../../content/forum/${id}/comments.json`]?.default.length ?? 0;
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={`Archives du forum | ${SITE_TITLE}`}
+			description="Une sélection des meilleurs fils de discussion de l'ancien forum Trollcalibur."
+		/>
+		<style>
+			ul {
+				list-style: none;
+				padding: 0;
+			}
+			li {
+				margin: 0 0 1.2em 0;
+			}
+			li a {
+				text-decoration: none;
+			}
+			.title {
+				margin: 0;
+				font-size: 1.2em;
+				color: rgb(var(--black));
+			}
+			li a:hover .title {
+				color: var(--link);
+			}
+			.meta {
+				margin: 0;
+				color: rgb(var(--gray));
+				font-size: 0.85em;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Archives du forum</h1>
+			<p>
+				Le forum, c'était le creuset de Trollcalibur : des discussions spontanées, parfois
+				enflammées, souvent passionnantes. Voici une sélection des meilleurs fils, avec leurs
+				réponses d'époque.
+			</p>
+			{threads.length === 0 && <p>Les premiers fils arrivent bientôt.</p>}
+			<ul>
+				{threads.map((t) => (
+					<li>
+						<a href={`/forum/${t.id}/`}>
+							<h2 class="title">{t.data.title}</h2>
+							<p class="meta">
+								{t.data.category && <>{t.data.category} · </>}
+								<FormattedDate date={t.data.pubDate} /> · par {t.data.author} · {replyCount(t.id)} réponse(s)
+							</p>
+						</a>
+					</li>
+				))}
+			</ul>
+		</main>
+		<Footer />
+	</body>
+</html>

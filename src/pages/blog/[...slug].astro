@@ -18,5 +18,5 @@ const { Content } = await render(post);
 
 <BlogPost {...post.data}>
 	<Content />
-	<Comments slug={post.id} />
+	<Comments collection="blog" slug={post.id} />
 </BlogPost>

@@ -30,6 +30,14 @@ pubDate: 2026-12-05
 
 Les articles sont listés du plus récent au plus ancien, selon `pubDate`. Ceux repris de l'ancien site gardent leur date d'origine et un champ `legacy` (numéro du contenu sur l'ancien site).
 
+## Archives du forum
+
+Une sélection des meilleurs fils de l'ancien forum, séparée des articles, se trouve dans `src/content/forum/` (publiée sous `/forum/`). Même structure qu'un article : le premier message dans `index.md`, les réponses dans `comments.json`, et la rubrique d'origine dans le champ `category`.
+
+Le flux RSS (`/rss.xml`) réunit articles et fils du forum.
+
+## Accueil
+
 Le texte de la page d'accueil se trouve dans `src/content/pages/accueil.md`.
 
 ## Commandes

@@ -1,0 +1,23 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import Comments from '../../components/Comments.astro';
+import BlogPost from '../../layouts/BlogPost.astro';
+
+export async function getStaticPaths() {
+	const threads = await getCollection('forum');
+	return threads.map((thread) => ({
+		params: { slug: thread.id },
+		props: thread,
+	}));
+}
+type Props = CollectionEntry<'forum'>;
+
+const thread = Astro.props;
+const { Content } = await render(thread);
+const kicker = ['Archives du forum', thread.data.category].filter(Boolean).join(' · ');
+---
+
+<BlogPost {...thread.data} kicker={kicker}>
+	<Content />
+	<Comments collection="forum" slug={thread.id} heading="Réponses" />
+</BlogPost>
