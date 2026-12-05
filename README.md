@@ -1,63 +1,47 @@
-# Astro Starter Kit: Blog
+# Trollcalibur — L'Atelier des Jeux de Rôles Grandeur Nature
 
-```sh
-npm create astro@latest -- --template blog
+Blog de Trollcalibur, la base de connaissances consacrée à la fabrication du matériel et des décors pour le jeu de rôle grandeur nature (GN) : cuir, métal, latex, mousse… pour réaliser armes, armures, costumes, accessoires et décors.
+
+Né en 2003, le site communautaire s'est éteint peu à peu. Cette version, statique et non communautaire, rassemble le meilleur de ses tutoriels, avec leurs commentaires d'époque.
+
+👉 **https://trollcalibur.github.io**
+
+## Écrire un article
+
+Chaque article a son propre dossier dans `src/content/blog/` :
+
+```
+src/content/blog/mon-article/
+├── index.md          l'article
+├── images/           ses images, appelées en ./images/nom.jpg
+└── comments.json     ses commentaires (facultatif)
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+En-tête de `index.md` :
 
-Features:
-
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and Open Graph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── content/
-│   ├── layouts/
-│   └── pages/
-├── astro.config.mjs
-├── README.md
-├── package.json
-└── tsconfig.json
+```markdown
+---
+title: "Titre de l'article"
+description: "Résumé court (liste des articles, flux RSS)."
+author: "Golum"
+pubDate: 2026-12-05
+---
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Les articles sont listés du plus récent au plus ancien, selon `pubDate`. Ceux repris de l'ancien site gardent leur date d'origine et un champ `legacy` (numéro du contenu sur l'ancien site).
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+Le texte de la page d'accueil se trouve dans `src/content/pages/accueil.md`.
 
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
+## Commandes
 
-Any static assets, like images, can be placed in the `public/` directory.
+| Commande | Action |
+|---|---|
+| `npm install` | Installe les dépendances |
+| `npm run dev` | Aperçu local sur http://localhost:4321 |
+| `npm run build` | Construit le site dans `dist/` |
 
-## 🧞 Commands
+## Publication
 
-All commands are run from the root of the project, from a terminal:
+Chaque push sur `main` construit et publie le site sur GitHub Pages (`.github/workflows/deploy.yml`).
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
-
-## Credit
-
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+Site réalisé avec [Astro](https://astro.build).
