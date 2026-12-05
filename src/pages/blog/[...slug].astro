@@ -19,5 +19,19 @@ const { Content } = await render(post);
 
 <BlogPost {...post.data} title={displayTitle(post.data)}>
 	<Content />
+	{post.data.authorSite && (
+		<p class="author-site">
+			Retrouvez {post.data.author} sur son site : <a href={post.data.authorSite.url} rel="noopener">{post.data.authorSite.name}</a>
+		</p>
+	)}
 	<Comments collection="blog" slug={post.id} />
 </BlogPost>
+
+<style>
+	.author-site {
+		margin-top: 2em;
+		padding-top: 1em;
+		border-top: 1px solid rgb(var(--gray-light));
+		font-style: italic;
+	}
+</style>

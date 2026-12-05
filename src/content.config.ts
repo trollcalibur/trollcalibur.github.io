@@ -21,6 +21,8 @@ const blog = defineCollection({
 			heroImage: z.optional(image()),
 			// Contenu de qualité (ex. anciens « [RESUM] ») ; pas de signe visible pour l'instant
 			featured: z.boolean().optional(),
+			// Site personnel de l'auteur, toujours en ligne : lien affiché sous l'article
+			authorSite: z.object({ name: z.string(), url: z.string().url() }).optional(),
 			legacy,
 		}),
 });
