@@ -1,0 +1,128 @@
+[
+	{
+		"id": 72351,
+		"author": "Tilleul",
+		"date": "2011-07-07T11:22:00+02:00",
+		"text": "Ps: si des personnes sont intéressées par participer à ce style de réflexions, qu'elle me contacte par mp. On pourrait essayer de faire ensemble d'autres articles."
+	},
+	{
+		"id": 72360,
+		"author": "Graziella",
+		"date": "2011-07-08T15:37:00+02:00",
+		"text": "Salut Tilleul,\n\nJe sais que Baptiste d'Electro Gn avait fait une conférence  aux Gniales sur la fiche de personnage.\n\nJe pense que tu peux le contacter via le site Electro-GN .\n\nIl existe aussi une histoire de P.I.P dans le milieu du GN (faut trier...)\n\n[http://www.asso-role.fr/phpBB/viewtopic.php?t=3737](http://www.asso-role.fr/phpBB/viewtopic.php?t=3737)\n\nFredou a aussi fait un article à ce sujet et accesssible en ligne :\n\n[http://claire.fred.pagesperso-orange.fr/index2.](http://www.asso-role.fr/phpBB/viewtopic.php?t=3737)\n\nIl y a aussi les avantages/inconvénients de l'utilisation du pronom je, tu ou il.\n\nL'intrégration ou pas de systémes de compétences, résumé des objectifs ou pas, des traits de caractères ou pas.\n\nOn peut imaginer que les compétences/traits/objectifs soient parfaitement rédigés dans la fiche de personnage ou de garder une approche plus \"JDR\" où l'on rédige le background du perso et le reste sont des cases à remplir.\n\nGraziella"
+	},
+	{
+		"id": 72361,
+		"author": "Tilleul",
+		"date": "2011-07-08T17:01:00+02:00",
+		"text": "Chouette merci pour ces lien. Effectivement Graz et je n'en ai pas assez parlé, la création d'un personnage est en deux parties (Stat et Background) et on peut  avoir deux approches différentes dans la liste."
+	},
+	{
+		"id": 72366,
+		"author": "Tilleul",
+		"date": "2011-07-08T22:31:00+02:00",
+		"text": "Je vais demander a baptiste s'il pourrait me communiquer son texte et s'il serait d'accord de publier ou du moins des extraits ici.\n\nJe ne connaissais pas les pip mais je ne trouve pas de lien sur role expliquant réellement ce que c'est.\n\nPour le lien de fred, je l'ai lu  et je dois dire que c'est c'est une approche très intéressante de la création de perso. (même si certaines reflexions comme 'briques fadasses\" me dérange un peu, bonjour le parti pris :) )"
+	},
+	{
+		"id": 72369,
+		"author": "Graziella",
+		"date": "2011-07-09T00:02:00+02:00",
+		"text": "Coucou,\n\nDonc les PIP ce sont les point intérêts personnages. Je suis incapable de dire comment ça marche car je ne l'ai jamais utilisé..\n\nDemandes à Baptiste, t'auras plus de chance qu'avec moi.\n\nBonne continuation pour ton initiative,\n\nGraziella"
+	},
+	{
+		"id": 72370,
+		"author": "thepimousse",
+		"date": "2011-07-09T12:50:00+02:00",
+		"text": "Points intérêts personnages ? Oo\n\nC'est interessant ca... si vous avez des infos, je suis preneur !"
+	},
+	{
+		"id": 72376,
+		"author": "thepimousse",
+		"date": "2011-07-10T11:33:00+02:00",
+		"text": "Allez hop, un pitit lien chez Role pour expliquer les PIP :\n\nCertains scénaristes utilisent des **PIP** (Points Intérêt-Personnage), donnant des notes aux intrigues écrites pour le joueur et aux informations détenues dans sa fiche. Pour assurer cette équité d’intérêt totalement indispensable, ils s’assurent que la somme des **PIP** de chacun soit à peu près identique. Je tiens qu’une telle approche est bien plus dangereuse qu’elle n’est vraiment utile. Quel que soit le barème de notation utilisé, déjà problématique par l’approximation qu’il y a à considérer comme égales des intrigues affublées de « valeurs » identiques, il resterait à prouver qu’il existe une arithmétique des **PIP**. C’est à dire qu’une intrigue à 3 **PIP** plus une intrigue à 2 **PIP** présentent un intérêt équivalent à une intrigue à 5 **PIP**. A mes yeux, il n’en est rien. Le tort de cette méthode est de le faire croire, et le risque est de se satisfaire d’un personnage qui n’aurait rien de vraiment passionnant, sous prétexte que le compte est bon.\nPlutôt que d’en faire la somme, d’autres scénaristes encore, vont définir leur personnage par la présence d’une intrigue majeure, de deux intrigues mineurs, et de quatre ou cinq informations (ou quelle qu’en soit exactement la recette magique). Cela consiste toujours à noter les intrigues, et à s’assurer de trouver une intrigue à 7 **PIP**, deux à 3 et quatre ou cinq à 1 ou 2 **PIP**. Vous voyez de suite l’aspect mécanique d’une telle démarche. Des personnages autant « formatés », sur un même moule, peuvent être relativement équivalents, mais risque de l’être surtout dans leur médiocrité.\n\nEn plus, la discution est super interessante :\n\n[http://www.asso-role.fr/phpBB/viewtopic.php?t=3747&highlight=pip](http://www.asso-role.fr/phpBB/viewtopic.php?t=3747&highlight=pip)"
+	},
+	{
+		"id": 72730,
+		"author": "Korrigan",
+		"date": "2011-08-05T11:33:00+02:00",
+		"text": "Si vous voulez aller plus loin, il faut décomposer cette gestion en plusieurs sous-valeurs.\n\nPour ma part, je mets des scores selon les domaines suivants par intrigue et par personnage :\n\n-    Personnage actif ou non dans l'intrigue\n-   Le personnage connait ou non l'intrigue le concernant\n-   L'intrigue est plutôt du type :\n    -   Sentimentale\n    -   Action\n    -   Réflexion\n    -   Rôle play\n\nLes valeurs obtenues au final permettent de voir les périmètres d'intrigues du personnage et de se rendre compte que certains ont des typologies de jeu assez faible finalement."
+	},
+	{
+		"id": 74391,
+		"author": "Graziella",
+		"date": "2012-01-03T22:36:00+01:00",
+		"text": "Hello,\n\nNous utilisons cette  méthode pour notre GN en cours donc je fais un premier retour.\n\nLa méthode insiste en premier lieu sur les intrigues et leurs développements.\n\nLes personnages ne sont au départ, que des \"rôles\" ou des \"fonctions \" dans les intrigues soient  dans une intrigue il y a le tueur et son complice qui seront appelés kill1 et kill2.\n\nPuis quand on développe, on développe le point de vue de chaque protagoniste de l'intrigue.\n\nPar exemple, le couple témoin du meutre et les tueurs auront des points de vues forcément différents et auront vécu  la scène à leur façon.\n\nEn fait je trouve que pour les personnages se sont les intrigues et les évènements qui sont plus mis en avant par cette méthode que la distribution des PIP qui ne prend pas beaucoup  de temps au final (en tout cas beaucoup moins que le développement des intrigues)\n\nCe que je crains c'est le manque de personnalisation et une succession d'intrigues dans la fiche.\n\nPour pallier à cela je pense que notre équipe de relecteurs (à ce jour 6 pour 4 rédacteurs) va pouvoir nous aider à rester dans le ton du personnage.\n\nQuand on lit un personnage, on a envie de se sentir unique il me semble (même dans les jeux réédités plusieurs fois;)\n\nA+\n\nGraziella"
+	},
+	{
+		"id": 74395,
+		"author": "Tilleul",
+		"date": "2012-01-04T14:04:00+01:00",
+		"text": "C'est moi ou les pip n'ont pratiquement que des évaluations négatives des scénaristes des orga (Avis négatif que je partage)\n\nGraziella, qu'est ce que tu appelles \"une succession d'intrigue dans la fiche\" ? La fiche c'est plutot le background et la backstory non ? Les intrigues ne font qu'en découler.\n\nEt un personnage peut être unique sans avoir pour autant de rapport initial avec la backstory. (Cas classique: l'enquêteur qui arrive sur les lieux. Cas extrème: Doctor who ou le docteur arrive à une époque et une planête totalement étrangère)"
+	},
+	{
+		"id": 74415,
+		"author": "Graziella",
+		"date": "2012-01-05T10:18:00+01:00",
+		"text": "Pas le temps d'y répondre correctement car débordée en ce moment.\n\nLà je ne suis pas d'accord, c'est que je n'ai écrit que la méthode ne me plaisait pas,  je me considère encore en phase découverte. Ce que je peux apprécier c'est qu'elle peut évoluer puisque ce n'est qu'une méthode et pas un carcan.\n\nA bientôt!"
+	},
+	{
+		"id": 74419,
+		"author": "Tilleul",
+		"date": "2012-01-05T11:34:00+01:00",
+		"text": "Je parlais en général, je ne te visais pas. (Particulièrement les retours sur cette méthode sur le site electrogn)\n\nLe problème des pip, c'est que c'est une approche quantitative et on sait que, comme pour les prothèses mammaires, il vaut mieux viser la qualité plutot que la quantité. :)"
+	},
+	{
+		"id": 74432,
+		"author": "Graziella",
+		"date": "2012-01-06T21:27:00+01:00",
+		"text": "> Graziella, qu'est ce que tu appelles \"une succession d'intrigue dans la fiche\" ? La fiche c'est plutot le background et la backstory non ? Les intrigues ne font qu'en découler.\n\nOui!\n\nPour avoir eu l'avis d\"une joueuse, elle n'a pas senti ses PIP et ne s'est pas ennuyée de tout son GN. Elle avoue qu'elle n'a pas vu le temps passé. Connaissant la joueuse, c'est trés rassurant venant d'elle.\n\nJe confirme que cette méthode est très rassurante pour équilibrer les personnages surtout sur notre projet actuel (100 joueurs).\n\nPour des formats plus petits (15-20 joueurs) je ne prendrais sûrement pas cette méthode.\n\nA+\n\nGraziella"
+	},
+	{
+		"id": 74435,
+		"author": "Tilleul",
+		"date": "2012-01-07T01:30:00+01:00",
+		"text": "Si tu lui a fait du bon scénar, pip ou pas pip, elle sera contente, la joueuse. Ca ne determine en aucun cas l'efficacité de l'outil PIP.\n\nLa vraie question est de voir l'efficacité globale de ce genre de système et s'il sert vraiment à quelque chose.   J'ai peur que pour un gros gn, en voulant a tout pris caser des intrigues à tout les perso,  elle finissent par devenir capillotractées , sans intéret ou peu rattachée à l'ensemble.  Sans parler des risques de cloisonnement artificiel (je l'ai vécu en ces termes: dégage, c'est mon histoire pas la tienne, tu  en aura une  à un autre moment)\n\nEt d'ailleur, on peut très bien faire un gn sans intrigues directement rattachées aux background pj, ca sert à rien d'en mettre si ca ne sert pas le concept du gn.  (J'imagine bien un paquebot de touriste sans histoire échouer sur les côtes d'insmouth ^^)"
+	},
+	{
+		"id": 74439,
+		"author": "Graziella",
+		"date": "2012-01-07T13:08:00+01:00",
+		"text": "Oui mais toi Tilleul t'as l'air d'être un joueur actif et dynamique sans avoir besoin d'une fiche pour jouer (T'es amateur de freeplay ?!)\n\nTous les joueurs ne sont pas capables de vivre un GN uniquement rattaché aux backgrounds.\n\nPour les PIP ce n'est pas qu'une question de fiche de personnage mais plutôt comment on écrit un GN.\n\nD'ailleurs on parle de créativité sur ce forum : [http://udhc.free.fr/PHPBB3/viewtopic.php?f=5&t=149](http://udhc.free.fr/PHPBB3/viewtopic.php?f=5&t=149)"
+	},
+	{
+		"id": 74457,
+		"author": "Tilleul",
+		"date": "2012-01-08T01:06:00+01:00",
+		"text": "On peut donner une fiche de perso de la taille d'un botin sans mettre de liens directs avec l'intrigue.  Libre au joueur d'utiliser les ressources de son back pour s'attacher  aux motifs du scénario.\n\nEt je trouve qu'il est justement plus facile pour un débutant de se lancer une intrigue extérieure à son role  .  (Du moins c'est ce que mes parties d'initiations pnp m'ont apprises,)\n\nMais il faut dire que la majeure partie des joueurs belges ont l'habitude de la création de perso et non des \"prétirés\", ca change fortement la donne.\n\nps:Je vois sur ton lien que Muriel va faire un article sur ce que c'est qu'un bon gn, miam, tout ce qu'elle écrit est de l'or."
+	},
+	{
+		"id": 74458,
+		"author": "Tilleul",
+		"date": "2012-01-08T02:36:00+01:00",
+		"text": "Et pour revenir au pip, c'est un système de quota, quantitatif donc. On réparti les parts du gateau entre les joueurs. Mais il est difficile de quantifier ce que vaut réellement un bout d'intrigue et qui la jouera, surtout si (ce qui devrait être toujours le cas), tout est interconnecté.  Et il reste à prouver qu'une répartition uniforme en quantité est efficace."
+	},
+	{
+		"id": 74477,
+		"author": "Graziella",
+		"date": "2012-01-08T21:54:00+01:00",
+		"text": "Pour revenir au sujet initial quelles sont les autres au méthodes de création de personnages?"
+	},
+	{
+		"id": 74486,
+		"author": "Tilleul",
+		"date": "2012-01-09T10:01:00+01:00",
+		"text": "J'ai pas l'impression qu'il y ait beaucoup de méthodes posées sur le papier, chacun fait sa cuisine interne en intégrant  ou pas  le joueurs dans la création ( Volontairement :création participative,involontairement :En fonction du casting.)\n\nCe serait intéressant de trouver des écrits sur la création de personnage dans la littérature  et l'écriture de scénario ( pour transposer les méthodes en gn)\n\nYa des trolls en romane pour nous aider  ? :)"
+	},
+	{
+		"id": 74490,
+		"author": "Arphyss",
+		"date": "2012-01-09T13:23:00+01:00",
+		"text": "Ce blog explique moultes façons de créer persos et scénarios, des méthodes plus ou moins applicables, de la théorie, des bassets à poil raz...\n\n[http://www.electro-gn.com/](http://www.electro-gn.com/)\n\nDe la bonne, mais longue et fastidieuse lecture en perspective ;)"
+	},
+	{
+		"id": 74492,
+		"author": "Tilleul",
+		"date": "2012-01-09T14:41:00+01:00",
+		"text": "Oui, et j'y fait référence dès la première ligne du topic ;)"
+	}
+]
