@@ -16,6 +16,8 @@ const blog = defineCollection({
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
 			heroImage: z.optional(image()),
+			// Trace de l'ancien site Drupal (numéro de node d'origine)
+			legacy: z.object({ nodeId: z.number() }).optional(),
 		}),
 });
 

@@ -1,0 +1,56 @@
+---
+// Affiche les commentaires d'un article, lus dans src/content/blog/<slug>/comments.json
+import { marked } from 'marked';
+import FormattedDate from './FormattedDate.astro';
+
+interface Comment {
+	id?: number;
+	author: string;
+	date: string;
+	text: string;
+}
+interface Props {
+	slug: string;
+}
+
+const files = import.meta.glob<{ default: Comment[] }>('../content/blog/*/comments.json', { eager: true });
+const comments = files[`../content/blog/${Astro.props.slug}/comments.json`]?.default ?? [];
+---
+
+{
+	comments.length > 0 && (
+		<section class="comments">
+			<h2>Commentaires ({comments.length})</h2>
+			{comments.map((c) => (
+				<article class="comment" id={c.id ? `comment-${c.id}` : undefined}>
+					<p class="meta">
+						<strong>{c.author}</strong> · <FormattedDate date={new Date(c.date)} />
+					</p>
+					<div set:html={marked.parse(c.text)} />
+				</article>
+			))}
+		</section>
+	)
+}
+
+<style>
+	.comments {
+		margin-top: 3em;
+		border-top: 1px solid #333;
+		padding-top: 1em;
+	}
+	.comments h2 {
+		font-size: 1.4em;
+	}
+	.comment {
+		margin: 1.5em 0;
+		padding: 0.5em 1em;
+		background: #1a1a1a;
+		border-left: 3px solid var(--accent-dark);
+		font-size: 0.9em;
+	}
+	.meta {
+		margin: 0 0 0.5em 0;
+		color: rgb(var(--gray));
+	}
+</style>
