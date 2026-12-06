@@ -2,6 +2,7 @@
 title: "Porte de hobbit"
 description: "Une porte de hobbit ronde en lambris et tasseaux pour camoufler sa tente en GN : porte, encadrement, façade en trois parties démontables, finitions et coût."
 author: "galar"
+rubrique: camp-decors
 pubDate: 2007-02-07T14:47:00+01:00
 legacy:
   nodeId: 6761

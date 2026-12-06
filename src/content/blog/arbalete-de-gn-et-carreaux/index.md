@@ -2,6 +2,7 @@
 title: "Arbalète de GN et carreaux"
 description: "Construire une arbalète de GN à sandow inspirée des Arrow Kaster : corps en contreplaqué, gâchette, arc, corde, puis fabrication des carreaux en mousse."
 author: "Gurglash"
+rubrique: armes
 pubDate: 2003-12-11T15:58:00+01:00
 authorSite:
   name: "La Forge de Gurglash"

@@ -2,6 +2,7 @@
 title: "Laser Guns"
 description: "Armes laser à infrarouge pour les GN futuristes : comparatif des gammes Lock-On, Lazer Tag et Laser Challenge, pistolets, fusils, capteurs et options."
 author: "Pascal"
+rubrique: armes
 pubDate: 2005-04-19T10:30:00+02:00
 legacy:
   nodeId: 6347

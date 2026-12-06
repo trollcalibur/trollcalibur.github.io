@@ -2,6 +2,7 @@
 title: "Le Tabard simplifié"
 description: "Tabard simplifié pour le GN : un rectangle de tissu et un trou pour la tête, aux couleurs de votre maison, par-dessus cotte de mailles ou plastron."
 author: "Golum"
+rubrique: costumes-couture
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-03-02T18:20:00+01:00
 legacy:

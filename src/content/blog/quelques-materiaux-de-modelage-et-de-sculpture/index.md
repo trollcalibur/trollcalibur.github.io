@@ -2,6 +2,7 @@
 title: "Quelques matériaux de modelage et de sculpture"
 description: "Pâte à modeler, plastiline, cire, argile, mousses polystyrène et polyuréthane : prix, avantages et usages en GN des matériaux de modelage et sculpture."
 author: "briareos"
+rubrique: maquillage-effets-speciaux
 pubDate: 2004-08-07T11:24:00+02:00
 legacy:
   nodeId: 6364

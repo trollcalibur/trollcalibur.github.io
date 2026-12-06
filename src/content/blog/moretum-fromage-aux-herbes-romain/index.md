@@ -2,6 +2,7 @@
 title: "Moretum (fromage aux herbes romain)"
 description: "Recette du moretum, fromage aux herbes romain à l'ail et au céleri, sans cuisson : idéal pour un GN antique, servi avec du pain chauffé au feu de bois."
 author: "AuFilduGN"
+rubrique: cuisine-boissons
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-07-16T00:00:00+02:00
 legacy:

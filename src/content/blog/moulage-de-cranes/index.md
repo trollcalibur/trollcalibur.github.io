@@ -2,6 +2,7 @@
 title: "Moulage de crânes"
 description: "Mouler des crânes en plâtre pour décorer une nécropole de GN : moule en trois parties autour d'un crâne en plastique, tirages pleins ou creux, démoulage et vieillissement."
 author: "Hildar"
+rubrique: camp-decors
 pubDate: 2006-02-01T00:00:00+01:00
 legacy:
   nodeId: 6772

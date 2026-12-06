@@ -2,6 +2,7 @@
 title: "Structure en bois : la Porte des Étoiles"
 description: "Une porte des étoiles Stargate à l'échelle ½ en bois de palette et isorel : gabarit, 14 segments à la toupie, caissons emboîtables, décoration, montage sécurisé et coût."
 author: "KeysMaster"
+rubrique: camp-decors
 pubDate: 2005-06-14T18:58:00+02:00
 legacy:
   nodeId: 6762

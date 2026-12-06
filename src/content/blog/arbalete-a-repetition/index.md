@@ -2,6 +2,7 @@
 title: "Arbalète à répétition"
 description: "Une arbalète de GN à répétition (magasin de 10 traits, 10 à 15 m en tir tendu) en bois et contreplaqué : plans de l'arbier, du magasin, de l'arc et du mécanisme."
 author: "rach"
+rubrique: armes
 pubDate: 2004-07-06T09:14:00+02:00
 legacy:
   nodeId: 7461

@@ -2,6 +2,7 @@
 title: "Mannequin à vos dimensions"
 description: "Réaliser un mannequin à ses mesures exactes par moulage du corps en bandes plâtrées, pour ajuster seul ses costumes de GN en tissu, cuir ou mousse."
 author: "briareos"
+rubrique: costumes-couture
 pubDate: 2005-07-03T00:39:00+02:00
 legacy:
   nodeId: 6783

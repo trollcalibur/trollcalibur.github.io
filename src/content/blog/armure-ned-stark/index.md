@@ -2,6 +2,7 @@
 title: "Armure « Ned Stark »"
 description: "Reproduire en cuir l'armure de Ned Stark (Game of Thrones) : outillage, patron, 800 rivets et lamelles, puis les variantes de Mitch et Maynar portées en GN."
 author: "arachneon"
+rubrique: armures
 pubDate: 2011-08-21T16:48:00+02:00
 legacy:
   nodeId: 6938

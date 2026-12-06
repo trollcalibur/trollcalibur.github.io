@@ -2,6 +2,7 @@
 title: "Imitation bois"
 description: "Imiter le bois sur de la mousse de GN : gravure du tapis de sol ou du plastazote au fer à souder, latexage puis peinture, pour boucliers, coffres et manches."
 author: "caelias"
+rubrique: armes
 pubDate: 2004-11-08T22:14:00+01:00
 legacy:
   nodeId: 6442

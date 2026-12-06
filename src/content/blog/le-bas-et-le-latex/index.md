@@ -2,6 +2,7 @@
 title: "Le bas et le latex"
 description: "Gainer une lame d'épée de GN avec un bas collé à la néoprène avant le latexage : une astuce pour masquer les défauts de la mousse et renforcer le latex."
 author: "Gurglash"
+rubrique: armes
 pubDate: 2008-10-04T12:14:00+02:00
 authorSite:
   name: "La Forge de Gurglash"

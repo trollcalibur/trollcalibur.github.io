@@ -2,6 +2,7 @@
 title: "Le sarouel"
 description: "Coudre un sarouel, pantalon ample de costume de GN, en prenant un jean comme patron : tissu, élastique, coupe et assemblage expliqués pour débutants."
 author: "sylicer"
+rubrique: costumes-couture
 pubDate: 2006-04-16T00:00:00+02:00
 legacy:
   nodeId: 6325

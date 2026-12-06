@@ -2,6 +2,7 @@
 title: "Le pantalon pour les nuls"
 description: "Coudre un pantalon basique de GN d'inspiration celte ou dark age : choix du tissu, pliage, tracé avec trois mesures, coutures, ourlets et ceinture coulissante."
 author: "Mister_Migul"
+rubrique: costumes-couture
 pubDate: 2011-11-17T00:25:00+01:00
 legacy:
   nodeId: 6647

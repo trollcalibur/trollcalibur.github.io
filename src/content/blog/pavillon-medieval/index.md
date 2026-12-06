@@ -2,6 +2,7 @@
 title: "Pavillon médiéval"
 description: "Construire un pavillon médiéval de 4,5 m de diamètre sur une structure en bois : moyeu, rayons, coupe et couture de la toile, sol, puis montage pas à pas."
 author: "Nyckeau"
+rubrique: camp-decors
 pubDate: 2013-01-09T23:19:00+01:00
 legacy:
   nodeId: 7376

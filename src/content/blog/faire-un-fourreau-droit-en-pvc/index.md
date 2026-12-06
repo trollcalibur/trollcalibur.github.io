@@ -2,6 +2,7 @@
 title: "Faire un fourreau droit en PVC"
 description: "Fabriquer un fourreau droit de dague ou d'épée en tube PVC pour le GN : gabarit, mise en forme au décapeur thermique, colle chaude, gaine en tissu et décoration."
 author: "Bigoute"
+rubrique: armes
 pubDate: 2012-05-28T18:48:00+02:00
 legacy:
   nodeId: 7484

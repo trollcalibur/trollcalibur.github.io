@@ -1,0 +1,104 @@
+---
+// Barre de navigation entre rubriques, en tête de /blog/ et des pages de rubrique.
+// Style « enseigne » (choix de Golum du 06/12/2026) : bandeau centré, un titre par pôle entre deux filets,
+// rubriques séparées par des losanges.
+// actif : identifiant de la rubrique affichée (aucun sur /blog/, où « Tous les articles » est actif).
+import { POLES, RUBRIQUES, urlRubrique } from '../rubriques';
+
+interface Props {
+	actif?: string;
+	comptes: Record<string, number>;
+}
+const { actif, comptes } = Astro.props;
+---
+
+<nav class="enseigne" aria-label="Rubriques">
+	{POLES.map((pole) => (
+		<>
+			<div class="pole">{pole}</div>
+			<ul class="ligne">
+				{RUBRIQUES.filter((r) => r.pole === pole).map((r) => (
+					<li>
+						<a href={urlRubrique(r.id)} class:list={{ actif: actif === r.id }} aria-current={actif === r.id ? 'page' : undefined}>
+							{r.nom}<sup>{comptes[r.id] ?? 0}</sup>
+						</a>
+					</li>
+				))}
+			</ul>
+		</>
+	))}
+	<a href="/blog/" class:list={['tous', { actif: !actif }]} aria-current={!actif ? 'page' : undefined}>Tous les articles</a>
+</nav>
+
+<style>
+	.enseigne {
+		text-align: center;
+		border-top: 1px solid var(--bordure);
+		border-bottom: 1px solid var(--bordure);
+		padding: 1.2em 0 1em;
+		margin-bottom: 2em;
+	}
+	.pole {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.8em;
+		font-family: var(--font-titre);
+		color: var(--orange);
+		font-size: 1.05em;
+		letter-spacing: 0.04em;
+	}
+	.pole::before,
+	.pole::after {
+		content: '';
+		width: 5em;
+		height: 1px;
+		background: linear-gradient(90deg, transparent, var(--orange));
+	}
+	.pole::after {
+		transform: scaleX(-1);
+	}
+	.ligne {
+		list-style: none;
+		margin: 0.2em 0 0.8em;
+		padding: 0;
+		line-height: 2;
+	}
+	.ligne li {
+		display: inline;
+	}
+	.ligne li + li::before {
+		content: '◆';
+		color: var(--vert-sombre);
+		margin: 0 0.55em;
+		font-size: 0.9em;
+	}
+	a {
+		white-space: nowrap;
+		text-decoration: none;
+		color: var(--texte);
+		font-size: 0.95em;
+		padding: 0 0.1em;
+	}
+	a:hover {
+		color: var(--orange);
+	}
+	a.actif {
+		color: var(--vert-clair);
+		border-bottom: 2px solid var(--vert);
+	}
+	sup {
+		color: var(--gris-texte);
+		font-size: 0.65em;
+		margin-left: 0.15em;
+	}
+	.tous {
+		font-size: 0.85em;
+		color: var(--orange);
+		text-decoration: underline;
+	}
+	.tous.actif {
+		color: var(--vert-clair);
+		text-decoration: none;
+	}
+</style>

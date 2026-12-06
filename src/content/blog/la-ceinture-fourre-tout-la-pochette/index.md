@@ -2,6 +2,7 @@
 title: "La ceinture fourre-tout : la pochette"
 description: "Pochettes en skaï à fixer sur la ceinture, avec soufflet en tissu et boutons pression : patrons, passants de ceinture et couture, pour s'équiper en GN."
 author: "Poussa"
+rubrique: travail-du-cuir
 pubDate: 2009-12-23T21:20:00+01:00
 legacy:
   nodeId: 6973

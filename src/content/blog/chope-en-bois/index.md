@@ -2,6 +2,7 @@
 title: "Chope en bois"
 description: "Fabriquer une chope à bière en bois : dimensions et calcul des douelles, rabotage, inclinaison des douelles, fond, collage, cerclages et anse. Un projet d'atelier exigeant."
 author: "The Blacksmith"
+rubrique: camp-decors
 pubDate: 2010-06-29T22:36:00+02:00
 legacy:
   nodeId: 7470

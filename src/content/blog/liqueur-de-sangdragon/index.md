@@ -2,6 +2,7 @@
 title: "Liqueur de Sangdragon"
 description: "Recette de la liqueur de Sangdragon pour le GN : alcool de fruit macéré une nuit avec gingembre, vanille et estragon, puis filtré. Variantes incluses."
 author: "sylicer"
+rubrique: cuisine-boissons
 pubDate: 2007-12-20T22:14:00+01:00
 legacy:
   nodeId: 7195

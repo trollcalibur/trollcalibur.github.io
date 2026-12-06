@@ -2,6 +2,7 @@
 title: "Démontage et peinture des nerfs: les bases"
 description: "Démonter et peindre un Nerf pour le GN : outils, précautions avec les ressorts, ponçage, sous-couche pour plastique, brossage à sec et vernis acrylique."
 author: "Tilleul"
+rubrique: armes
 pubDate: 2012-03-26T14:08:00+02:00
 legacy:
   nodeId: 6969

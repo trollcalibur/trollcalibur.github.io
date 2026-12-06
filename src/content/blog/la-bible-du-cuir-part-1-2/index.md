@@ -2,6 +2,7 @@
 title: "La Bible du Cuir - Part.1/2"
 description: "Bible du cuir, partie 1 : pourquoi le cuir, choisir entre cuir chromé, végétal ou d'ameublement, outils et entretien, pour vos costumes de GN."
 author: "Tiksam"
+rubrique: travail-du-cuir
 pubDate: 2005-08-07T23:52:00+02:00
 legacy:
   nodeId: 6242

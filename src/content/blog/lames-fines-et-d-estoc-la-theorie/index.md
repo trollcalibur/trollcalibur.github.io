@@ -2,6 +2,7 @@
 title: "Lames fines et d'estoc : La théorie"
 description: "Lames fines et d'estoc pour le GN : rapière et djian sur âme carbone, défi de la pointe, pièges à éviter et règles de sécurité, retours d'expérience."
 author: "Pascal"
+rubrique: armes
 pubDate: 2004-02-29T19:04:00+01:00
 legacy:
   nodeId: 6873

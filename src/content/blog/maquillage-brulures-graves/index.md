@@ -2,6 +2,7 @@
 title: "Maquillage: Brûlures graves"
 description: "Maquillage de brûlures graves pour le GN : Derma Wax, latex, papier et fards Aquacolor, les étapes de réalisation et le démaquillage."
 author: "bomber-marc"
+rubrique: maquillage-effets-speciaux
 license: "CC BY-NC-SA 4.0"
 pubDate: 2012-03-20T00:40:00+01:00
 legacy:

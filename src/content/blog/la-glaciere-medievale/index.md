@@ -2,6 +2,7 @@
 title: "La glacière médiévale"
 description: "Fabriquer une glacière médiévale pour le GN : un coffre en bois isolé par des plaques de mousse polyuréthane calées et du scotch aluminium, testée en jeu."
 author: "Aed"
+rubrique: camp-decors
 pubDate: 2003-08-29T15:22:00+02:00
 legacy:
   nodeId: 6469

@@ -2,6 +2,7 @@
 title: "Petite boîte en métal"
 description: "Fabriquer une petite boîte à couvercle dans une canette de soda : découpe, patron à tracer, décor repoussé et pliage. Traduction d'Atomic Shrimp avec l'accord de l'auteur."
 author: "Xargos"
+rubrique: accessoires-de-jeu
 pubDate: 2008-12-07T17:54:00+01:00
 legacy:
   nodeId: 7459

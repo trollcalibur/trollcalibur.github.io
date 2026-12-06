@@ -2,6 +2,7 @@
 title: "Digicode électronique"
 description: "Digicode de GN : un boîtier à diode et des cartes-clés pour simuler serrures électroniques, crochetage et passe-partout en jeu futuriste."
 author: "bomber-marc"
+rubrique: accessoires-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2013-04-16T21:05:00+02:00
 legacy:

@@ -2,6 +2,7 @@
 title: "Bourse alternative"
 description: "Coudre une bourse en cuir à base rectangulaire qui garde sa forme ouverte : gabarits, coutures, œillets et cordon, plus des options (compartiment, rabat, broderie)."
 author: "Iardawen"
+rubrique: travail-du-cuir
 pubDate: 2007-12-20T16:27:00+01:00
 legacy:
   nodeId: 6220

@@ -2,6 +2,7 @@
 title: "Groupe de Voleurs"
 description: "Groupe de voleurs pour le GN médiéval fantastique : quatre backgrounds prêts à jouer, trois voleurs et un ranger lancés sur la piste d'un cambriolage."
 author: "AuFilduGN"
+rubrique: regles-aides-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-10-23T22:26:00+02:00
 legacy:

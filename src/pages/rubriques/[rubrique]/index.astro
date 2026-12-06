@@ -1,0 +1,23 @@
+---
+// Première page d'une rubrique (/rubriques/<id>/) ; les suivantes : /rubriques/<id>/page/N/
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import ListeArticles from '../../../components/ListeArticles.astro';
+import { RUBRIQUES, urlRubrique } from '../../../rubriques';
+import { ARTICLES_PAR_PAGE, paginer } from '../../../utils';
+
+export const getStaticPaths = (async () => {
+	const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+	return RUBRIQUES.map((rubrique) => ({
+		params: { rubrique: rubrique.id },
+		props: {
+			rubrique,
+			page: paginer(posts.filter((p) => p.data.rubrique === rubrique.id), 1, ARTICLES_PAR_PAGE, urlRubrique(rubrique.id)),
+		},
+	}));
+}) satisfies GetStaticPaths;
+
+const { page, rubrique } = Astro.props;
+---
+
+<ListeArticles page={page} rubrique={rubrique} />

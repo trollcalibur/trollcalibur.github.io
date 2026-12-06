@@ -2,6 +2,7 @@
 title: "Fabrication d'une tente"
 description: "Fabriquer une tente de GN de 4 m² pour deux personnes : calcul des dimensions (avec Pythagore), patron de la toile, couture, montage et position des tendeurs."
 author: "Thrag"
+rubrique: camp-decors
 pubDate: 2010-07-23T23:09:00+02:00
 legacy:
   nodeId: 6986

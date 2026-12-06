@@ -2,6 +2,7 @@
 title: "Pizza (pâtisserie médiévale)"
 description: "La « pizza » médiévale, un gâteau sucré-salé épicé au parmesan, à l'eau de rose et au bouillon : ingrédients, bouillon maison, tressage et cuisson, pour les repas de GN."
 author: "seb-haller"
+rubrique: cuisine-boissons
 pubDate: 2012-07-14T12:56:00+02:00
 legacy:
   nodeId: 7149

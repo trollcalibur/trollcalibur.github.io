@@ -2,6 +2,7 @@
 title: "Chaussures imitation médiévale"
 description: "Fabriquer des chaussures d'allure médiévale pour le GN sans patron, à partir de chutes de cuir à 1 € le kilo : coupe à main levée, couture, semelles et variantes."
 author: "galford"
+rubrique: travail-du-cuir
 pubDate: 2007-09-01T23:30:00+02:00
 legacy:
   nodeId: 7460

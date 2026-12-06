@@ -2,6 +2,7 @@
 title: "Le corset facile"
 description: "Coudre un corset ceinture pour le GN : tissus, baleines ou rigilène, œillets, busc, patron taille 38 à agrandir, assemblage, doublure et bordures en biais."
 author: "Flora"
+rubrique: costumes-couture
 pubDate: 2012-07-03T17:56:00+02:00
 legacy:
   nodeId: 7139

@@ -2,6 +2,7 @@
 title: "Prénoms celtiques féminins"
 description: "Liste de prénoms celtiques féminins, classés de A à Z, pour trouver un nom original à votre personnage de GN."
 author: "AuFilduGN"
+rubrique: regles-aides-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-11-28T22:10:00+01:00
 legacy:

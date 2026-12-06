@@ -2,6 +2,7 @@
 title: "Glacière médiévale - Hommage à Aed"
 description: "Coffre-glacière de GN en pin blanc teinté au chalumeau, isolé avec du cœur de porte en mousse polyuréthane, inspiré de la glacière médiévale d'Aed."
 author: "Woodworker"
+rubrique: camp-decors
 pubDate: 2011-11-08T05:33:00+01:00
 legacy:
   nodeId: 6636

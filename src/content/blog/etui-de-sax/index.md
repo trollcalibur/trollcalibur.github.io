@@ -2,6 +2,7 @@
 title: "Etui de Sax"
 description: "Fourreau en cuir pour un sax viking de GN : gabarit en bois et plastique, enrobage dans un cuir épais, réalisation en photos."
 author: "Tiksam"
+rubrique: travail-du-cuir
 pubDate: 2014-10-29T17:17:00+01:00
 legacy:
   nodeId: 7905

@@ -2,6 +2,7 @@
 title: "Porte des étoiles \"Stargate Univers\" pliante portable"
 description: "Porte des étoiles Stargate Universe de 3 m en résine stratifiée : principe des 9 segments tirés d'un seul moule et sculpture en plastiline d'une section."
 author: "briareos"
+rubrique: camp-decors
 pubDate: 2015-01-03T02:50:00+01:00
 legacy:
   nodeId: 7950

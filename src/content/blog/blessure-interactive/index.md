@@ -2,6 +2,7 @@
 title: "Blessure interactive"
 description: "Blessure interactive pour soigneur de GN : une fausse plaie souple, à rouler et à transporter, pour opérer un patient sans mimer dans le vide."
 author: "bomber-marc"
+rubrique: maquillage-effets-speciaux
 license: "CC BY-NC-SA 4.0"
 pubDate: 2013-04-22T11:27:00+02:00
 legacy:

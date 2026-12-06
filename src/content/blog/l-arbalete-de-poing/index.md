@@ -2,6 +2,7 @@
 title: "L'arbalète de poing"
 description: "Une arbalète de poing de GN pour trois fois rien : corps en pin, gâchette en tige d'acier, arc en barre d'acier et corde en élastiques, avec les cotes et les étapes."
 author: "mam"
+rubrique: armes
 pubDate: 2005-02-15T13:50:00+01:00
 legacy:
   nodeId: 6787

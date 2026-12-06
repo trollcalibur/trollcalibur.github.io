@@ -2,6 +2,7 @@
 title: "thermoformage tapis de sol"
 description: "Thermoformer du tapis de sol, de l'evazote ou du plastazote au four ménager : chauffe sur papier alu, mise en forme rapide et température maximale."
 author: "briareos"
+rubrique: armures
 pubDate: 2015-12-18T01:57:00+01:00
 legacy:
   nodeId: 8058

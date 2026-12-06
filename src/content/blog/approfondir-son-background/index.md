@@ -2,6 +2,7 @@
 title: "Approfondir son background"
 description: "Approfondir le background de son personnage de GN : une série de questions issues d'un exercice pour comédiens, pour un roleplay réaliste et cohérent."
 author: "AuFilduGN"
+rubrique: jouer-en-gn
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-04-07T23:03:00+02:00
 legacy:

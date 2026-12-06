@@ -2,6 +2,7 @@
 title: "La robe de mage facile"
 description: "Robe de mage facile pour un premier GN : une technique de couture très simple, à partir d'un grand morceau de tissu, sans patron."
 author: "Sheppy"
+rubrique: costumes-couture
 pubDate: 2006-09-22T14:12:00+02:00
 legacy:
   nodeId: 6359

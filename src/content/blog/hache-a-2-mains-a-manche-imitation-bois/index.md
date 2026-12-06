@@ -2,6 +2,7 @@
 title: "Hache à 2 mains à manche imitation bois"
 description: "Hache à deux mains de GN en mousse et latex : âme bambou dans un tube PVC, lames en plastazote et toile, manche gravé et peint en imitation bois."
 author: "briareos"
+rubrique: armes
 pubDate: 2013-04-13T00:55:00+02:00
 legacy:
   nodeId: 7465

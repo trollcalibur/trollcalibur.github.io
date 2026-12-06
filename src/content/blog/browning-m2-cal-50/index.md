@@ -2,6 +2,7 @@
 title: "Browning M2 cal.50"
 description: "Réplique d'airsoft à l'échelle 1 d'une mitrailleuse Browning M2 en tôle pliée et rivetée : plans, découpe, perçage, canon en tubes de récupération, mécanisme et essais de tir."
 author: "Droopaille"
+rubrique: armes
 pubDate: 2013-04-18T21:29:00+02:00
 legacy:
   nodeId: 7480

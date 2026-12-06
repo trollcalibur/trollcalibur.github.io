@@ -2,6 +2,7 @@
 title: "Papier effet parchemin"
 description: "Vieillir du papier en parchemin pour vos grimoires et accessoires de GN : bain de café, thé ou sauce soja et huile, cuisson au four, cire et bords brûlés."
 author: "eclipsante"
+rubrique: accessoires-de-jeu
 pubDate: 2011-05-01T00:01:00+02:00
 legacy:
   nodeId: 6334

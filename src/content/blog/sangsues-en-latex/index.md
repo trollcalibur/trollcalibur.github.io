@@ -2,6 +2,7 @@
 title: "Sangsues en latex"
 description: "Sangsues en latex pour soigneur de GN : fabriquer un moule en pâte polymère, puis couler et peindre des sangsues réalistes."
 author: "bomber-marc"
+rubrique: maquillage-effets-speciaux
 license: "CC BY-NC-SA 4.0"
 pubDate: 2013-04-22T19:54:00+02:00
 legacy:

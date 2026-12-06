@@ -2,6 +2,7 @@
 title: "Armure feuilletée"
 description: "Une armure feuilletée de GN en cuir et plaques de métal rivetées : plastron, épaulières et tassettes, avec cotes, matériel et conseils de sécurité sur les bords."
 author: "darktemplar"
+rubrique: armures
 pubDate: 2008-10-04T12:46:00+02:00
 legacy:
   nodeId: 7464

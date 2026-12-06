@@ -2,6 +2,7 @@
 title: "Commerce - ARL (1999)"
 description: "Jouer un marchand en GN : les règles de commerce d'Alteratio Realitatis Lyon (1999), compétence Commerce, argent et conseils pour un rôle individualiste."
 author: "AuFilduGN"
+rubrique: regles-aides-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-06-16T21:04:00+02:00
 legacy:

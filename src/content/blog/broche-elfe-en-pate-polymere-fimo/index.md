@@ -2,6 +2,7 @@
 title: "Broche elfe en pâte polymère (Fimo)"
 description: "Broche elfique en pâte polymère (Fimo) : sculpter une feuille, la colorer aux pastels et la cuire, en une heure environ."
 author: "bomber-marc"
+rubrique: accessoires-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2013-04-19T17:05:00+02:00
 legacy:

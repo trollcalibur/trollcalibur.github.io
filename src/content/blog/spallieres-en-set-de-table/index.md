@@ -2,6 +2,7 @@
 title: "Spallières en set de table"
 description: "Rigidifier du similicuir avec des sets de table en plastique pour faire des spallières de GN à petit prix : découpe, collage, bords rabattus, rivets et sangles."
 author: "Xeres"
+rubrique: armures
 pubDate: 2012-05-08T11:32:00+02:00
 legacy:
   nodeId: 7056

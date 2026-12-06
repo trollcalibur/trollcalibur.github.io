@@ -2,6 +2,7 @@
 title: "Tirer un patron d'une veste existante."
 description: "Relever le patron d'une veste existante sans la découdre : une méthode pas à pas pour reproduire en version GN un vêtement qui vous va."
 author: "Tiksam"
+rubrique: costumes-couture
 pubDate: 2014-11-02T10:41:00+01:00
 legacy:
   nodeId: 7914

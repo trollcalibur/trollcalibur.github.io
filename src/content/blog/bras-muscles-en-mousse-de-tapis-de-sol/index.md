@@ -2,6 +2,7 @@
 title: "Bras musclés en mousse de tapis de sol"
 description: "Fabriquer des bras musclés de monstre pour le GN avec du tapis de sol et du papier journal : une alternative bon marché à la mousse de latex, en photos."
 author: "briareos"
+rubrique: maquillage-effets-speciaux
 pubDate: 2004-09-09T23:16:00+02:00
 legacy:
   nodeId: 6327

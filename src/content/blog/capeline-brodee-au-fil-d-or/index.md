@@ -2,6 +2,7 @@
 title: "Capeline brodée au fil d'or"
 description: "Coudre et broder une capeline de mousseline noire au fil d'or, pour une elfe noire de GN : patron simple, trois points de broderie de base, matériel et pas à pas."
 author: "Deprofundis"
+rubrique: costumes-couture
 pubDate: 2004-06-01T19:26:00+02:00
 legacy:
   nodeId: 6313

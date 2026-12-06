@@ -2,6 +2,7 @@
 title: "Comment devenir un zombie"
 description: "Se maquiller et jouer en zombie pour le GN : teint gris, yeux, lèvres et plaies, cheveux, vêtements abîmés et attitude, par une association de GN zombie."
 author: "orion"
+rubrique: maquillage-effets-speciaux
 pubDate: 2014-06-04T18:05:00+02:00
 legacy:
   nodeId: 7834

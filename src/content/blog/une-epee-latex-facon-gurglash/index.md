@@ -2,6 +2,7 @@
 title: "Une épée latex façon Gurglash"
 description: "Fabriquer une épée de GN en latex, de la dague à l'épée à deux mains : âme en fibre de verre, lame en tapis de sol, fusée en PVC, la méthode de l'asso RAJR."
 author: "Gurglash"
+rubrique: armes
 pubDate: 2008-06-06T21:20:00+02:00
 authorSite:
   name: "La Forge de Gurglash"

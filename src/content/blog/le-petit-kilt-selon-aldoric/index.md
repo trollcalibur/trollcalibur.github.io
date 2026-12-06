@@ -2,6 +2,7 @@
 title: "Le petit kilt selon Aldoric"
 description: "Coudre un petit kilt à plis à la main pour le GN : choix du tissu, mesures, calcul du nombre et de la profondeur des plis, apron, sous-apron, franges et fermeture."
 author: "Liosalfar"
+rubrique: costumes-couture
 pubDate: 2011-06-24T11:49:00+02:00
 legacy:
   nodeId: 6352

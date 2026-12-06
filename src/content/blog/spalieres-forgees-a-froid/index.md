@@ -2,6 +2,7 @@
 title: "Spalières forgées à froid"
 description: "Fabriquer des spalières (protections d'épaule) en acier par forge à froid : tracé du patron, découpe à la meuleuse, ourlets, mise en forme, polissage, sangles et rivetage."
 author: "Appocalypseknight"
+rubrique: armures
 pubDate: 2006-12-26T18:34:00+01:00
 legacy:
   nodeId: 6273

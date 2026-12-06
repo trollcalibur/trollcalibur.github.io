@@ -2,6 +2,7 @@
 title: "Repeindre un Nerf"
 description: "Repeindre un pistolet Nerf (Recon CS6) : poncer les inscriptions, démonter sans perdre de pièce, sous-couche, masquage, brossage à sec et vernis."
 author: "Renan"
+rubrique: armes
 pubDate: 2008-12-29T23:37:00+01:00
 legacy:
   nodeId: 7307

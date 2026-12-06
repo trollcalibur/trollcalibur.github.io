@@ -2,6 +2,7 @@
 title: "Bouclier en amande"
 description: "Fabriquer un bouclier en amande de GN : contreplaqué cintré par collage sous poids, intérieur molletonné et courroies, mousse aux bords doublés et housse décorative amovible."
 author: "Garret"
+rubrique: armes
 pubDate: 2005-11-11T15:00:00+01:00
 legacy:
   nodeId: 7463

@@ -2,6 +2,7 @@
 title: "Simuler des poisons réalistes"
 description: "Simuler des poisons réalistes en GN : symptômes et effets des poisons les plus connus, issus de recherches historiques et médicales."
 author: "AuFilduGN"
+rubrique: regles-aides-de-jeu
 pubDate: 2005-01-28T11:52:00+01:00
 legacy:
   nodeId: 6414

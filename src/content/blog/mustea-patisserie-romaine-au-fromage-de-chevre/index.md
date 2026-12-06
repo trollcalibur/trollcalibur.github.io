@@ -2,6 +2,7 @@
 title: "Mustea : Pâtisserie romaine au fromage de chêvre"
 description: "Recette de la mustea, pâtisserie romaine au fromage de chèvre et à l'anis chère à Caton l'Ancien, pour régaler les légionnaires d'un GN antique."
 author: "AuFilduGN"
+rubrique: cuisine-boissons
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-08-23T00:00:00+02:00
 legacy:

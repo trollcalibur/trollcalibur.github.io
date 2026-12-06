@@ -2,6 +2,7 @@
 title: "Gourdin clouté"
 description: "Un gourdin clouté de GN en mousse de tapis de sol sur âme en fibre de verre : âme, volume, taille au cutter, clous en pyramides, enduit, peinture et vernis."
 author: "Dark_Butcher"
+rubrique: armes
 pubDate: 2011-09-13T20:00:00+02:00
 legacy:
   nodeId: 6537

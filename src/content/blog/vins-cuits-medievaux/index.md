@@ -2,6 +2,7 @@
 title: "Vins cuits médiévaux"
 description: "Vins cuits médiévaux pour le GN, inspirés de l'hypocras : vin aux épices et au miel, filtration, mise en bouteille, variantes menthe, sauge et basilic."
 author: "sylicer"
+rubrique: cuisine-boissons
 pubDate: 2003-12-11T16:21:00+01:00
 legacy:
   nodeId: 7196

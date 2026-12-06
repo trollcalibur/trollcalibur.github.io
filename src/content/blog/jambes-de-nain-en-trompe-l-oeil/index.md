@@ -2,6 +2,7 @@
 title: "Jambes de nain en trompe-l'œil"
 description: "Un costume de nain en trompe-l'œil pour GNiste de grande taille : tonneaux en PVC et tapis de sol autour des jambes, fausses chaussures, peinture imitation bois et cerclages."
 author: "Gimlee"
+rubrique: costumes-couture
 pubDate: 2013-05-23T23:37:00+02:00
 legacy:
   nodeId: 7530

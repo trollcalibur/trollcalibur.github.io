@@ -2,6 +2,7 @@
 title: "Nouer sa cravate"
 description: "Lavallière, nœud papillon double, nœud Empire : nouer une cravate à l'ancienne pour vos costumes de GN, avec un miroir à défaut de valet."
 author: "AuFilduGN"
+rubrique: costumes-couture
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-11-03T01:00:00+01:00
 legacy:

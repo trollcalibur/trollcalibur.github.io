@@ -2,6 +2,7 @@
 title: "Écu cintré"
 description: "Un écu cintré de GN rapide et bon marché (50 × 60 cm) : isorel bombé sur deux arceaux en bois, contour en tapis de sol, Dip Etanch, dry-brush métal et sangle."
 author: "Nyrone"
+rubrique: armes
 pubDate: 2007-05-20T01:28:00+02:00
 legacy:
   nodeId: 6781

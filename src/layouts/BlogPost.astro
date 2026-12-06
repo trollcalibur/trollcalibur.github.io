@@ -8,13 +8,15 @@ import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
 import { urlAuteur } from '../utils';
 
-type Props = Omit<CollectionEntry<'blog'>['data'], 'legacy' | 'updatedDate' | 'heroImage'> &
+type Props = Omit<CollectionEntry<'blog'>['data'], 'legacy' | 'updatedDate' | 'heroImage' | 'rubrique'> &
 	Partial<Pick<CollectionEntry<'blog'>['data'], 'updatedDate' | 'heroImage'>> & {
 		// Bandeau au-dessus du titre (ex. « Archives du forum · FAQ du GN »)
 		kicker?: string;
+		// Rubrique d'un article : bandeau « Articles › <rubrique> » avec liens
+		rubriqueArticle?: { nom: string; url: string };
 	};
 
-const { title, description, author, pubDate, updatedDate, heroImage, kicker } = Astro.props;
+const { title, description, author, pubDate, updatedDate, heroImage, kicker, rubriqueArticle } = Astro.props;
 
 // Rubrique pour le filtre du moteur de recherche (Pagefind), déduite de l'URL
 const rubriques: Record<string, string> = { blog: 'Articles', forum: 'Archives du forum', bibliotheque: 'Bibliothèque' };
@@ -54,6 +56,13 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 			.kicker {
 				margin-bottom: 0.3em;
 				font-size: 0.8em;
+			}
+			.kicker a {
+				color: inherit;
+				text-decoration: none;
+			}
+			.kicker a:hover {
+				text-decoration: underline;
 			}
 			.last-updated-on {
 				font-style: italic;
@@ -97,7 +106,13 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 				</div>
 				<div class="prose pierre">
 					<div class="title">
-						{(kicker ?? rubrique) && <div class="kicker pastille" data-pagefind-ignore>{kicker ?? rubrique}</div>}
+						{rubriqueArticle ? (
+							<div class="kicker pastille" data-pagefind-ignore>
+								<a href="/blog/">Articles</a> › <a href={rubriqueArticle.url}>{rubriqueArticle.nom}</a>
+							</div>
+						) : (
+							(kicker ?? rubrique) && <div class="kicker pastille" data-pagefind-ignore>{kicker ?? rubrique}</div>
+						)}
 						<div class="date" data-pagefind-ignore>
 							<FormattedDate date={pubDate} />
 							{author && (

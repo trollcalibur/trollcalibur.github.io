@@ -2,6 +2,7 @@
 title: "Liqueur de châtaignes / de noisettes"
 description: "Recette de liqueur de châtaignes ou de noisettes grillées à la vanille, à préparer trois semaines avant le GN. À consommer avec modération."
 author: "bomber-marc"
+rubrique: cuisine-boissons
 license: "CC BY-NC-SA 4.0"
 pubDate: 2013-08-07T22:56:00+02:00
 legacy:

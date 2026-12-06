@@ -2,6 +2,7 @@
 title: "Liqueur de Sangdaemon"
 description: "Recette de la liqueur de Sangdaemon pour le GN : alcool de fruit sucré dans lequel infusent des pistils de safran pendant 3 à 5 jours, puis filtré."
 author: "sylicer"
+rubrique: cuisine-boissons
 pubDate: 2013-12-04T00:28:00+01:00
 legacy:
   nodeId: 7710

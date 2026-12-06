@@ -1,26 +1,35 @@
 ---
-// Liste paginée des articles (/blog/, /blog/page/2/…) avec défilement infini :
+// Liste paginée des articles (/blog/, /blog/page/2/…, et par rubrique /rubriques/<id>/…) avec défilement infini :
 // à l'approche du bas de page, le script charge la page suivante et ajoute ses cartes.
 // Sans JavaScript, le lien « Articles plus anciens » mène à la page suivante.
 import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import BarreRubriques from './BarreRubriques.astro';
 import BaseHead from './BaseHead.astro';
 import CarteArticle from './CarteArticle.astro';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import type { Rubrique } from '../rubriques';
 import type { paginer } from '../utils';
 
 interface Props {
 	page: ReturnType<typeof paginer<CollectionEntry<'blog'>>>;
+	// Page d'une rubrique (absent : tous les articles)
+	rubrique?: Rubrique;
 }
-const { page } = Astro.props;
-const titre = page.currentPage === 1 ? 'Articles' : `Articles (page ${page.currentPage})`;
+const { page, rubrique } = Astro.props;
+const nom = rubrique?.nom ?? 'Articles';
+const titre = page.currentPage === 1 ? nom : `${nom} (page ${page.currentPage})`;
+const description = rubrique?.description ?? SITE_DESCRIPTION;
+const comptes: Record<string, number> = {};
+for (const post of await getCollection('blog')) comptes[post.data.rubrique] = (comptes[post.data.rubrique] ?? 0) + 1;
 ---
 
 <!doctype html>
 <html lang="fr">
 	<head>
-		<BaseHead title={`${titre} | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
+		<BaseHead title={`${titre} | ${SITE_TITLE}`} description={description} />
 		{page.url.next && <link rel="next" href={page.url.next} />}
 		{page.url.prev && <link rel="prev" href={page.url.prev} />}
 		<style>
@@ -43,6 +52,10 @@ const titre = page.currentPage === 1 ? 'Articles' : `Articles (page ${page.curre
 			#repere {
 				height: 1px;
 			}
+			.intro {
+				color: var(--gris-texte);
+				margin-top: -0.5em;
+			}
 			.chargement {
 				text-align: center;
 				color: var(--gris-texte);
@@ -55,6 +68,8 @@ const titre = page.currentPage === 1 ? 'Articles' : `Articles (page ${page.curre
 		<main>
 			<section>
 				<div class="titre-section"><h1>{titre}</h1></div>
+				{rubrique && <p class="intro">{rubrique.description}</p>}
+				<BarreRubriques actif={rubrique?.id} comptes={comptes} />
 				{page.total === 0 && <p>Les articles de l'ancien site arrivent bientôt. Patience, le troll est à la forge.</p>}
 				<ul id="articles">
 					{page.data.map((post) => (

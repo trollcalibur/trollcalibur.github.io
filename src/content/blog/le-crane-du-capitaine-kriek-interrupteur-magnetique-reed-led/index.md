@@ -2,6 +2,7 @@
 title: "Le crâne du capitaine Kriek : interrupteur magnétique \"reed\" & LED"
 description: "Un crâne-artefact de GN qui allume un laser vert quand on le pose sur son piédestal : interrupteur reed, aimant et piles, sans Arduino ni programmation."
 author: "Mathurin"
+rubrique: accessoires-de-jeu
 pubDate: 2015-09-17T10:01:00+02:00
 legacy:
   nodeId: 8038

@@ -2,6 +2,7 @@
 title: "Prénoms celtiques masculins"
 description: "Liste de prénoms celtiques masculins, classés de A à Z, pour trouver un nom original à votre personnage de GN."
 author: "AuFilduGN"
+rubrique: regles-aides-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2011-07-17T22:20:00+02:00
 legacy:

@@ -2,6 +2,7 @@
 title: "Jambières en métal"
 description: "Des jambières en métal au look primitif (idéales pour un gobelin de GN) : patron, découpe et cintrage, protection de pied assemblée au fil de fer, sécurité des bords et des rotules."
 author: "Minethor"
+rubrique: armures
 pubDate: 2005-12-06T23:42:00+01:00
 legacy:
   nodeId: 7462

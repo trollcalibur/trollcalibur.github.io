@@ -2,6 +2,7 @@
 title: "Le guido sans souci"
 description: "Coudre un guido, grand béret souple : fournitures, patron et étapes illustrées pour votre costume de GN, d'après un tutoriel de Vaargard Malorius."
 author: "AuFilduGN"
+rubrique: costumes-couture
 pubDate: 2006-03-10T01:00:00+01:00
 legacy:
   nodeId: 6946

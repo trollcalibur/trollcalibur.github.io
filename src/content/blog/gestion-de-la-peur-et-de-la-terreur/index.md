@@ -2,6 +2,7 @@
 title: "Gestion de la peur et de la terreur"
 description: "Faire vraiment peur en GN : conseils pour que démons, monstres et créatures produisent leur effet sur les joueurs, gestion de la peur et de la terreur."
 author: "AuFilduGN"
+rubrique: organiser-un-gn
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-06-17T12:08:00+02:00
 legacy:

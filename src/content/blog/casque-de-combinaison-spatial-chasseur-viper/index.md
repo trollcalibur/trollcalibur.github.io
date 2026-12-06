@@ -2,6 +2,7 @@
 title: "Casque de combinaison spatial / chasseur viper"
 description: "Casque futuriste de pilote viper (Battlestar Galactica) en plastazote avec visière transparente : patron sur pâte à modeler, découpe et assemblage."
 author: "briareos"
+rubrique: armures
 pubDate: 2011-07-29T16:01:00+02:00
 legacy:
   nodeId: 6461

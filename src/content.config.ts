@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { IDS_RUBRIQUES } from './rubriques';
 
 // Trace de l'ancien site Drupal (numéro, type et titre du contenu d'origine)
 const legacy = z
@@ -15,6 +16,8 @@ const blog = defineCollection({
 			title: z.string(),
 			// Auteur (pseudo, ex. « Golum »)
 			author: z.string(),
+			// Rubrique (identifiant, voir src/rubriques.ts) : obligatoire, une seule par article
+			rubrique: z.enum(IDS_RUBRIQUES),
 			description: z.string(),
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),

@@ -2,6 +2,7 @@
 title: "Le martelage - repoussage du cuir"
 description: "Martelage et repoussage du cuir tanné végétal : les outils (marbre, lissettes, swivel knife, matoirs) et les bases pour réaliser de beaux motifs."
 author: "xarkhan"
+rubrique: travail-du-cuir
 pubDate: 2011-01-10T14:51:00+01:00
 legacy:
   nodeId: 7781

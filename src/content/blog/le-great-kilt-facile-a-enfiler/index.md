@@ -2,6 +2,7 @@
 title: "Le \"Great Kilt\" facile à enfiler"
 description: "Un great kilt qui s'enfile debout en moins de trois minutes : choix du tissu écossais, plis fixés sur une ceinture cousue et mode d'emploi en photos."
 author: "Renan"
+rubrique: costumes-couture
 pubDate: 2008-09-23T14:23:00+02:00
 legacy:
   nodeId: 6639

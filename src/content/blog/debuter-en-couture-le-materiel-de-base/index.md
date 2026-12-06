@@ -2,6 +2,7 @@
 title: "Débuter en couture: le matériel de base"
 description: "Le matériel pour débuter en couture : aiguilles, fil, épingles, papier patron, fer à repasser, surjeteuse, recouvreuse et mannequin, avec conseils d'achat."
 author: "Saki"
+rubrique: costumes-couture
 pubDate: 2012-12-07T21:29:00+01:00
 legacy:
   nodeId: 7312

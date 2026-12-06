@@ -2,6 +2,7 @@
 title: "Gambison court"
 description: "Coudre un gambison court matelassé : patron tiré d'un vêtement, assemblage sans couture apparente, rembourrage en laine de chanvre et fermeture à boucles."
 author: "Renan"
+rubrique: armures
 pubDate: 2009-07-16T10:20:00+02:00
 legacy:
   nodeId: 7474

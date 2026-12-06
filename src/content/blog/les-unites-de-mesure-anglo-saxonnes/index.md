@@ -2,6 +2,7 @@
 title: "Les unités de mesure anglo-saxonnes"
 description: "Pouces, livres, gauges AWG et SWG : la conversion des unités de mesure anglo-saxonnes pour suivre les tutoriels de fabrication anglophones."
 author: "Golum"
+rubrique: armures
 license: "CC BY-NC-SA 4.0"
 pubDate: 2004-01-14T21:07:00+01:00
 legacy:

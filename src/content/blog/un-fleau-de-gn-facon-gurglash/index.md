@@ -2,6 +2,7 @@
 title: "Un Fléau de GN façon Gurglash"
 description: "Fabriquer un fléau d'armes de GN sûr : manche en bâton de ski gainé de mousse, chaîne en plastique, tête souple en mousse et tapis de sol, à manier au bouclier."
 author: "Gurglash"
+rubrique: armes
 pubDate: 2008-06-06T21:23:00+02:00
 authorSite:
   name: "La Forge de Gurglash"

@@ -2,6 +2,7 @@
 title: "Les Fleches à Gurglash"
 description: "Flèches de GN faites maison : fût en tourillon de hêtre, empennage Flu-Flu en plumes, tête démontable en liège, mousse et tapis de sol."
 author: "Gurglash"
+rubrique: armes
 pubDate: 2008-06-06T21:24:00+02:00
 authorSite:
   name: "La Forge de Gurglash"

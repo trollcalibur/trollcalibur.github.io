@@ -2,6 +2,7 @@
 title: "Loi seigneuriale"
 description: "Introduire un système judiciaire dans un GN : patrouilles, bourreau, peines et loi seigneuriale pour faire régner l'ordre en jeu."
 author: "AuFilduGN"
+rubrique: regles-aides-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2005-01-28T20:54:00+01:00
 legacy:

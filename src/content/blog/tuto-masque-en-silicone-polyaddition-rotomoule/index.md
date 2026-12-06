@@ -2,6 +2,7 @@
 title: "Tuto masque en silicone polyaddition rotomoulé"
 description: "Masque souple en silicone polyaddition rotomoulé : matériel, modelage à la plastiline Chavant, moule en résine acrylique, tirage et finitions détaillés."
 author: "briareos"
+rubrique: maquillage-effets-speciaux
 pubDate: 2016-11-02T17:27:00+01:00
 legacy:
   nodeId: 8118

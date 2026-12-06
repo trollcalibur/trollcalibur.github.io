@@ -2,6 +2,7 @@
 title: "Marteau et hache : les armes d'hast du Gurglash"
 description: "Hache à deux mains et marteau de guerre pour le GN : manche en PVC renforcé de bambou, fers en tapis de sol et mousse alvéolée, crocs et renforts en cuir."
 author: "Gurglash"
+rubrique: armes
 pubDate: 2008-06-06T21:21:00+02:00
 authorSite:
   name: "La Forge de Gurglash"

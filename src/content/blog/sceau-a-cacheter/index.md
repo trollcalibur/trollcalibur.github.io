@@ -2,6 +2,7 @@
 title: "Sceau à cacheter"
 description: "Fabriquer un sceau à cacheter pour lettres de GN : gravure d'un motif dans la pierre de savon, coulée de plomb dans une capsule, précautions de sécurité et manche en liège."
 author: "aragorn"
+rubrique: accessoires-de-jeu
 pubDate: 2005-11-11T17:00:00+01:00
 legacy:
   nodeId: 7309

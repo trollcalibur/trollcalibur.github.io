@@ -2,6 +2,7 @@
 title: "Sceaux de pureté à la Warhammer"
 description: "Sceaux de pureté Warhammer 40k pour le GN : sceau en pâte Fimo moulé et peint, bandes de prières imprimées, vieillies au café, puis assemblage."
 author: "Arphyss"
+rubrique: accessoires-de-jeu
 pubDate: 2014-06-13T08:41:00+02:00
 legacy:
   nodeId: 7838

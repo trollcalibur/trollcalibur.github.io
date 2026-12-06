@@ -2,6 +2,7 @@
 title: "Boules de feu"
 description: "Fabriquer des boules de feu pour un sorcier de GN avec une balle en mousse, des chutes de tissu et de l'acrylique, et des idées pour les ranger et les sortir vite."
 author: "CyberFenrir"
+rubrique: accessoires-de-jeu
 pubDate: 2011-07-24T13:31:00+02:00
 legacy:
   nodeId: 6445

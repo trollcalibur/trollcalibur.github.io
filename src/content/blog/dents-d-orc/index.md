@@ -2,6 +2,7 @@
 title: "Dents d'orc"
 description: "Dents d'orc pour le GN en granulés de plastique qui fondent à l'eau chaude : crocs et support modelés sur vos dents, assez solides pour boire avec."
 author: "Arphyss"
+rubrique: maquillage-effets-speciaux
 pubDate: 2014-07-24T08:54:00+02:00
 legacy:
   nodeId: 7860

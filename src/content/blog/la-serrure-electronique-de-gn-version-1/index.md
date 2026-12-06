@@ -2,6 +2,7 @@
 title: "la serrure électronique de GN - version 1"
 description: "Simuler une serrure à code en GN avec une carte Arduino Nano, un clavier 4x4, deux LED et un buzzer : schéma, montage pas à pas et programme fournis."
 author: "Mathurin"
+rubrique: accessoires-de-jeu
 pubDate: 2017-01-15T19:53:00+01:00
 legacy:
   nodeId: 8132

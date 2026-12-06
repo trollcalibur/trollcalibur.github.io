@@ -2,6 +2,7 @@
 title: "Armure en skaï"
 description: "Armure de cuir clouté en skaï pour le GN : patron, mensurations, rembourrage et cloutage d'une armure de guerrier simple et bon marché."
 author: "Golum"
+rubrique: armures
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-03-04T23:02:00+01:00
 legacy:

@@ -2,6 +2,7 @@
 title: "Cervelière en cuir : un essai"
 description: "Cervelière en cuir végétal moulé : fabrication d'un casque « bol de cuir » pour le GN, du creux de formage au trempage, à la découpe et aux finitions."
 author: "Golum"
+rubrique: armures
 license: "CC BY-NC-SA 4.0"
 pubDate: 2012-02-27T14:25:00+01:00
 legacy:

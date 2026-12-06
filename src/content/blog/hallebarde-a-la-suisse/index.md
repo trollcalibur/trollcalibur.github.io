@@ -2,6 +2,7 @@
 title: "Hallebarde à la Suisse"
 description: "Fabriquer des hallebardes de GN : hampe en jonc de fibre de verre et mousse d'isolation, lame en tapis de sol, renforts en cuir, adhésif imitation bois."
 author: "Arphyss"
+rubrique: armes
 pubDate: 2012-08-31T20:11:00+02:00
 legacy:
   nodeId: 7223

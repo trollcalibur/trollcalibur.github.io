@@ -2,6 +2,7 @@
 title: "Arc à sandow"
 description: "Arc de GN à sandow : construction pas à pas d'un arc facile, peu coûteux (environ 6 €) et peu puissant, pour une portée d'environ 12 m en jeu."
 author: "Golum"
+rubrique: armes
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-04-29T18:22:00+02:00
 legacy:

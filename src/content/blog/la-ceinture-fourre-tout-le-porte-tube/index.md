@@ -2,6 +2,7 @@
 title: "La ceinture fourre-tout : le porte-tube"
 description: "Porte-tube de ceinture en skaï et vinyle, fait avec des étuis à cigare en aluminium : découpe, patron et rivetage, pour garder parchemins et messages en GN."
 author: "Poussa"
+rubrique: travail-du-cuir
 pubDate: 2009-12-21T17:01:00+01:00
 legacy:
   nodeId: 6972

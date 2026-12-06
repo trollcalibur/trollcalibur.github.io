@@ -2,6 +2,7 @@
 title: "Désoxyder une cotte de mailles en acier galvanisé"
 description: "Redonner son éclat à une cotte de mailles en acier galvanisé : étirer la maille, nettoyer au rénovateur cuivre ou à la pierre d'argent, lustrer, puis la conserver sans oxydation."
 author: "balanor"
+rubrique: armures
 pubDate: 2004-03-22T11:00:00+01:00
 legacy:
   nodeId: 7472

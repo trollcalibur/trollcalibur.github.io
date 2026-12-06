@@ -2,6 +2,7 @@
 title: "La sacoche de Tiksam"
 description: "Fabrication pas à pas d'une sacoche en cuir pour le GN, du modèle en carton à la finition, en complément de la Bible du cuir."
 author: "Tiksam"
+rubrique: travail-du-cuir
 pubDate: 2014-02-27T14:02:00+01:00
 legacy:
   nodeId: 7778

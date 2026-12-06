@@ -2,6 +2,7 @@
 title: "Housse d'arc en tissu"
 description: "Coudre une housse en toile pour porter un arc débandé en bandoulière : mesures, coutures à l'envers, renfort de l'ouverture, cordon de serrage, passant et sangle."
 author: "Desdemone"
+rubrique: costumes-couture
 pubDate: 2008-04-07T19:06:00+02:00
 legacy:
   nodeId: 7457

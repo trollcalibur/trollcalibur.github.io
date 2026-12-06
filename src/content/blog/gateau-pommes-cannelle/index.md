@@ -2,6 +2,7 @@
 title: "Gâteau pommes cannelle"
 description: "Gâteau aux pommes et à la cannelle d'inspiration médiévale, au miel et aux farines de maïs et d'épeautre : une recette très simple pour vos banquets de GN."
 author: "sylicer"
+rubrique: cuisine-boissons
 pubDate: 2008-03-21T23:18:00+01:00
 legacy:
   nodeId: 7471

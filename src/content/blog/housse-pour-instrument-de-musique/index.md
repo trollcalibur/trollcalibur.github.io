@@ -2,6 +2,7 @@
 title: "Housse pour instrument de musique"
 description: "Housse de ukulélé faite main : boîte semi-rigide en papier plastifié, tissu et duck tape, puis housse en tissu et suédine fermée par boutonnières."
 author: "Saki"
+rubrique: accessoires-de-jeu
 pubDate: 2009-08-23T18:40:00+02:00
 legacy:
   nodeId: 6985

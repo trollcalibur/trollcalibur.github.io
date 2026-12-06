@@ -2,6 +2,7 @@
 title: "Custom de casque de chantier version post apo"
 description: "Customiser un casque de chantier pour un GN post-apocalyptique façon Fallout : ponçage, couches de peinture, effet métal moiré et patine des reliefs."
 author: "orion"
+rubrique: armures
 pubDate: 2015-06-23T18:38:00+02:00
 legacy:
   nodeId: 8016

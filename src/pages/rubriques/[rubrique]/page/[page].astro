@@ -1,0 +1,24 @@
+---
+// Pages 2 et suivantes d'une rubrique
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import ListeArticles from '../../../../components/ListeArticles.astro';
+import { RUBRIQUES, urlRubrique } from '../../../../rubriques';
+import { ARTICLES_PAR_PAGE, paginer } from '../../../../utils';
+
+export const getStaticPaths = (async () => {
+	const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+	return RUBRIQUES.flatMap((rubrique) => {
+		const liste = posts.filter((p) => p.data.rubrique === rubrique.id);
+		const nbPages = Math.ceil(liste.length / ARTICLES_PAR_PAGE);
+		return Array.from({ length: Math.max(nbPages - 1, 0) }, (_, i) => ({
+			params: { rubrique: rubrique.id, page: String(i + 2) },
+			props: { rubrique, page: paginer(liste, i + 2, ARTICLES_PAR_PAGE, urlRubrique(rubrique.id)) },
+		}));
+	});
+}) satisfies GetStaticPaths;
+
+const { page, rubrique } = Astro.props;
+---
+
+<ListeArticles page={page} rubrique={rubrique} />

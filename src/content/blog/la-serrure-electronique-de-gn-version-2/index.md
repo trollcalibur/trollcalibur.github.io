@@ -2,6 +2,7 @@
 title: "la serrure électronique de GN - version 2"
 description: "Deuxième version de la serrure de GN sur Arduino : code, nombre d'essais et durée de blocage réglables au clavier, et gardés en mémoire EEPROM."
 author: "Mathurin"
+rubrique: accessoires-de-jeu
 pubDate: 2017-01-22T21:34:00+01:00
 legacy:
   nodeId: 8138

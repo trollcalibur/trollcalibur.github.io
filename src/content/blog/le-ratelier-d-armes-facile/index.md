@@ -2,6 +2,7 @@
 title: "Le râtelier d'armes facile"
 description: "Un râtelier d'armes de GN pliant pour une trentaine d'euros : deux dalles de caillebotis, équerres en U pour les armes longues, clous pour les armes courtes, et idées de décor."
 author: "MerloNoir"
+rubrique: camp-decors
 pubDate: 2012-04-29T18:53:00+02:00
 legacy:
   nodeId: 7046

@@ -2,6 +2,7 @@
 title: "Armure de cuir pour femme"
 description: "Une armure en cuir de 2 mm pour femme, pas à pas : schéma, patron en carton, découpe, teinture, assemblage, cirage et décorations. Une semaine de travail, environ 150 €."
 author: "fonia"
+rubrique: armures
 pubDate: 2011-09-25T21:40:00+02:00
 legacy:
   nodeId: 6562

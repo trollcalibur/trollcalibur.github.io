@@ -2,6 +2,7 @@
 title: "Épaulette d'ondin en Worbla"
 description: "Épaulette d'ondin en Worbla : forme de base, thermoplastique, décor, poulpe et fixations, une réalisation complète en 20 à 25 heures."
 author: "bomber-marc"
+rubrique: armures
 license: "CC BY-NC-SA 4.0"
 pubDate: 2015-11-01T20:14:00+01:00
 legacy:

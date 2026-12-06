@@ -2,6 +2,7 @@
 title: "Vernis pour armes latex"
 description: "Protéger le latex des armes de GN de l'eau, des UV et du collant : talc, lubrifiant silicone, vernis à bois, Sikafill et vernis plastifiant comparés."
 author: "Pascal"
+rubrique: armes
 pubDate: 2002-12-28T23:47:00+01:00
 legacy:
   nodeId: 6275

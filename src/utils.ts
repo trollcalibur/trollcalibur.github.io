@@ -29,9 +29,9 @@ export const vignette = (post: {
 // Pagination de la liste des articles : page 1 sur /blog/, les suivantes sur /blog/page/N/
 export const ARTICLES_PAR_PAGE = 24;
 
-const urlPage = (n: number) => (n === 1 ? '/blog/' : `/blog/page/${n}/`);
-
-export const paginer = <T>(elements: T[], numero: number, parPage: number) => {
+// base : '/blog/' pour tous les articles, '/rubriques/<id>/' pour une rubrique
+export const paginer = <T>(elements: T[], numero: number, parPage: number, base = '/blog/') => {
+	const urlPage = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
 	const nbPages = Math.max(Math.ceil(elements.length / parPage), 1);
 	const debut = (numero - 1) * parPage;
 	return {

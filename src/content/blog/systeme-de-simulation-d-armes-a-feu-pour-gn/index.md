@@ -2,6 +2,7 @@
 title: "Système de simulation d'armes à feu pour GN"
 description: "Une règle simple de fusillade pour GN avec armes factices sans projectile : niveaux de tireur par couleur, résolution par comparaison de puissance de feu, deux versions."
 author: "nicoyas"
+rubrique: regles-aides-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2014-08-03T16:15:00+02:00
 legacy:

@@ -2,6 +2,7 @@
 title: "La forge à froid"
 description: "La forge à froid pour le GN : fabriquer soi-même enclumes et outils, puis mettre le métal en forme sans forge, pas à pas."
 author: "Tiksam"
+rubrique: armures
 pubDate: 2006-02-23T23:00:00+01:00
 legacy:
   nodeId: 7466

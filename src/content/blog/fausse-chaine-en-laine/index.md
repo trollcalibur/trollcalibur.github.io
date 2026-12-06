@@ -2,6 +2,7 @@
 title: "Fausse chaîne en laine"
 description: "Fabriquer des chaînes de prisonnier souples et sans danger pour le GN : anneaux de laine grise faits au tricotin mécanique, noués puis assemblés."
 author: "Saki"
+rubrique: accessoires-de-jeu
 pubDate: 2011-07-07T13:01:00+02:00
 legacy:
   nodeId: 6472

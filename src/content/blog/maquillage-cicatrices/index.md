@@ -2,6 +2,7 @@
 title: "Maquillage: Cicatrices"
 description: "Maquillage de cicatrices au collodion pour le GN : cicatrice simple ou profonde, matériel et précautions avec ce produit inflammable."
 author: "bomber-marc"
+rubrique: maquillage-effets-speciaux
 license: "CC BY-NC-SA 4.0"
 pubDate: 2012-03-20T00:28:00+01:00
 legacy:

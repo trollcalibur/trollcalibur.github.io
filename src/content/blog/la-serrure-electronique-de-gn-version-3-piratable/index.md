@@ -2,6 +2,7 @@
 title: "la serrure électronique de GN - version 3 \"piratable\""
 description: "Rendre une serrure électronique de GN piratable par les joueurs : contacts à fiches jack, interrupteurs reed et aimant, ou nappe IDE reliés à l'Arduino."
 author: "Mathurin"
+rubrique: accessoires-de-jeu
 pubDate: 2017-01-26T21:28:00+01:00
 legacy:
   nodeId: 8142

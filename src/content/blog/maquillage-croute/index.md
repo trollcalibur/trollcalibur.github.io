@@ -2,6 +2,7 @@
 title: "Maquillage « croûte »"
 description: "Un maquillage effet croûte pour GN en quelques minutes et pour pas cher : rouge à lèvres rose et rouge raclé, poudre brune au pinceau, avec photos avant et après."
 author: "Mannaz"
+rubrique: maquillage-effets-speciaux
 pubDate: 2013-10-29T12:59:00+01:00
 legacy:
   nodeId: 7683

@@ -2,6 +2,7 @@
 title: "Accessoires chaotiques"
 description: "Vieillir des accessoires de GN à la chaleur : une technique simple et rapide pour des objets décrépits façon Chaos de Warhammer, de la tasse à l'armure."
 author: "bomber-marc"
+rubrique: accessoires-de-jeu
 license: "CC BY-NC-SA 4.0"
 pubDate: 2017-07-16T16:29:00+02:00
 legacy:

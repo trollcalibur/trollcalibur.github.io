@@ -2,6 +2,7 @@
 title: "Baguette magique en pâte polymère thermodurcissable"
 description: "Fabriquer deux baguettes de sorcier en pâte polymère Sculpey cuite au four ménager sur une âme en fil de fer, puis patinées à la peinture acrylique."
 author: "Saki"
+rubrique: accessoires-de-jeu
 pubDate: 2009-09-18T14:56:00+02:00
 legacy:
   nodeId: 6974

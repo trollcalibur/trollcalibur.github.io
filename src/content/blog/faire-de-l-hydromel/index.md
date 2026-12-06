@@ -2,6 +2,7 @@
 title: "Faire de l'hydromel"
 description: "Faire son hydromel : choix du miel, de l'eau et de la levure, bonde de fermentation, densimètre, Stabivit, fermentation puis mise en bouteille."
 author: "Aed"
+rubrique: cuisine-boissons
 pubDate: 2008-03-28T23:33:00+01:00
 legacy:
   nodeId: 7197

@@ -2,6 +2,7 @@
 title: "Réalisation d'un cahier relié"
 description: "Relier un carnet à la main pour en faire un grimoire de GN : cahiers cousus, dos consolidé, couverture en carton récupéré habillée de tissu et de beau papier."
 author: "Flora"
+rubrique: accessoires-de-jeu
 pubDate: 2013-03-06T18:34:00+01:00
 legacy:
   nodeId: 7417

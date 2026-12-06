@@ -2,6 +2,7 @@
 title: "Fléau d'armes sans chaîne"
 description: "Un fléau d'armes de GN sans chaîne dure : manche en PVC et gaine isolante, collant et tronçons de gaine pour la chaîne, balle en mousse, latex épaissi au talc."
 author: "krystofflds"
+rubrique: armes
 pubDate: 2003-06-19T18:48:00+02:00
 legacy:
   nodeId: 6330

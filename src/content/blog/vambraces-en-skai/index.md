@@ -2,6 +2,7 @@
 title: "Vambraces en skaï"
 description: "Fabriquer des vambraces (protège-avant-bras) en skaï ou cuir fin : patron à ses mesures, attaches parisiennes, œillets et laçage, pour un premier GN."
 author: "Poussa"
+rubrique: armures
 pubDate: 2008-06-25T14:56:00+02:00
 legacy:
   nodeId: 7306

@@ -2,6 +2,7 @@
 title: "Fabriquer ses anneaux de cotte de mailles"
 description: "Guide du débutant pour fabriquer ses anneaux de cotte de mailles : choix du projet, de la maille et de la matière première, techniques accessibles."
 author: "Golum"
+rubrique: armures
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-12-17T07:40:00+01:00
 legacy:

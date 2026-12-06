@@ -2,6 +2,7 @@
 title: "masque en résine PU souple"
 description: "Masque intégral d'homme crocodile en deux parties pour le GN : modelage en plastiline, moules silicone avec contre-moule et tirage en résine PU souple."
 author: "briareos"
+rubrique: maquillage-effets-speciaux
 pubDate: 2014-08-27T10:36:00+02:00
 legacy:
   nodeId: 7874

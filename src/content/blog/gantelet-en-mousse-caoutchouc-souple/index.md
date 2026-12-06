@@ -2,6 +2,7 @@
 title: "Gantelet en mousse caoutchouc souple"
 description: "Reproduire la prothèse de bras du lieutenant Rasczak (Starship Troopers) : gant long habillé de plastazote fin, patron des doigts, décor, latex et peinture argent."
 author: "Katz"
+rubrique: maquillage-effets-speciaux
 pubDate: 2007-05-01T01:00:00+02:00
 legacy:
   nodeId: 6782

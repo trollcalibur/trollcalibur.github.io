@@ -2,6 +2,7 @@
 title: "Ras-de-cou en maille (choker)"
 description: "Un ras-de-cou en cotte de mailles pour guerrière de GN : environ 720 anneaux, bande de mailles, triangle central et mini-triangles, fermeture en lacet de cuir."
 author: "Omega"
+rubrique: armures
 pubDate: 2007-07-06T15:11:00+02:00
 legacy:
   nodeId: 6314

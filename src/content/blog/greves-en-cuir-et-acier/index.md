@@ -2,6 +2,7 @@
 title: "Grèves en cuir et acier"
 description: "Des grèves en acier habillées de cuir pour le GN : patrons inspirés de l'Arador's Basic Armouring, forge, fabrication des boucles, partie cuir et finitions."
 author: "ract"
+rubrique: armures
 pubDate: 2009-12-23T21:03:00+01:00
 legacy:
   nodeId: 6625

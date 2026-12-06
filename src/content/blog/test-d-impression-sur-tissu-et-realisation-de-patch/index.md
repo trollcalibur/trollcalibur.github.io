@@ -2,6 +2,7 @@
 title: "Test d'impression sur tissu et réalisation de patch"
 description: "Imprimer sur du tissu collé sur papier avec une imprimante laser, puis coudre sur feutrine des patchs militaires en relief : une alternative pas chère au brodé."
 author: "Tiksam"
+rubrique: costumes-couture
 pubDate: 2014-01-16T23:58:00+01:00
 legacy:
   nodeId: 7747

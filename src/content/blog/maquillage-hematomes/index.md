@@ -2,6 +2,7 @@
 title: "Maquillage: Hématomes"
 description: "Maquillage d'hématomes réalistes pour le GN : les couleurs à mélanger sur la peau selon le stade du bleu, avec des fards Aquacolor ou Supracolor."
 author: "bomber-marc"
+rubrique: maquillage-effets-speciaux
 license: "CC BY-NC-SA 4.0"
 pubDate: 2012-03-20T00:51:00+01:00
 legacy:
