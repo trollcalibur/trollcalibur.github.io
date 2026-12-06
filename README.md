@@ -36,15 +36,21 @@ Une sélection des meilleurs fils de l'ancien forum, séparée des articles, se 
 
 Les fils avec `featured: true` sont des résumés : des sujets où la communauté avait fait un gros travail de synthèse (pas de signe visible pour l'instant).
 
-## Médiathèque
+## Bibliothèque
 
-Les livres et DVD utiles à l'activité, dans `src/content/mediatheque/` (publiés sous `/mediatheque/`). Chaque fiche contient la notice dans un bloc `book:` du frontmatter (couverture `cover.jpg`, auteurs, éditeur, année, pages, langue, ISBN, et source de la notice), puis l'avis d'époque. Pas de lien marchand.
+Les livres utiles à l'activité, dans `src/content/mediatheque/` (publiés sous `/bibliotheque/`). Chaque fiche contient la notice dans un bloc `book:` du frontmatter (couverture `cover.jpg` en local, auteurs, éditeur, année, pages, langue, ISBN, et source de la notice), puis la présentation de l'éditeur. Les avis des membres, y compris celui de l'auteur de la fiche, sont dans `comments.json` (« Avis de la communauté »). Pas de lien marchand.
 
-Le flux RSS (`/rss.xml`) réunit articles, fils du forum et fiches de la médiathèque.
+Le flux RSS (`/rss.xml`) réunit articles, fils du forum et fiches de la bibliothèque.
+
+## Licence et auteurs
+
+Un article publié sous licence porte `license: "CC BY-NC-SA 4.0"` dans son en-tête : l'encart de licence s'affiche alors automatiquement. Aucune mention de licence n'est écrite dans le texte.
+
+Les pages auteurs (`/auteurs/`) sont générées à partir du champ `author` des articles (pas du forum ni de la bibliothèque).
 
 ## Accueil
 
-Le texte de la page d'accueil se trouve dans `src/content/pages/accueil.md`.
+Le texte « Si vous avez manqué le début » se trouve dans `src/content/pages/accueil.md` ; il a sa propre page (`/si-vous-avez-manque-le-debut/`), annoncée par un bouton de l'accueil.
 
 ## Commandes
 
