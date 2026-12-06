@@ -1,0 +1,14 @@
+---
+// Présentation d'Au fil du GN (reprise de sa rubrique « À propos », mise au passé) :
+// texte dans src/content/pages/au-fil-du-gn.md. Pas encore de lien depuis le site.
+import { getEntry, render } from 'astro:content';
+import BlogPost from '../layouts/BlogPost.astro';
+
+const presentation = await getEntry('pages', 'au-fil-du-gn');
+if (!presentation) throw new Error('src/content/pages/au-fil-du-gn.md introuvable');
+const { Content } = await render(presentation);
+---
+
+<BlogPost {...presentation.data}>
+	<Content />
+</BlogPost>
