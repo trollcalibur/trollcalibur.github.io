@@ -1,6 +1,6 @@
 // Rubriques des articles (décidées par Golum le 06/12/2026) : 13 rubriques en 2 pôles.
 // Chaque article en a une seule (champ `rubrique` du frontmatter, obligatoire : son identifiant ci-dessous).
-// Pages : /rubriques/ (sommaire) et /rubriques/<id>/ (liste paginée).
+// Pages : /rubriques/<id>/ (liste paginée), accessibles par la barre de rubriques de /blog/.
 
 export const POLES = ['Fabriquer', 'Jouer & organiser'] as const;
 
