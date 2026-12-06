@@ -8,6 +8,11 @@ import { defineConfig, fontProviders } from 'astro/config';
 export default defineConfig({
 	site: 'https://trollcalibur.github.io',
 	integrations: [mdx(), sitemap()],
+	// La médiathèque est devenue la bibliothèque (06/12/2026) : les anciennes adresses redirigent
+	redirects: {
+		'/mediatheque': '/bibliotheque',
+		'/mediatheque/[...slug]': '/bibliotheque/[...slug]',
+	},
 	fonts: [
 		// Thème « La Forge » : polices Alegreya, téléchargées au build et servies par le site
 		{

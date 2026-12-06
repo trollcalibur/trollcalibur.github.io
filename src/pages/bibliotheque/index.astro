@@ -7,7 +7,7 @@ import Header from '../../components/Header.astro';
 import { SITE_TITLE } from '../../consts';
 import { displayTitle } from '../../utils';
 
-// Médiathèque : classée par titre (ce ne sont pas des publications datées)
+// Bibliothèque : classée par titre (ce ne sont pas des publications datées)
 const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'fr'));
 ---
 
@@ -15,8 +15,8 @@ const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.l
 <html lang="fr">
 	<head>
 		<BaseHead
-			title={`Médiathèque | ${SITE_TITLE}`}
-			description="Les livres et DVD qui comptaient pour la fabrication de matériel de GN, avec l'avis de la communauté."
+			title={`Bibliothèque | ${SITE_TITLE}`}
+			description="Les livres qui comptaient pour la fabrication de matériel de GN, avec l'avis de la communauté."
 		/>
 		<style>
 			main {
@@ -73,9 +73,9 @@ const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.l
 	<body>
 		<Header />
 		<main>
-			<div class="titre-section"><h1>Médiathèque</h1></div>
+			<div class="titre-section"><h1>Bibliothèque</h1></div>
 			<p>
-				Les livres et DVD qui ont nourri nos fabrications, avec l'avis qu'en donnait la communauté.
+				Les livres qui ont nourri nos fabrications, avec l'avis qu'en donnait la communauté.
 				Pas de lien marchand : l'ISBN suffit pour les retrouver chez votre libraire ou en
 				bibliothèque.
 			</p>
@@ -83,7 +83,7 @@ const items = (await getCollection('mediatheque')).sort((a, b) => a.data.title.l
 			<ul>
 				{items.map((it) => (
 					<li>
-						<a href={`/mediatheque/${it.id}/`}>
+						<a href={`/bibliotheque/${it.id}/`}>
 							<div class="cover">
 								{it.data.book?.cover ? (
 									<Image src={it.data.book.cover} alt={`Couverture : ${it.data.title}`} height={260} />

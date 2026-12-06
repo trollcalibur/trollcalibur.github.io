@@ -17,7 +17,7 @@ type Props = Omit<CollectionEntry<'blog'>['data'], 'legacy' | 'updatedDate' | 'h
 const { title, description, author, pubDate, updatedDate, heroImage, kicker } = Astro.props;
 
 // Rubrique pour le filtre du moteur de recherche (Pagefind), déduite de l'URL
-const rubriques: Record<string, string> = { blog: 'Articles', forum: 'Archives du forum', mediatheque: 'Médiathèque' };
+const rubriques: Record<string, string> = { blog: 'Articles', forum: 'Archives du forum', bibliotheque: 'Bibliothèque' };
 const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? ''];
 ---
 

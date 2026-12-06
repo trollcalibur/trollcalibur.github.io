@@ -52,7 +52,7 @@ export const paginer = <T>(elements: T[], numero: number, parPage: number) => {
 	};
 };
 
-// Pages auteurs (articles uniquement, pas le forum ni la médiathèque) : /auteurs/<pseudo>/
+// Pages auteurs (articles uniquement, pas le forum ni la bibliothèque) : /auteurs/<pseudo>/
 export const slugAuteur = (auteur: string) =>
 	auteur
 		.normalize('NFD')

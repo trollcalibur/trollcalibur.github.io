@@ -8,7 +8,7 @@ legacy:
   type: article
   title: "Vins cuits médiévaux"
 ---
-Voici quelques petites recettes de breuvages pour GN. Au départ il s’agit d’une recette d’hypocras issu du livre [“Cuisine médiévale pour tables d’aujourd’hui”](/mediatheque/cuisine-medievale-pour-tables-d-aujourd-hui/) de Jeanne Bourin, à laquelle j’ai apporté quelques touches personnelles.
+Voici quelques petites recettes de breuvages pour GN. Au départ il s’agit d’une recette d’hypocras issu du livre [“Cuisine médiévale pour tables d’aujourd’hui”](/bibliotheque/cuisine-medievale-pour-tables-d-aujourd-hui/) de Jeanne Bourin, à laquelle j’ai apporté quelques touches personnelles.
 
 Ces recettes sont à base de vin qui, même s’il est cuit, reste **à consommer avec modération !**
 

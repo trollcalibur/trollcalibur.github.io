@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import Comments from '../../components/Comments.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
 import { displayTitle } from '../../utils';
 
@@ -19,7 +18,7 @@ const isbnFmt = (isbn: string) =>
 	isbn.length === 13 ? `${isbn.slice(0, 3)}-${isbn.slice(3, 4)}-${isbn.slice(4, 9)}-${isbn.slice(9, 12)}-${isbn.slice(12)}` : isbn;
 ---
 
-<BlogPost {...item.data} title={displayTitle(item.data)} kicker={`Médiathèque${b ? ` · ${b.kind}` : ''}`}>
+<BlogPost {...item.data} title={displayTitle(item.data)} kicker="Bibliothèque">
 	{
 		b && (
 			<section class="fiche">
@@ -37,9 +36,9 @@ const isbnFmt = (isbn: string) =>
 			</section>
 		)
 	}
-	<h2 class="avis">L'avis de {item.data.author} <small>(<FormattedDate date={item.data.pubDate} />)</small></h2>
+	{item.body?.trim() && <h2 class="avis">Présentation</h2>}
 	<Content />
-	<Comments collection="mediatheque" slug={item.id} />
+	<Comments collection="mediatheque" slug={item.id} heading="Avis de la communauté" />
 </BlogPost>
 
 <style>
@@ -81,10 +80,5 @@ const isbnFmt = (isbn: string) =>
 	}
 	.avis {
 		font-size: 1.3em;
-	}
-	.avis small {
-		color: rgb(var(--gray));
-		font-weight: normal;
-		font-size: 0.7em;
 	}
 </style>

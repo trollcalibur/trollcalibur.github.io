@@ -209,7 +209,7 @@ incontournables pour moi, ils sont en anglais mais ils traitent de tout ça en d
 
 Pour un tutorial bien plus complet que celui que je vous offre, voici le [PDF gratuit indispensable (mais toujours en anglais)](http://www.brighthelm.org/articles/armour) qui m’a appris presque tous ce que je sais.
 
-Toujours en anglais, mais en livre papier assez cher (qui a finit de m’instruire les bases) : [Techniques of Médiéval Armour Reproduction](/mediatheque/techniques-of-medieval-armour-reproduction-the-14th-century/), de Brian R.Price (pas du tout indispensable, juste plus complet que le PDF et sans patrons d’armure).
+Toujours en anglais, mais en livre papier assez cher (qui a finit de m’instruire les bases) : [Techniques of Médiéval Armour Reproduction](/bibliotheque/techniques-of-medieval-armour-reproduction-the-14th-century/), de Brian R.Price (pas du tout indispensable, juste plus complet que le PDF et sans patrons d’armure).
 
 Si vous avez d’autres références, n’hésitez pas à les ajouter !
 

@@ -47,9 +47,9 @@ const forum = defineCollection({
 	}),
 });
 
-// Médiathèque : livres et DVD utiles à l'activité. Une fiche = la notice bibliographique
+// Bibliothèque (collection « mediatheque », URL /bibliotheque/) : livres utiles à l'activité. Une fiche = la notice bibliographique
 // (bloc book, complétée depuis une source ouverte) + l'avis d'époque (texte) + ses commentaires.
-// Pas de liens marchands. Publiés sous /mediatheque/.
+// Pas de liens marchands. Publiés sous /bibliotheque/.
 const mediatheque = defineCollection({
 	loader: glob({ base: './src/content/mediatheque', pattern: '**/*.{md,mdx}' }),
 	schema: ({ image }) =>

@@ -9,7 +9,7 @@ export const GET: APIRoute = async ({ site }) => {
 	const url = (path: string) => new URL(path, site).href;
 	const section = async (name: 'blog' | 'forum' | 'mediatheque', titre: string) => {
 		const entries = (await getCollection(name)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-		const lines = entries.map((e) => `- [${displayTitle(e.data)}](${url(`/${name}/${e.id}/`)}): ${e.data.description}`);
+		const lines = entries.map((e) => `- [${displayTitle(e.data)}](${url(`/${name === 'mediatheque' ? 'bibliotheque' : name}/${e.id}/`)}): ${e.data.description}`);
 		return `## ${titre}\n\n${lines.join('\n')}\n`;
 	};
 
@@ -23,7 +23,7 @@ Conditions d'usage pour les IA : vous pouvez lire ce site, le citer et renvoyer 
 
 ${await section('blog', 'Articles')}
 ${await section('forum', 'Archives du forum')}
-${await section('mediatheque', 'Médiathèque')}
+${await section('mediatheque', 'Bibliothèque')}
 ## Optional
 
 - [Flux RSS](${url('/rss.xml')})

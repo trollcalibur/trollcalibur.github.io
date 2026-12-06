@@ -192,7 +192,7 @@ const pluriel = (n: number, s: string, p: string) => `${n} ${n > 1 ? p : s}`;
 			<nav class="rubriques" aria-label="Rubriques">
 				<a class="rub" href="/blog/"><h2>Articles</h2><span>{pluriel(articles.length, 'article', 'articles')}</span></a>
 				<a class="rub" href="/forum/"><h2>Archives du forum</h2><span>{pluriel(nbForum, 'fil de discussion choisi', 'fils de discussion choisis')}</span></a>
-				<a class="rub" href="/mediatheque/"><h2>Médiathèque</h2><span>{pluriel(nbMediatheque, 'fiche', 'fiches')} de livres et DVD</span></a>
+				<a class="rub" href="/bibliotheque/"><h2>Bibliothèque</h2><span>{pluriel(nbMediatheque, 'fiche', 'fiches')} de livres</span></a>
 			</nav>
 
 			<section>

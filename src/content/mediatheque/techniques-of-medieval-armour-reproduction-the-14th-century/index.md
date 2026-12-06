@@ -18,4 +18,4 @@ legacy:
   type: media
   title: "Techniques Of Medieval Armour Reproduction: The 14th Century"
 ---
-Un livre détaillant pièce par pièce la création d'une armure médiévale. Regorgeant de photos, c'est une véritable mine d'or d'informations détaillées. Seul bémol, il n'est à ma connaissance pas édité en français.
+

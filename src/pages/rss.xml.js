@@ -3,7 +3,7 @@ import rss from '@astrojs/rss';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import { displayTitle } from '../utils';
 
-// Flux commun aux articles, aux archives du forum et à la médiathèque, du plus récent au plus ancien.
+// Flux commun aux articles, aux archives du forum et à la bibliothèque, du plus récent au plus ancien.
 export async function GET(context) {
 	const items = [
 		...(await getCollection('blog')).map((p) => ({ ...p.data, title: displayTitle(p.data), link: `/blog/${p.id}/` })),
@@ -14,8 +14,8 @@ export async function GET(context) {
 		})),
 		...(await getCollection('mediatheque')).map((p) => ({
 			...p.data,
-			title: `[Médiathèque] ${displayTitle(p.data)}`,
-			link: `/mediatheque/${p.id}/`,
+			title: `[Bibliothèque] ${displayTitle(p.data)}`,
+			link: `/bibliotheque/${p.id}/`,
 		})),
 	].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 	return rss({
