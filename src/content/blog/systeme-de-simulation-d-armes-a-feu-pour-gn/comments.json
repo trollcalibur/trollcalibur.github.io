@@ -1,0 +1,74 @@
+[
+	{
+		"id": 82098,
+		"author": "Arphyss",
+		"date": "2014-10-27T10:19:00+01:00",
+		"text": "Bien que je préfère les combats avec des armes à projectile, je dois bien admettre que ce système de règles est très sympa, bien foutu et simple à utiliser.\n\nComme ça se passe si un type dégaine par surprise, tire et s'enfuit ? En fait, comment cela se passe quand il n'y a pas fussilade, c'est-à-dire riposte ?\n\nEt en cas de fusilalde, il est clairement dit que seuls les personnes armées prennent des dégats : mais si l'un des camps protège un \"civil\", il n'y a aucun moyen de le toucher pendant la fusillade, on considère qu'il faut annihiler ses protecteurs pour pouvoir le toucher ?"
+	},
+	{
+		"id": 82100,
+		"author": "nicoyas",
+		"date": "2014-10-27T14:45:00+01:00",
+		"text": "Salut,\n\nAlors pour le premier point j’appliquerai simplement la règle « un camp supplante l’autre ».\nOn peut imaginer alors que si les tireurs s’acharnent, et qu’il ne peut y avoir de riposte (dortoir militaire pris d’assaut avec armes aux râteliers…), ils dézinguent tout le monde…\nPour ce qui est du tir sur un type précis, désarmé ou non au milieu de tireurs, ce n’est effectivement pas prévu par la règle (faite pour des novices et surtout pour permettre aux flingueurs de s’amuser). Mais maintenant, à y penser et toujours dans le cadre d’une règle simple on peut imaginer :\n\n(quand je parle versin de base ou version 2, c'est en référence au point de règle de base équivalent)\n\n## Déroulement d’une fusillade « exécution »\n\n#### (tir pour atteindre une cible unique, armée ou non)\n\nIl est possible qu’une fusillade tende à l’exécution d’une seule personne, dans ce cas, au lieu de « fusillade », les tireurs cherchant à dézinguer une cible prioritaire annoncent « exécution ! ».\n\nLe déroulement est le même qu’une fusillade.\n\n###\nVersion de base\n\n**Si le camp qui supplante est celui qui protège la cible,** cette dernière est épargnée par les tirs.\n**Si le camp qui supplante est celui qui cherche à exécuter la cible**, cette dernière est touchée\\*.\n\n### Version 2\n\n**Si le camp qui supplante est celui qui protège la cible**, cette dernière est épargnée par les tirs. La phase de la fusillade est résolue classiquement.\n**Si le camp qui supplante est celui qui « exécute » une cible**, tous les tireurs perdent un point. On soustrait la valeur de feu de chaque camp : si le nombre de points de la différence est supérieur au nombre de défenseurs adverses, la cible est atteinte et subie les points supplémentaires comme point de dégât. Si le nombre de points est inférieur, on applique simplement la règle habituelle.\n\n\\* à mettre en accord avec le système de points de vie des règles du jeu, il peut y avoir plusieurs possibilités :\nla cible est simplement tuée,\nla cible subie l’équivalent de la somme des points de niveaux comme point de dégât et on regarde ce qui lui arrive…\nLa cible ne subit qu’un point de dégât.\nOu autre…\n\nSi d'autres voient une règle plus simple ou mieux ficelée ?"
+	},
+	{
+		"id": 82139,
+		"author": "Tilleul",
+		"date": "2014-10-30T13:03:00+01:00",
+		"text": "Nicoyas, il y a facilement moyen d'améliorer ce mécanisme en utilisant le système d'abstract dungeon.\n\nJe m'explique.\n\nChaque joueur lancera avant le jeu ou l'acte un pool de dé. Pool de dé qui correspond à son degré d'habilité.\n\nExemple\n\nBleu: 2 dés\n\nRouge: 4 dés\n\nNoir : 6 dés\n\nChaque joueur recoit des cartons avec les résultats obtenu (ex, un rouge sur des d 6 obtient 2 4 1 6)\n\nCes valeurs sont à usage unique et a donner lorsqu'on annonce fusillade, il est possible d'en mettre plusieurs à la fois ou prendre une valeur de 1. (Par défaut si le joueur n'a plus de carton)\n\nCela donne une valeur aléatoire au jeu et cela oblige les joueurs à des choix tactiques intéressants.\n\nOn peut même rajouter des objets.\n\nUn baton de dynamite peut donner une carte valeur 4 en plus à la fusillade (tjrs a usage unique)\n\nIl serait également possible de claquer des cartes en défense de manière cachée pour soi ou pour autrui ( les joueurs ayant la défense la plus basse étant victimes avant les autres, les joueurs misant de hautes valeur en défense seront perçu comme des sales traitres ^^ )"
+	},
+	{
+		"id": 82141,
+		"author": "nicoyas",
+		"date": "2014-10-30T15:21:00+01:00",
+		"text": "Ha bin oui pas mal ça, mais ptête un peu compliquer à jouer pour du débutant..\n\nSi tu veux me faire un petit texte avec le plan de règle que j'utilise, j'vais mettre ça dans mon futur ultimate universalis compendium abrègé.\n\nje cherche aussi des règles simple pour Nerfs..."
+	},
+	{
+		"id": 82144,
+		"author": "Arphyss",
+		"date": "2014-10-30T17:19:00+01:00",
+		"text": "Des dés en GN ? Aaargl ! Il faut les trimballer, les fournir, avoir une surface à disposition pour les lancer proprement, sans compter le temps de pause supplémentaire qui coupe l'action du jeu. Leur seul avantage est l'introduction de l'élément aléatoire.\n\nPour les Nerf c'est super facile : une touche = un dégat. A toi de voir le nombre de PV. Mais il n'y a pas vraiment de solution miracle pour simuler un as de la gachette contre le type qui sait juste dans quelle direction pointer son arme. Par contre, comme les Nerf ont une portée limitée, une vitesse de projectile ridicule et s'enrayent très facilement, ce sont les joueurs qui ont avec eux des armures et des armes de corps-à-corps qui font la différence à la fin du combat. Et les modèles automatiques avec des gros chargeurs, aussi."
+	},
+	{
+		"id": 82146,
+		"author": "bomber-marc",
+		"date": "2014-10-30T18:39:00+01:00",
+		"text": "> Des dés en GN ? Aaargl ! Il faut les trimballer, les fournir, avoir une surface à disposition pour les lancer proprement, sans compter le temps de pause supplémentaire qui coupe l'action du jeu. Leur seul avantage est l'introduction de l'élément aléatoire.\n\nSi c'est que ça tu peux les remplacer par un deck de cartes par personne, et le joueur pioche une carte au hasard quand il a besoin d'un chiffre. Je reste pas fan, mais c'est plus simple que les dés ;)"
+	},
+	{
+		"id": 82200,
+		"author": "Tilleul",
+		"date": "2014-11-04T12:53:00+01:00",
+		"text": "Il y a méprise. Les dés sont a lancer \"Avant\" le jeu, le joueur garde juste des cartons/cartes avec les valeurs tirées.\n\nC'est juste que le combattant aura 6 cartons et le garçon de ferme 2 cartons.\n\nNotez que j'adore les nerf et leur utilisation en gn mais ce n'est pas toujours l'idéal en fonction du gn."
+	},
+	{
+		"id": 82328,
+		"author": "pyrem",
+		"date": "2015-01-02T20:56:00+01:00",
+		"text": "Ce que je vais dire est peut être bète mais le probleme avec les nerfs, c'est qu'il faut les modifier avant de jouer, leur donner un look plus Far-Wouest sans pour autant altérer le tir (déja assez mediocre pour du Gn pour la plupart des nerf)\n\n. Sachant que la on parle de débutant (présent), ils n'auront pas spécialement la patience de pimper leurs nerf et leurs balles (même si baucoup de nerf ont deja un petit look Far-Wouest avec leur barrillet). Ensuite il va y avoir un autre probleme, le probleme du mytho, ayant deja fait des \"GN\" nerf avec des amis, on avait souvent le problème du pantalon qui absorbe le choc donc on ne sent pas le tir nous toucher ( engueulade garantie), le probleme du rageux qui ne veut pas avouer qu'il s'est fait toucher etc etc. Enfin voila je pense que peut etre un systeme de laser (rouge pour la sécurté des yeux) integré au canon et relié a la gachètte pour les travailleurs les plus acharner peut etre une bonne idée mais ça a aussi ces inconveniants."
+	},
+	{
+		"id": 82350,
+		"author": "bomber-marc",
+		"date": "2015-01-05T19:02:00+01:00",
+		"text": "> laser (rouge pour la sécurté des yeux)\n\nLe laser peut avoir la couleur que tu veux, ça suffira pas. Des tests ont été réalisés avec des lasers rouges (réputés inoffensifs), seul 20% des cobayes ont eu le reflexe de fermer les yeux à temps (e.g. avant que le laser puisse techniquement faire des dégâts). Les armes \"à rayon\" qu'on trouve dans le commerce utilisent d'autres gammes de lumière (infrarouge j'imagine ?)"
+	},
+	{
+		"id": 82353,
+		"author": "briareos",
+		"date": "2015-01-05T19:24:00+01:00",
+		"text": "oui, infrarouge pour la marque lasertag.\n\nau sujet de la détection des touches, j'ai fabriqué (avec l'aide de  bomber-marc lors du labo gn 2014) un prototype de détecteur de vibration basé sur piezo relié à un circuit électronique bistable commandant une led (ou un avertisseur sonore, ou une entrée analogique ou numérique) pour qu'elle s'allume quelques secondes à l'impact d'une bille d'airsoft ou de paint ball). ç'est un peu long à souder mais ça coute environ 4,50 euro pièce en composant si on le fabrique en plus de 10 exemplaires. il faut relier le piezo à une cible rigide (métal, plastique,...) pour que ça marche ... je ne pense pas que ça déclencherait sur du nerf (enfin je pense que ça déclencherais avec un réglage, mais si on règle de façon trop sensible, ça va se déclencher à cause des simples vibrations de la marche.\n\n... j'ai mis ça au point en me disant que ça serait pratique pour des parties \"Zombies\" pour remplacer le disgracieux \"ballon à éclater à la ceinture\" ou pour les costumes de monstres ultra rembouré ou le le pauvre PNJ n'as aucune visibilité ni aucun sens du toucher pour détecter une touche décisive ou les compter.\n\n... faut que j'écrive un article là dessus d'ailleurs, mais je voulais faire des tests sur le terrain avant : si quelqu'un fait une partie zombie pour tester ça, ça m'intéresse."
+	},
+	{
+		"id": 82485,
+		"author": "pyrem",
+		"date": "2015-01-23T10:20:00+01:00",
+		"text": "Et encore il faudrait si j'ai bien compris soit mettre des capteurs sur tout le corp soit sur les points vitales et la, grosse embrouille mais je pensais à quelque chose, lors de mon dernier airsoft, j'avais mis un parre pierre de motard, pour ceux qui ne connaissent pas, c'est une éspèce de carapace en plastique rembourée (protection maximale). Si c'est possible on peut mettre tes capteurs sur la plupart des plaques comme sa plus de problèmes. Par contre sa ne marche que pour un GN futuriste car je vois mal aragorn se ballader en armure de plastiques."
+	},
+	{
+		"id": 82487,
+		"author": "briareos",
+		"date": "2015-01-27T14:24:00+01:00",
+		"text": "le détecteur marche très bien et m^me mieux sur une armure métal que sur une armure plastique. seul probléme, les pièces d'armures qui s'entrechoque entre elle peuvent sand doute déclencher le capteur lors du déplacement du joueur (impossible de distinguer un gling du à un coup à un gling du au horgerin qui tape dans la cuirasse)."
+	}
+]
