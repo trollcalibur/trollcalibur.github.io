@@ -51,3 +51,14 @@ export const paginer = <T>(elements: T[], numero: number, parPage: number) => {
 		},
 	};
 };
+
+// Pages auteurs (articles uniquement, pas le forum ni la médiathèque) : /auteurs/<pseudo>/
+export const slugAuteur = (auteur: string) =>
+	auteur
+		.normalize('NFD')
+		.replace(/[̀-ͯ]/g, '')
+		.toLowerCase()
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-|-$/g, '');
+
+export const urlAuteur = (auteur: string) => `/auteurs/${slugAuteur(auteur)}/`;

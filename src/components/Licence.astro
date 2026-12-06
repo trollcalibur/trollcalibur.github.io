@@ -1,5 +1,6 @@
 ---
 // Encart de licence sous un article dont l'auteur a choisi une licence libre (champ `license`).
+import { urlAuteur } from '../utils';
 interface Props {
 	author: string;
 	license: 'CC BY-NC-SA 4.0';
@@ -16,7 +17,7 @@ const url = 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr';
 		<span title="Partage dans les mêmes conditions">sa</span>
 	</a>
 	<p>
-		Texte de {author} sous licence <a href={url} rel="license noopener" target="_blank">Creative Commons BY-NC-SA 4.0</a>.
+		Texte de <a href={urlAuteur(author)}>{author}</a> sous licence <a href={url} rel="license noopener" target="_blank">Creative Commons BY-NC-SA 4.0</a>.
 		Vous pouvez le copier, l'adapter et le partager, sans usage commercial, en citant {author} et Trollcalibur,
 		et sous la même licence.
 	</p>

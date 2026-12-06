@@ -1,0 +1,61 @@
+---
+// Liste des auteurs d'articles (collection blog uniquement), classés par nombre d'articles décroissant.
+import { getCollection } from 'astro:content';
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import { SITE_TITLE } from '../../consts';
+import { slugAuteur, urlAuteur } from '../../utils';
+
+const posts = await getCollection('blog');
+const comptes = new Map<string, { nom: string; nb: number }>();
+for (const post of posts) {
+	const slug = slugAuteur(post.data.author);
+	const entree = comptes.get(slug) ?? { nom: post.data.author, nb: 0 };
+	entree.nb++;
+	comptes.set(slug, entree);
+}
+const auteurs = [...comptes.values()].sort((a, b) => b.nb - a.nb || a.nom.localeCompare(b.nom, 'fr', { sensitivity: 'base' }));
+const description = `Les ${auteurs.length} auteurs des articles de Trollcalibur, l'atelier du jeu de rôle grandeur nature : retrouvez tous les tutoriels de fabrication de chacun.`;
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead title={`Auteurs | ${SITE_TITLE}`} description={description} />
+		<style>
+			main {
+				width: var(--largeur);
+			}
+			ul {
+				columns: 16em;
+				column-gap: 2em;
+				padding-left: 1.2em;
+			}
+			li {
+				break-inside: avoid;
+				margin-bottom: 0.3em;
+			}
+			li::marker {
+				color: var(--vert);
+			}
+			.nb {
+				color: var(--gris-texte);
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section>
+				<div class="titre-section"><h1>Auteurs</h1></div>
+				<ul>
+					{auteurs.map(({ nom, nb }) => (
+						<li><a href={urlAuteur(nom)}>{nom}</a> <span class="nb">({nb})</span></li>
+					))}
+				</ul>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>

@@ -125,7 +125,3 @@ La méthode est encore très perfectible. Cet article a surtout pour vocation d'
 -   cette forme représente une base sur laquelle peuvent se greffer différentes pièces, par exemple de la cotte de mailles, des écailles ou des lamelles couvant la nuque et les cotés de la tête, un nasal ... Beaucoup de variations sont possibles.
 
 A noter qu'il est possible qu'il y ait des inexactitudes dans ce tutoriel vu que je l'ai écris aujourd'hui alors que cette réalisation a eu lieu il y a .... 8 ans ! (déjà).
-
-[![Licence Creative Commons](./images/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/3.0/)
-Cervelière en cuir : un essai de [Golum](/) est mis à disposition selon les termes de la [licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage à l'Identique 3.0 non transposé](https://creativecommons.org/licenses/by-nc-sa/3.0/).
-Basé(e) sur une oeuvre à [www.trollcalibur.com](/blog/cerveliere-en-cuir-un-essai/).

@@ -1,0 +1,71 @@
+---
+// Page d'un auteur : tous ses articles (collection blog uniquement, pas le forum ni la médiathèque).
+import { type CollectionEntry, getCollection } from 'astro:content';
+import BaseHead from '../../components/BaseHead.astro';
+import CarteArticle from '../../components/CarteArticle.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import { SITE_TITLE } from '../../consts';
+import { slugAuteur } from '../../utils';
+
+export async function getStaticPaths() {
+	const posts = await getCollection('blog');
+	const parAuteur = new Map<string, { nom: string; posts: CollectionEntry<'blog'>[] }>();
+	for (const post of posts) {
+		const slug = slugAuteur(post.data.author);
+		if (!parAuteur.has(slug)) parAuteur.set(slug, { nom: post.data.author, posts: [] });
+		parAuteur.get(slug)!.posts.push(post);
+	}
+	return [...parAuteur].map(([auteur, { nom, posts }]) => ({
+		params: { auteur },
+		props: { nom, posts: posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()) },
+	}));
+}
+
+interface Props {
+	nom: string;
+	posts: CollectionEntry<'blog'>[];
+}
+const { nom, posts } = Astro.props;
+const nb = posts.length;
+const description = `Les ${nb > 1 ? `${nb} articles` : 'articles'} de ${nom} sur Trollcalibur, l'atelier du jeu de rôle grandeur nature : fabrication de matériel, d'armes, d'armures et de décors pour le GN.`;
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead title={`Articles de ${nom} | ${SITE_TITLE}`} description={description} />
+		<style>
+			main {
+				width: var(--largeur);
+			}
+			ul {
+				display: grid;
+				grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+				gap: 1.5em;
+				list-style: none;
+				margin: 0;
+				padding: 0;
+			}
+			.compte {
+				color: var(--gris-texte);
+				margin-top: -0.5em;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section>
+				<div class="titre-section"><h1>Articles de {nom}</h1></div>
+				<p class="compte">{nb} article{nb > 1 ? 's' : ''} · <a href="/auteurs/">Tous les auteurs</a></p>
+				<ul>
+					{posts.map((post) => (
+						<li><CarteArticle post={post} /></li>
+					))}
+				</ul>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>

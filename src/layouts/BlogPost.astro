@@ -6,6 +6,7 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
+import { urlAuteur } from '../utils';
 
 type Props = Omit<CollectionEntry<'blog'>['data'], 'legacy' | 'updatedDate' | 'heroImage'> &
 	Partial<Pick<CollectionEntry<'blog'>['data'], 'updatedDate' | 'heroImage'>> & {
@@ -99,7 +100,11 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 						{(kicker ?? rubrique) && <div class="kicker pastille" data-pagefind-ignore>{kicker ?? rubrique}</div>}
 						<div class="date" data-pagefind-ignore>
 							<FormattedDate date={pubDate} />
-							{author && <span class="author"> · par {author}</span>}
+							{author && (
+								<span class="author">
+									{' '}· par {rubrique === 'Articles' ? <a href={urlAuteur(author)}>{author}</a> : author}
+								</span>
+							)}
 							{updatedDate && (
 								<div class="last-updated-on">
 									Mis à jour le <FormattedDate date={updatedDate} />

@@ -182,7 +182,3 @@ Le cuir offre aussi une multitude de possibilités de décoration :
 -   Motifs en cuir repoussé
 -   Dessins gravés dans le cuir encore humide et teintés d'une couleur différente du reste de la pièce
 -   Plaques de tôle forte rivetée pour une protection supplémentaire
-
-[![Licence Creative Commons](./images/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/3.0/)
-Cervelière en cuir : un essai de [Golum](/) est mis à disposition selon les termes de la [licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage à l'Identique 3.0 non transposé](https://creativecommons.org/licenses/by-nc-sa/3.0/).
-Basé(e) sur une oeuvre à [www.trollcalibur.com](/blog/demi-greves-en-cuir-bouilli/).
