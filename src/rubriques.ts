@@ -1,4 +1,4 @@
-// Rubriques des articles (décidées par Golum le 06/12/2026) : 13 rubriques en 2 pôles.
+// Rubriques des articles (décidées par Golum le 06/12/2026, « Regards sur le GN » le 09/12/2026) : 14 rubriques en 2 pôles.
 // Chaque article en a une seule (champ `rubrique` du frontmatter, obligatoire : son identifiant ci-dessous).
 // Pages : /rubriques/<id>/ (liste paginée), accessibles par la barre de rubriques de /blog/.
 
@@ -82,6 +82,12 @@ export const RUBRIQUES = [
 		nom: 'Inspirations',
 		pole: 'Jouer & organiser',
 		description: 'Sources d\'inspiration pour le GN : littérature fantastique et de science-fiction, romans, images et ressources à explorer.',
+	},
+	{
+		id: 'regards-sur-le-gn',
+		nom: 'Regards sur le GN',
+		pole: 'Jouer & organiser',
+		description: "Le GN vu par ceux qui le font : tribunes, interviews de joueurs et d'organisateurs, portraits d'associations des années 2000.",
 	},
 ] as const satisfies readonly { id: string; nom: string; pole: (typeof POLES)[number]; description: string }[];
 
