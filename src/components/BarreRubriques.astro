@@ -3,6 +3,7 @@
 // Style « enseigne » (choix de Golum du 06/12/2026) : bandeau centré, un titre par pôle entre deux filets,
 // rubriques séparées par des losanges.
 // actif : identifiant de la rubrique affichée (aucun sur /blog/, où « Tous les articles » est actif).
+// « Par auteur » mène à /auteurs/ (demande de Golum du 12/12/2026).
 import { POLES, RUBRIQUES, urlRubrique } from '../rubriques';
 
 interface Props {
@@ -27,7 +28,11 @@ const { actif, comptes } = Astro.props;
 			</ul>
 		</>
 	))}
-	<a href="/blog/" class:list={['tous', { actif: !actif }]} aria-current={!actif ? 'page' : undefined}>Tous les articles</a>
+	<p class="liens">
+		<a href="/blog/" class:list={['tous', { actif: !actif }]} aria-current={!actif ? 'page' : undefined}>Tous les articles</a>
+		<span class="sep">◆</span>
+		<a href="/auteurs/" class="tous">Par auteur</a>
+	</p>
 </nav>
 
 <style>
@@ -96,6 +101,14 @@ const { actif, comptes } = Astro.props;
 		font-size: 0.85em;
 		color: var(--orange);
 		text-decoration: underline;
+	}
+	.liens {
+		margin: 0;
+	}
+	.sep {
+		color: var(--vert-sombre);
+		margin: 0 0.55em;
+		font-size: 0.8em;
 	}
 	.tous.actif {
 		color: var(--vert-clair);
