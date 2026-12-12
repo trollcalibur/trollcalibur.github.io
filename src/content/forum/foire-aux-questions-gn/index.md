@@ -17,7 +17,7 @@ Les PNJ sont ceux qui servent à donner vie au scénario. Les PNJ sont choisis p
 
 **Outre mon costume et mes armes, qu’est ce que je dois amener pour un GN ?**
 
-Allez faire un tour du coté de l’article Check liste du parfait GN. Tout n’y est pas obligatoire mais au moins vous serez sur de ne rien oublier.
+Allez faire un tour du coté de l’article [Check liste du parfait GN](/blog/check-list-du-parfait-gniste/). Tout n’y est pas obligatoire mais au moins vous serez sur de ne rien oublier.
 
 L’important est de rester au sec et au chaud tout au long du jeu.
 
