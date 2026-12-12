@@ -38,7 +38,7 @@ Le jeudi de la veille du GN est quand à lui pire que tout... On cherche à savo
 
 A 9H30 les premiers orgas sont déjà sur le site pour monter les tonnelles, baliser la zone, préparer le site et quand, vers midi, les premiers joueurs arrivent on se rend compte que si on a mal au bide c’est parce que l’on a rien mangé depuis la veille... Alors on choppe un casse dale et on cours dans les bois pour déposer les objets répartis sur le terrain pour éviter que trop de joueurs puissent avoir l’occasion de savoir dans quelle direction vous êtes parti. Puis, essoufflé, on revient à la zone centrale, où l’on se démène pour placer les joueurs, régler les derniers gros petits détails et avant même que l’on se rende compte du temps qui est passé c’est l’heure du briefing...
 
-Et là, et là... c’est une autre histoire ! Suite au prochain numéro !
+Et là, et là... c’est une autre histoire !
 
 Vous pouvez également visiter [le forum de l’association AVALON](http://oubliesdedieu.fr.st/) dont fait parti l’auteur de cet article.
 
