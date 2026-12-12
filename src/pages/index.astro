@@ -12,7 +12,8 @@ const articles = (await getCollection('blog')).sort((a, b) => b.data.pubDate.val
 // « Sortis de la forge » : 6 articles tirés au sort à chaque construction du site
 // (reconstruction automatique tous les 3 jours, voir .github/workflows/deploy.yml).
 // Le tirage se fait parmi les articles marqués `featured: true` ; s'il y en a moins
-// de 6, on complète au hasard avec les autres articles.
+// de 6, on complète au hasard avec les autres articles. Les articles repris d'Au fil du GN
+// (auteur « AuFilduGN ») sont exclus du tirage : la vitrine reste celle de Trollcalibur.
 const melanger = <T,>(liste: T[]) => {
 	const copie = [...liste];
 	for (let i = copie.length - 1; i > 0; i--) {
@@ -21,9 +22,10 @@ const melanger = <T,>(liste: T[]) => {
 	}
 	return copie;
 };
+const tirables = articles.filter((a) => a.data.author !== 'AuFilduGN');
 const enAvant = [
-	...melanger(articles.filter((a) => a.data.featured)),
-	...melanger(articles.filter((a) => !a.data.featured)),
+	...melanger(tirables.filter((a) => a.data.featured)),
+	...melanger(tirables.filter((a) => !a.data.featured)),
 ].slice(0, 6);
 const nbForum = (await getCollection('forum')).length;
 const nbMediatheque = (await getCollection('mediatheque')).length;
