@@ -1,6 +1,6 @@
 ---
 title: "Le Mesnagier de Paris"
-description: "Vers 1393, un bourgeois de Paris, riche et vieillissant, écrit pour sa très jeune épouse un ouvrage qui mêle l'instruction religieuse et morale, des conseils…"
+description: "Le Mesnagier de Paris : le livre écrit vers 1393 par un bourgeois de Paris pour sa jeune épouse, conseils ménagers et nombreuses recettes de cuisine."
 author: "Xargos"
 pubDate: 2011-06-22T18:11:00+02:00
 book:
@@ -21,5 +21,3 @@ legacy:
 Vers 1393, un bourgeois de Paris, riche et vieillissant, écrit pour sa très jeune épouse un ouvrage qui mêle l'instruction religieuse et morale, des conseils d'économie ménagère et (ce qui a fait sa gloire) des recettes de cuisine très nombreuses et très détaillées.
 
 Voici, accessible à tous, un texte essentiel et passionnant, susceptible d'intéresser les amateurs d'histoire aussi bien que de gastronomie.
-
-[À noter qu'il est disponible en version intégrale sur Gallica, la « bibliothèque numérique » de la Bibliothèque nationale de France.](http://gallica.bnf.fr/ark:/12148/bpt6k83110x.r=mesnagier+de+paris.langEN)

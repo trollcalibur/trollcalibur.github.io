@@ -1,6 +1,6 @@
 ---
 title: "Techniques du latex"
-description: "120 pages entièrement en couleur écrites par des plasticiens et spécialistes du moulage qui vous livreront tous les secrets de ce matériau extraordinaire et…"
+description: "Techniques du latex, de Jean-Pierre Delpech : préparer, charger et colorer le latex, moulage, prothèses et fausses blessures, marionnettes."
 author: "Golum"
 pubDate: 2004-03-29T14:04:00+02:00
 book:
@@ -18,4 +18,4 @@ legacy:
   type: media
   title: "Techniques du latex"
 ---
-120 pages entièrement en couleur écrites par des plasticiens et spécialistes du moulage qui vous livreront tous les secrets de ce matériau extraordinaire et tant utilisé. Après une présentation historique et technique du latex, puis une présentation complète des différentes qualités disponibles, vous apprendrez à le préparer, à modifier ses propriétés à l'aide de charges, à le colorer... Différentes techniques de moulage sont aussi abordées, ce qui, avec le chapitre sur les matériaux de reproduction, vous permettra de dupliquer toutes sortes d'objets. Enfin, pour les plus hardis, des chapitres entiers sont consacrés aux effets spéciaux de cinéma (prothèses, fausses blessures...) et à la réalisation de marionnettes type « guignols de l'info ». En résumé, un livre très didactique, très complet sans être trop compliqué, qui ouvre de nouvelles voies à l'utilisation du latex dans nos activités.
+120 pages entièrement en couleur écrites par des plasticiens et spécialistes du moulage qui vous livreront tous les secrets de ce matériau extraordinaire et tant utilisé. Après une présentation historique et technique du latex, puis une présentation complète des différentes qualités disponibles, vous apprendrez à le préparer, à modifier ses propriétés à l'aide de charges, à le colorer... Différentes techniques de moulage sont aussi abordées, ce qui, avec le chapitre sur les matériaux de reproduction, vous permettra de dupliquer toutes sortes d'objets. Enfin, pour les plus hardis, des chapitres entiers sont consacrés aux effets spéciaux de cinéma (prothèses, fausses blessures...) et à la réalisation de marionnettes type « guignols de l'info ».
