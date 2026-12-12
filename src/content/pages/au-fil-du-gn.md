@@ -37,3 +37,5 @@ Le thème retenu était « tout ce qui a un rapport avec le jeu de rôle grandeu
 ## Droits de reproduction
 
 Au Fil du GN reposait sur la bonne volonté de chacun, « la bonne volonté n'empêchant pas les erreurs ». Les textes étaient en copyleft non marchand : libres d'être réutilisés si la finalité n'était pas commerciale (et, par politesse, on pouvait demander l'avis de l'auteur). Les rédacteurs s'engageaient à respecter les droits d'auteur, en particulier pour les traductions et les extraits de textes dont ils n'étaient pas les auteurs.
+
+*En 2011, au moment de fermer le site, son webmaster, LoupNoir, a autorisé Trollcalibur à en reprendre tout le contenu jugé pertinent. La majeure partie de ces articles a bien sûr retrouvé sa place [ici](/auteurs/aufildugn/).*
