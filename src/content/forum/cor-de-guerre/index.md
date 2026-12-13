@@ -119,14 +119,14 @@ Mathias, Elerian, Bazuzeus, Golum, Smaragde,FANTASTICUIR,Annatar, Vadrael, le\_d
 
 Pour Trollcalibur, Sheppy
 
-\[url=http://www.trollcalibur.com/modules/PNphpBB2/files/corne1.jpg\]
+\[url=*\[image perdue de l'ancien site\]*\]
 *\[image manquante : t\_corne1.jpg\]*
 \[/url\]
 
-\[url=http://www.trollcalibur.com/modules/PNphpBB2/files/corne2.jpg\]
+\[url=*\[image perdue de l'ancien site\]*\]
 *\[image manquante : t\_corne2.jpg\]*
 \[/url\]
 
-\[url=http://www.trollcalibur.com/modules/PNphpBB2/files/corne3.jpg\]
+\[url=*\[image perdue de l'ancien site\]*\]
 *\[image manquante : t\_corne3.jpg\]*
 \[/url\]

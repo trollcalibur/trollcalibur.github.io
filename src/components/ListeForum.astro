@@ -1,0 +1,156 @@
+---
+// Liste paginée des archives du forum (/forum/, /forum/page/2/…) avec défilement infini, comme les articles :
+// à l'approche du bas de page, le script charge la page suivante et ajoute ses fils.
+// Sans JavaScript, le lien « Fils plus anciens » mène à la page suivante.
+import type { CollectionEntry } from 'astro:content';
+import BaseHead from './BaseHead.astro';
+import Footer from './Footer.astro';
+import FormattedDate from './FormattedDate.astro';
+import Header from './Header.astro';
+import { SITE_TITLE } from '../consts';
+import { displayTitle, type paginer } from '../utils';
+
+interface Props {
+	page: ReturnType<typeof paginer<CollectionEntry<'forum'>>>;
+}
+const { page } = Astro.props;
+const titre = page.currentPage === 1 ? 'Archives du forum' : `Archives du forum (page ${page.currentPage})`;
+const replies = import.meta.glob<{ default: unknown[] }>('../content/forum/*/comments.json', { eager: true });
+const replyCount = (id: string) => replies[`../content/forum/${id}/comments.json`]?.default.length ?? 0;
+---
+
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={`${titre} | ${SITE_TITLE}`}
+			description="Une sélection des meilleurs fils de discussion de l'ancien forum Trollcalibur."
+		/>
+		{page.url.next && <link rel="next" href={page.url.next} />}
+		{page.url.prev && <link rel="prev" href={page.url.prev} />}
+		<style>
+			ul {
+				list-style: none;
+				padding: 0;
+				margin: 1.5em 0 0 0;
+				display: grid;
+				gap: 0.8em;
+			}
+			li a {
+				display: block;
+				padding: 0.9em 1.3em;
+				background: var(--pierre);
+				border: 1px solid var(--bordure);
+				border-left: 3px solid var(--vert);
+				border-radius: 6px;
+				text-decoration: none;
+				transition: 0.2s;
+			}
+			li a:hover {
+				border-color: var(--orange);
+				border-left-color: var(--orange);
+				box-shadow: var(--box-shadow);
+			}
+			.title {
+				margin: 0;
+				font-size: 1.3em;
+			}
+			li a:hover .title {
+				color: var(--vert-clair);
+			}
+			.meta {
+				margin: 0;
+				color: var(--gris-texte);
+				font-size: 0.85em;
+			}
+			.meta .pastille {
+				font-size: 0.85em;
+			}
+			.pagination {
+				display: flex;
+				justify-content: space-between;
+				margin-top: 2em;
+			}
+			#repere {
+				height: 1px;
+			}
+			.chargement {
+				text-align: center;
+				color: var(--gris-texte);
+				margin-top: 2em;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="titre-section"><h1>{titre}</h1></div>
+			<p>
+				Le forum, c'était le creuset de Trollcalibur : des discussions spontanées, parfois
+				enflammées, souvent passionnantes. Voici une sélection des meilleurs fils, avec leurs
+				réponses d'époque.
+			</p>
+			{page.total === 0 && <p>Les premiers fils arrivent bientôt.</p>}
+			<ul id="fils">
+				{page.data.map((t) => (
+					<li>
+						<a href={`/forum/${t.id}/`}>
+							<h2 class="title">{displayTitle(t.data)}</h2>
+							<p class="meta">
+								{t.data.category && <><span class="pastille">{t.data.category}</span> · </>}
+								<FormattedDate date={t.data.pubDate} /> · par {t.data.author} · {replyCount(t.id)} réponse(s)
+							</p>
+						</a>
+					</li>
+				))}
+			</ul>
+			<nav class="pagination" aria-label="Pages des archives du forum">
+				{page.url.prev ? <a href={page.url.prev}>← Fils plus récents</a> : <span />}
+				{page.url.next && <a id="suite" href={page.url.next}>Fils plus anciens →</a>}
+			</nav>
+			<p class="chargement" id="chargement" hidden>Le troll ravive la forge…</p>
+			<div id="repere" aria-hidden="true"></div>
+		</main>
+		<Footer />
+		<script>
+			const liste = document.getElementById('fils');
+			const pagination = document.querySelector<HTMLElement>('.pagination');
+			const chargement = document.getElementById('chargement');
+			const repere = document.getElementById('repere');
+			let suivante = document.querySelector<HTMLAnchorElement>('#suite')?.href;
+
+			if (liste && pagination && chargement && repere && suivante && 'IntersectionObserver' in window) {
+				// Avec JavaScript, la pagination laisse place au chargement automatique
+				pagination.hidden = true;
+				let enCours = false;
+				const observateur = new IntersectionObserver(
+					async (entrees) => {
+						if (!entrees[0].isIntersecting || enCours || !suivante) return;
+						enCours = true;
+						chargement.hidden = false;
+						try {
+							const reponse = await fetch(suivante);
+							if (!reponse.ok) throw new Error(String(reponse.status));
+							const doc = new DOMParser().parseFromString(await reponse.text(), 'text/html');
+							doc.querySelectorAll('#fils > li').forEach((li) => liste.append(document.importNode(li, true)));
+							suivante = doc.querySelector<HTMLAnchorElement>('#suite')?.getAttribute('href') ?? undefined;
+							if (suivante) suivante = new URL(suivante, location.href).href;
+						} catch {
+							// En cas d'échec, on rend la main aux liens classiques
+							suivante = undefined;
+							pagination.hidden = false;
+						}
+						enCours = false;
+						chargement.hidden = true;
+						observateur.disconnect();
+						// Relance l'observation : si le repère est encore à l'écran, la page suivante se charge aussi
+						if (suivante) observateur.observe(repere);
+					},
+					{ rootMargin: '800px 0px' },
+				);
+				observateur.observe(repere);
+			}
+		</script>
+	</body>
+</html>

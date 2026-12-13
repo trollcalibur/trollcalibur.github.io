@@ -1,90 +1,11 @@
 ---
+// Première page des archives du forum (les suivantes : /forum/page/2/…)
 import { getCollection } from 'astro:content';
-import BaseHead from '../../components/BaseHead.astro';
-import Footer from '../../components/Footer.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
-import Header from '../../components/Header.astro';
-import { SITE_TITLE } from '../../consts';
-import { displayTitle } from '../../utils';
+import ListeForum from '../../components/ListeForum.astro';
+import { FILS_PAR_PAGE, paginer } from '../../utils';
 
-const threads = (await getCollection('forum')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-);
-const replies = import.meta.glob<{ default: unknown[] }>('../../content/forum/*/comments.json', { eager: true });
-const replyCount = (id: string) => replies[`../../content/forum/${id}/comments.json`]?.default.length ?? 0;
+const threads = (await getCollection('forum')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const page = paginer(threads, 1, FILS_PAR_PAGE, '/forum/');
 ---
 
-<!doctype html>
-<html lang="fr">
-	<head>
-		<BaseHead
-			title={`Archives du forum | ${SITE_TITLE}`}
-			description="Une sélection des meilleurs fils de discussion de l'ancien forum Trollcalibur."
-		/>
-		<style>
-			ul {
-				list-style: none;
-				padding: 0;
-				margin: 1.5em 0 0 0;
-				display: grid;
-				gap: 0.8em;
-			}
-			li a {
-				display: block;
-				padding: 0.9em 1.3em;
-				background: var(--pierre);
-				border: 1px solid var(--bordure);
-				border-left: 3px solid var(--vert);
-				border-radius: 6px;
-				text-decoration: none;
-				transition: 0.2s;
-			}
-			li a:hover {
-				border-color: var(--orange);
-				border-left-color: var(--orange);
-				box-shadow: var(--box-shadow);
-			}
-			.title {
-				margin: 0;
-				font-size: 1.3em;
-			}
-			li a:hover .title {
-				color: var(--vert-clair);
-			}
-			.meta {
-				margin: 0;
-				color: var(--gris-texte);
-				font-size: 0.85em;
-			}
-			.meta .pastille {
-				font-size: 0.85em;
-			}
-		</style>
-	</head>
-	<body>
-		<Header />
-		<main>
-			<div class="titre-section"><h1>Archives du forum</h1></div>
-			<p>
-				Le forum, c'était le creuset de Trollcalibur : des discussions spontanées, parfois
-				enflammées, souvent passionnantes. Voici une sélection des meilleurs fils, avec leurs
-				réponses d'époque.
-			</p>
-			{threads.length === 0 && <p>Les premiers fils arrivent bientôt.</p>}
-			<ul>
-				{threads.map((t) => (
-					<li>
-						<a href={`/forum/${t.id}/`}>
-							<h2 class="title">{displayTitle(t.data)}</h2>
-							<p class="meta">
-								{t.data.category && <><span class="pastille">{t.data.category}</span> · </>}
-								<FormattedDate date={t.data.pubDate} /> · par {t.data.author} · {replyCount(t.id)} réponse(s)
-							</p>
-						</a>
-					</li>
-				))}
-			</ul>
-		</main>
-		<Footer />
-	</body>
-</html>
+<ListeForum page={page} />

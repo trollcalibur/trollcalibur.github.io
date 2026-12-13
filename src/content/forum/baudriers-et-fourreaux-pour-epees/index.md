@@ -34,12 +34,12 @@ Fiche technique : [http://www.laforgedugn.com/forge/articles/55.html](http://www
 Le secret pour un fourreau c'est d'avoir une partie rigide tout le long, (isorel, balsa, PVC ou latte de fibre de verre).
 On peut aussi utiliser des tubes en carton, habillés de skaï, avec de la fourrure synthétique aux extrémités
 *Baudrier de Nicoyas :*
-http://www.trollcalibur.com/modules/PNp ... udrier.jpg
-http://www.trollcalibur.com/modules/PNp ... spadon.jpg
-http://www.trollcalibur.com/modules/PNp ... s\_plan.jpg
-http://www.trollcalibur.com/modules/PNp ... \_porte.jpg
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
 *Baudrier de Marc :*
-http://www.trollcalibur.com/modules/PNp ... drier1.jpg
+*\[image perdue de l'ancien site\]*
 
 Pour que l'épée glisse bien, il faut recouvrir l'intérieur du fourreau avec de la fourrure à poils ras, de la suédine, du velours ou du cuir côté velouté.
 

@@ -10,7 +10,7 @@ legacy:
   type: forum
   title: "[RESUM] La gent féminine et les GN (jdr) ..."
 ---
-Pourquoi la gente féminine est-elle si rare en GN (et même encore plus en JDR) ?
+**Pourquoi la gente féminine est-elle si rare en GN (et même encore plus en JDR) ?**
 
 Passons tout d'abord sur les définitions de base car vous n’êtes pas tous sans savoir ce que représente la gente féminine. (Mmmhh ? Non ? Tant pis pour vous, on ne vous le dira pas sur ce forum ! ).
 La question du roliste mâle traditionnel est “Mais pourquoi ya jamais de filles avec nous ? ”
@@ -20,9 +20,9 @@ Imaginez maintenant un groupe de 30 jeunes gens, tous couverts de maille, platte
 
 Pourquoi ces disparités hommes/femmes, pourquoi plus en GN qu’autour d’une table ? Ce sont ces questions que se sont posé certains de nos Trolls avec déception, et qui ont tenté d’y répondre, avec leurs mots (et leur délicatesse) à eux.
 
-Avertissement : ce qui suit n’est donc qu’un résumé d’un très long post du forum, et l’auteur n’y est point responsable des âneries racontées. Non mais !
+*Avertissement : ce qui suit n’est donc qu’un résumé d’un très long post du forum, et l’auteur n’y est point responsable des âneries racontées. Non mais !*
 
-Macho mind ou “Chéri ? Tu es encore en train de faire le pitre à la cave avec tes amis ? ”
+**Macho mind ou “Chéri ? Tu es encore en train de faire le pitre à la cave avec tes amis ? ”**
 
 Il est reconnu que les femmes sont moins bien à l’aise avec la notion de conceptualisation 3D virtuelle (autrement appelée “syndrome de la carte routière”) alors que l'action et le monde "réel" favorise leur intégration intellectuelle dans ce monde. Historiquement, on a apprit aux femmes à manipuler le monde, à "jouer" en se servant en grande partie d'attitudes, de leurs "charmes", ce qui est plus facile à faire dans un GN qu'autour d'une table.
 Passer des heures à tuer un gobelin en lançant des dés, en compulsant des tables, en faisant de savants calculs, tout ce côté simulationniste rebute les filles (et c’est parfois même trop complexe pour certains mecs). Les joueurs mâles étant en général jusqu’auboutitstes, restant enfermés toute la nuit dans une petite pièce pour trucider tout ce qu’il y avait à trucider afin de gagner ces fameux points d’ex.
@@ -42,7 +42,7 @@ Beaucoup de GNistes jouent en couple (il est plus acceptable de voir son compagn
 
 (Vous noterez donc à ce propos que la plupart des filles en GN sont “ la copine du gros guerrier en plate là-bas” ou “la petite sœur du gros mage de guerre qui vient de te mettre 12 points de dégâts dans la tronche”. Draguer en GN, déjà ce n’est pas facile , mais ça peut être dangereux. Et qui vous dit que cette fille qui vous lance des œillades depuis tout à l’heure n’est pas uniquement à fond dans son rôle ??)
 
-Les raisons moins machos ou “Dis-moi, chérie, penses-tu que ce tissu bleu pour ma cape ferait ressortir le chatoyant de ma cotte de maille ?”
+**Les raisons moins machos ou “Dis-moi, chérie, penses-tu que ce tissu bleu pour ma cape ferait ressortir le chatoyant de ma cotte de maille ?”**
 
 La gente féminine à tendance à rejeter dans les JDR sur table les scénarios du type "un donjon d'une nuit dans un groupe de bourrins" pour leur préférer certains plus oniriques (ah ! les elfes !) ou d’investigations. Les aspirations ne sont pas les mêmes entre hommes et femmes en JDR, ces messieurs étant plus souvent orientés compétences, pouvoirs et évolution du personnage et ces dames préférant l'interprétation, le charme et la manipulation. D'ailleurs il y a des zones entières d'abstractions où les hommes sont perdus, dès qu'il s'agit d'éléments psychologiques et/ou émotionnels. Ouvrez-donc votre côté féminin qui est caché en vous et laissez-le s’exprimer ! Développez votre côté émotionnel.
 
@@ -52,7 +52,7 @@ Les JDR sur table favorisent l’action, alors que les JDR par email permettent 
 
 Il n’y a pas non plus que des soigneuses et des princesses en GN, on rencontre parfois des filles guerrières, qui sont là pour “bourriner” un peu. En fait cela passe mieux en GN car cela choque moins les mecs qu’en JDR sur table, où là ils ont plus de mal à imaginer que la fille en face d’eux joue un personnage masculin.
 
-Les “vraies raisons” ou “Hommes/femmes : mode d’emploi”
+**Les “vraies raisons” ou “Hommes/femmes : mode d’emploi”**
 
 La conceptualisation 3D virtuelle c'est comme le reste, ça s'entraîne. Les hommes y sont mieux préparés que les femmes par la société, le jeu... (c’est connu, les Lego ne sont pas un jeu pour les petites filles !), ils ont de part leur éducation un esprit plus ludique plus développé.
 

@@ -33,11 +33,11 @@ Vous y trouverez tout sur l'archerie.
 
 ***Technique de fabrication de Gurglash :***
 
-http://www.trollcalibur.com/modules.php ... 0&thold=-1
+*\[lien de l'ancien site non repris\]*
 
 ***Technique de fabrication d'Ariovis :*** un fût en bois, un embout blunt (se trouve dans les archeries ou à Decathlon, cela sert à la chasse des petits animaux, la forme et la matière suivent la réglementation légale qui vise à limiter les risques en cas d'accident de chasse pour l'homme). L'embout de mousse (plastazote) est recouvert avec un morceau de cuir (obligatoire dans certains GN comme la faille), le tout est taillé au dremel en mode ponçeuse puis latexé.
 
-\[img\]http://www.trollcalibur.com/modules/PNphpBB2/files/fleche2a%20%20.jpg\[/img\]
+\[img\]*\[image perdue de l'ancien site\]*%20.jpg\[/img\]
 
 ***Technique de fabrication de rach :***
 

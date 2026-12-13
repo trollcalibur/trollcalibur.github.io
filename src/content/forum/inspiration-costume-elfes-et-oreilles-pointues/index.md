@@ -22,8 +22,8 @@ legacy:
 \-apparence : cheveux blancs/blonds, motifs de feuilles, de branches sur les habits
 \- armes : arcs, dagues
 \-photos :
-http://www.trollcalibur.com/modules/PNp ... ivain1.jpg
-http://www.trollcalibur.com/modules/PNp ... lvain2.jpg
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
 
 **Elfe noir**
 
@@ -35,37 +35,37 @@ http://www.trollcalibur.com/modules/PNp ... lvain2.jpg
 \- armes : épée longue, dagues
 \-photos :
 [http://www.fey-eryndynn.net/public/](http://www.fey-eryndynn.net/public/)
-http://www.trollcalibur.com/modules/PNp ... /noir1.jpg
+*\[image perdue de l'ancien site\]*
 
 *Costume d'elfe noir de Droopaille* :
 "Pour les armes, c'est du fait main (comme tout le reste) : ame en fibre et mousse, les poignées sont en simili cuir collé (un vieux sac à main à ma femme). En fait, elles parassent jolies mais de près, je les trouve complètement ratées, j'ai loupé le ponçage et pour le latexage, j'ai utilisé un aérographe, et j'ai pas mal merdé avec les dilutions, il y a beaucoup de coulures.
 Pour le baudrier, c'est une plaque de cuir sur laquelle sont lacées les sangles et les brides
 Pour les fourreaux je vais essayez une FT car je trouve ma technique super pratique et facile à faire. La fixation à l'avant est un simple anneaux ouvert dans lequel j'enfile les sangles. La difficulté, c'est le réglage et l'ajustement de l'ensemble, j'ai pas encore trouvé la forme idéale (c'est pour ça que ça dépasse de partout sur l'envers)"
 
-http://www.trollcalibur.com/modules/PNp ... droop1.jpg
-http://www.trollcalibur.com/modules/PNp ... droop2.jpg
-http://www.trollcalibur.com/modules/PNp ... droop3.jpg
-http://www.trollcalibur.com/modules/PNp ... droop4.jpg
-http://www.trollcalibur.com/modules/PNp ... droop5.jpg
-http://www.trollcalibur.com/modules/PNp ... droop6.jpg
-http://www.trollcalibur.com/modules/PNp ... droop7.jpg
-http://www.trollcalibur.com/modules/PNp ... droop8.jpg
-http://www.trollcalibur.com/modules/PNp ... droop9.jpg
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
 
 *Costume d'elfe noir de Deprofundis :*
-http://www.trollcalibur.com/modules/PNp ... /drow1.jpg
-http://www.trollcalibur.com/modules/PNp ... /drow2.jpg
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
 
 *Inspiration SDA :*
-http://www.trollcalibur.com/modules/PNp ... ielfe1.jpg
-http://www.trollcalibur.com/modules/PNp ... ielfe2.jpg
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
 
 *Costume d'elfe inspiration SDA de Tylarion :*
 
 "Des feuilles de zinc, de fine lamelle de cuir de chèvre du rwanda, des rivets pop (bientot remplacé par des rivet à mater dans un but esthétique) pour l'armure. La cotte de maille est une maille de l'inquisiteur galvanisé que j'ai retaillé pour stretch pour faire pour elfe, le gilet de satin vient d'une doublure de manteau de moumoute. Les pompes sont des bottes d'équitation (bientot remplacé par des demi poulaines médiévale avec guêtres comme les bottes de Legolas) la couronne avec garde joue, pareil du zinc, mais cette fois trouver sur un chantier tout comme les brassards, la robe sous l'armure est en polaire, plus un gambison en paire de chaussettes usée et autre chiffons (sept épaisseur de chaussette c'est chaud ça brûle, c'est lourd)"
 
-http://www.trollcalibur.com/modules/PNp ... arion1.jpg
-http://www.trollcalibur.com/modules/PNp ... arion2.jpg
+*\[image perdue de l'ancien site\]*
+*\[image perdue de l'ancien site\]*
 
 **Liens :**
 Faire son costume elfique :

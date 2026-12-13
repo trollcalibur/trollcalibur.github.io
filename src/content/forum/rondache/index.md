@@ -46,7 +46,7 @@ Penser également à renforcer l'intérieur du métal pour ne pas qu'il se cabos
 \- fabriquer le umbo en mousse : ballon de foot en mousse coupé en deux, évidé puis latéxé
 
 \- utiliser un masque de carnaval souple (crane d'orc,...), rempli au sikafill, chute de plastazote et silicate, collé et peint pour avoir un aspect plus "travaillé".
-http://www.trollcalibur.com/modules/PN\_ ... ges/16.jpg
+*\[image perdue de l'ancien site\]*
 
 **Comment fixer le umbo?**
 

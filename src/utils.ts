@@ -28,6 +28,8 @@ export const vignette = (post: {
 
 // Pagination de la liste des articles : page 1 sur /blog/, les suivantes sur /blog/page/N/
 export const ARTICLES_PAR_PAGE = 24;
+// Archives du forum : /forum/, puis /forum/page/N/ (défilement infini)
+export const FILS_PAR_PAGE = 30;
 
 // base : '/blog/' pour tous les articles, '/rubriques/<id>/' pour une rubrique
 export const paginer = <T>(elements: T[], numero: number, parPage: number, base = '/blog/') => {

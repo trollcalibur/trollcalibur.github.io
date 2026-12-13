@@ -13,7 +13,7 @@ legacy:
 **Où trouver de la mousse ou du plastazote?**
 
 La mousse "de base" se trouve facilement à côté de chez soi. Allez dejà faire un petit tour dans la FAQ qui vous explique ça très bien :
-\[url\]http://www.trollcalibur.com/modules.php?op=modload&name=FAQ&file=index&myfaq=yes&id\_cat=5&categories=Où%20Trouver&parent\_id=0#27\[/url\]
+\[url\]*\[lien de l'ancien site non repris\]*\]
 
 Pour en savoir plus sur les caractéristiques des mousses, allez jeter un oeil sur le post :
 Mousses

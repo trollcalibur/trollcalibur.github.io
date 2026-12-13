@@ -18,7 +18,7 @@ Si vous souhaitez enrichir ce fil par de nouvelles informations, n'hésitez surt
 
 Il existe de nombreuses méthodes pour construire les gardes, pommeaux et fusées de vos réalisations. Ce post est donc une synthèse des différentes techniques utilisées par nos Trolls. Un petit paragraphe sur l'équilibrage d'une épée est ajouté en fin du RESUM car il dépend directement de toute la partie basse de l'épée et du lestage.
 
-Avant toute chose, commencez par lire cet excellent RESUM sur \[RESUM\] Décoration de poignée d'arme
+Avant toute chose, commencez par lire cet excellent RESUM sur [\[RESUM\] Décoration de poignée d'arme](/forum/decoration-de-poignee-d-arme/)
 
 Commençons par un peu de vocabulaire
 Lexique

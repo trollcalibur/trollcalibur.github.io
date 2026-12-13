@@ -23,14 +23,14 @@ legacy:
 [http://www.lyon-archerie.com/](http://www.lyon-archerie.com/)
 [http://toutmontreal.tripod.com/archerie.htm](http://toutmontreal.tripod.com/archerie.htm)
 
-Un arc de GN ne doit pas être puissant, 20 à 30 lbs suffisent (voir la FT "Comment calibrer un arc" http://www.trollcalibur.com/modules.php ... =0&thold=0 ).
+Un arc de GN ne doit pas être puissant, 20 à 30 lbs suffisent (voir la FT "Comment calibrer un arc" *\[lien de l'ancien site non repris\]* ).
 De même que la portée, un arc tirant entre 10-15 mètres en tir tendu (20-25 mètres en cloche quand les règles l'autorisent) pourra vous permettre de l'utiliser en toute sécurité en GN (et de passer le check armes en début de jeu!).
 Pensez à l'esthétique de l'arc : enroulez des lanières de cuir, de la fourrure, de la grosse corde de lin ou de chanvre autour. Accrochez des plumes, des petits objets pour faire plus "barbare".
 
 **Comment faire un arc?**
 
 :arrow: *Méthode traditionnelle : La planche de bois*
-http://www.trollcalibur.com/index.php?n ... cle&sid=18
+*\[lien de l'ancien site non repris\]*
 Vous aurez besoin d'une planche/latte d'un bois à arc. On utilise généralement du frêne ou du hêtre.
 [http://perso.wanadoo.fr/archeries/bois.htm](http://perso.wanadoo.fr/archeries/bois.htm)
 
@@ -43,7 +43,7 @@ Il est possible également de ne pas faire chevaucher les 2 morceaux mais de les
 Ajouter une corde, l'encoche pour y glisser la flèche.
 Méthode à voir également dans GNMag n°4.
 Il est également possible d'assembler plusieurs petites lattes de lit à la suite.
-L'arc de GN en latte de lit de Garret : http://www.trollcalibur.com/modules/PNp ... /arcgn.jpg
+L'arc de GN en latte de lit de Garret : *\[image perdue de l'ancien site\]*
 
 :arrow: *Méthode technique : Les matériaux alternatifs*
 Plutôt qu'utiliser le traditionnel bois, de nombreuses personnes se tournent pour le GN vers la fibre de verre ou de carbone en assez gros diamètre. Surtout pour les arcs fabriqués en plusieurs couches (lamellé-collé)
@@ -63,7 +63,7 @@ Si l'on change sa manière de voir l'arc, que l'on abandonne l'idée que c'est l
 :arrow: *Méthode arc en PVC*
 [http://www.laforgedugn.com/forge/articles/13.html](http://www.laforgedugn.com/forge/articles/13.html)
 Le fil en nylon peut être remplacé par de la cordelette 0.5 à 1 mm de diamètre (magasin de sport ou de plongée sous marine).
-L'arc PVC de Naftarom : http://www.trollcalibur.com/modules/PNp ... rme056.jpg
+L'arc PVC de Naftarom : *\[image perdue de l'ancien site\]*
 
 :arrow: *Les arcs de reconstitution(par Aed)*
 "J'en ai fabriqué 2 qui tiennent bien : un type "flatbow" (type amérindien) dans une planche de frêne (taillé dans la masse selon les fibres du bois) et un "longbow" (type européen) dans une branche de frêne laissé 1 an à sécher. Je les utilise pour les reconstitutions, pour les GN ils sont trop puissant (le longbow fait dans les 70livres) et trop fragile
