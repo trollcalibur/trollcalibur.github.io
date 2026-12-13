@@ -1,0 +1,452 @@
+[
+	{
+		"id": 6298,
+		"author": "Aegirsson",
+		"date": "2004-06-28T16:38:00+02:00",
+		"text": "Bon résumé! Merci SuperSheppy!!\nPour ceux qui comme moi sont allergiques au montage électronique et qui voudraient quand même faire un bâton en utilisant des super leds, on trouve des lampes de poche fonctionnant avec ce type de Led dans tous les Leroy Merlin. Avantages: montage électronique déjà fait et le manche d'une lampe torche se loge très bien dans un bâton."
+	},
+	{
+		"id": 6299,
+		"author": "Anonyme",
+		"date": "2004-11-04T05:23:00+01:00",
+		"text": "Leroy Merlin est-ce une quinquaillerie?\n\nAu québec, trouvons nous un endroit semblable: Rona ou Homedepot?\n\nses Superleds porte-t'elle un autre nom au Québec?"
+	},
+	{
+		"id": 6300,
+		"author": "sylicer",
+		"date": "2004-11-04T12:13:00+01:00",
+		"text": "Leroy Merlin est une grande surface spécialisée dans le bricolage, la jardinerie, la déco...\nCa doit être la même chose qu'un Rona je pense.\nSinon les lampes de poche à super-leds se trouvent maintenant dans toutes les grandes surfaces."
+	},
+	{
+		"id": 6301,
+		"author": "Dalamar",
+		"date": "2004-11-04T15:01:00+01:00",
+		"text": "superled, c'est ce qu'il y a dans les maglight ?"
+	},
+	{
+		"id": 6302,
+		"author": "caelias",
+		"date": "2004-11-04T15:13:00+01:00",
+		"text": "nan dans les maglight ce sont de ampoules halogénes et, outre qu'elles demandent pas mal de piles, elles chauffent bcoup."
+	},
+	{
+		"id": 6303,
+		"author": "Heptameron",
+		"date": "2004-11-07T07:07:00+01:00",
+		"text": "Nymano, au quebec on les appelent des SUPERDEL, donc tu vas a un king george ou master-vox, ou un autre magasin spécialisé. Si ta besoin d'aide pour trouver un magasin pres de chez toi écris moi, je verais ce que je peu faire. Demande au comis, il vas te décrir la super del.\nBon, affaire publique: LED=DEL c'est l'expression anglaise (luminessant,electronical, diod) et DEL (diode électro luminessant) cétait just pour clarifier ca! :wink:"
+	},
+	{
+		"id": 6304,
+		"author": "Isilnor",
+		"date": "2005-11-12T13:54:00+01:00",
+		"text": "**pour le son**\nen récupérant de vieux écouteurs, un interrupteur et une source de son genre balladeur mp3 emballé dans de la mousse il doit y avoir moyen de faire quelque chose de correct: on place les haut parleurs des écouteurs au bout du baton, solidement fixés et protégés par une membrane de mousse ou de latex; l' interrupteur doit etre camouflé mais un petit truc a poussoir (genre ceux des grosses mag-lite) est facile a planquer. on raccorde l' interrupteur a la source de son et le tour est joué... du moins en théorie"
+	},
+	{
+		"id": 6305,
+		"author": "Anonyme",
+		"date": "2005-11-12T15:30:00+01:00",
+		"text": "il y a encore une solution envisagable pour la fumée, comme l'encens vous savez comme les boudhistes:\n\\-avoir une extremité creuse comme le bâton de Gandalf dans LOTR\n\\-couvrir l'interieur d'alu\n\\- et placer un cône d'encens(pas des bâtons ca dure moins longtemps)\n\\-la \"cheminée\" du bâton doit être devissable pou changer les cônes et les allumer\n\n...déjà la ya pas de risque que ca brûle et ca sent bon :D"
+	},
+	{
+		"id": 6306,
+		"author": "Anonyme",
+		"date": "2005-11-12T15:56:00+01:00",
+		"text": "Pour l'interupteur du systeme sonore il ya un interrupteur tactique(bouton poussoir) pour mini-maglite,vous pouvez le trouver dans les surplus"
+	},
+	{
+		"id": 6307,
+		"author": "Lord",
+		"date": "2005-11-13T23:52:00+01:00",
+		"text": "Les montages electriques sont relativement simples (des dels, des resistances, des boutons poussoires et des piles, y'a pire!) Prenez juste garde a bien calculez vos resistances, si vous voulez eviter de griller vos super dels (a 3 euros la bete, ça serait....bete :p )\n\nAfin d'équiper mon compagnon magicien, je vais me lancer dans la conception et la réalisation d'un baton de Mage offrant eclairage ambiant et divers autres \"pouvoirs\" (encore en cours de reflexion).\nJ'espere pouvoir faire part de mes decouvertes et constatation :D\nEventuellement une chtite FT sur le circuits electroniques proprement dit quand je l'aurai réalisé, testé et validé :D\n\n;)"
+	},
+	{
+		"id": 6308,
+		"author": "vadrael",
+		"date": "2005-11-14T10:20:00+01:00",
+		"text": "Bonne idée de nous faire un synthese Sheppy\nJ'aime beaucoup ton idée ophoebus, pour la fumée qui sortirai du baton, c'est genial, elle est a develloper, car comme tu dis, la il y a pas de danger a moins que la fumée utilisé soit nocive..."
+	},
+	{
+		"id": 6309,
+		"author": "Korrigan",
+		"date": "2005-11-14T13:20:00+01:00",
+		"text": "Qui dit fumée, dit source de chaleur et donc un risque potentiel. Donc à éviter. Par contre, il y a peut-être une piste possible (à confirmer) pour les vaporisateurs d'eau à ultra sons qui donnent une légère brume sans danger."
+	},
+	{
+		"id": 6310,
+		"author": "Zapan",
+		"date": "2005-11-14T14:36:00+01:00",
+		"text": "Pour les Led, j'ai trouvé ça, [4,50 € ; étanche et 12 V](http://www.conrad.fr/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&storeId=10001&langId=-2&partNumber=1124188&ItemHighLightId=226630)\n\nSinon, j'avais pensé, si vous jouez un mago particulièrement nul, ou un novice, ça pourrait être marrant de simuler l'échec critique :\n\nLe magicien Sigismond, voit débarquer une troupe d'orques au détour d'un couloir, ni une ni deux il prépare son sort de boule de feu mineure (ben oui il est que niveau 1) mais il est déconcentré par le collier en oreilles d'elfes de Throg-chie-du-fer, le chef des orcs.\nRésultat :\nau lieu de flammes ardentes, ne sortent du focus de son bâton que de bêtes bulles de savon! Tout n'est pas perdu, car voyant ce désolant spectacle, deux des orcs décèdent d'une inextinguible crise de rire (humour coup critique 2d10), sous les cris de rage du reste de la horde.\nNotre ami Sigismond dans le chaos qui suivit en sortit miraculeusement indemne!\n\nFumble critique powaaaa !!!!\n\npour réaliser un bâton lanceur de bulles : [petit pistolet à bulles](http://www.touslesprix.com/jouet/fiche1662733.html)\n\nIdéal aussi pour les perso féériques !\n\nEdit : Diantre, c'est une mine d'or ce site! [lance disque-en-mousse 10 € !](http://www.touslesprix.com/jouet/fiche1662733.html)"
+	},
+	{
+		"id": 6311,
+		"author": "briareos",
+		"date": "2005-11-14T16:09:00+01:00",
+		"text": "comment on fait pour calculer les résistance pour les LED ?"
+	},
+	{
+		"id": 6312,
+		"author": "Lord",
+		"date": "2005-11-15T18:09:00+01:00",
+		"text": "*Zapan a écrit :*\n\n> Pour les Led, j'ai trouvé ça, [4,50 € ; étanche et 12 V](http://www.conrad.fr/webapp/wcs/stores/servlet/ProductDisplay?catalogId=10001&storeId=10001&langId=-2&partNumber=1124188&ItemHighLightId=226630)\n>\n\ntout dépend de ce que tu veux fiare, mais tu reussira certainement aps a t'eclairer avec ça :D\n\n250mcad (lisez 250 milli candéla) c très peu. c'est inférieur a la lumière emise apr une bougie (si j'ai bien compris mais j'attends encore de verifier: 1 candéla=1bougie; 2candéla= 10 bougies (echelle logarithmique))\n\nEnfin bon, prenez plutot des del haute luminosité (a partir de 3000mcd ) sauns qu'elle soit etanche (je vois pas trop l'utilité a moin qu'il ne s'agisse d'un GN sous marin... :roll:)\n\nbriareos: le calcul des resistance reste assez simple lorsque l'on a des bases en electronique (je suis en DUT GEII (genie electrique et informatique industrielle) mais je ne suis qu'un miserable première année, aux connaissances limitées) Neanmoins, n'oublions aps la loi d'ohm U = RI\n\nSi tu as besoin d'info ou d'un calcul de resistance n'hesite pas a me mailer (au pire si je n'y arrive aps moi meme, j'ai d'excellent prof, dont certains livré avec doctorat :D)\n\nvala\nvoici un excellent du superdel interessante (neanmoins je trouve que c'est assez pauvre niveau infos sur les carac mais bon....)\n\n[http://tuning-pc.com/osc4/catalog/product\\_info.php?cPath=46\\_47\\_99&products\\_id=852](http://tuning-pc.com/osc4/catalog/product_info.php?cPath=46_47_99&products_id=852)"
+	},
+	{
+		"id": 6313,
+		"author": "Lord",
+		"date": "2005-12-07T20:43:00+01:00",
+		"text": "héhé j'ai enfin trouvé le must\n\nAller sur le site de selectronic ( [http://www.selectronic.com](http://www.selectronic.com)) chercher dans opto-electronique, dans leds de puissance vous trouverez une 25cd....par contre vu l'angle tres faible il faudra trouvé un moyen de diffuser un peu plus la lmumière (en limant le cristal de la del apr exemple-j'ai aps encore testé)\n\nvala"
+	},
+	{
+		"id": 6314,
+		"author": "Norscrim",
+		"date": "2005-12-08T00:45:00+01:00",
+		"text": "Hey! mais il serait bien de pouvoir utilisé une lumière assé forte pour aveuglé les joueurs comme si c'etais un sort de lumière aveuglante ?"
+	},
+	{
+		"id": 6315,
+		"author": "Korrigan",
+		"date": "2005-12-08T01:06:00+01:00",
+		"text": "Oui, et j'utilise une vraie épée pour faire de vraies blessues à mes adversaires... :evil: :shock: :?\n\nFranchement !!!!!!! Prends toi une lampe torche en plein dans le visage en pleine nuit et tu comprendras !!!! :evil:"
+	},
+	{
+		"id": 6316,
+		"author": "ignis",
+		"date": "2005-12-08T01:44:00+01:00",
+		"text": "meilleure façon d'augmenter les risque de blessures...je seconde Korrigan."
+	},
+	{
+		"id": 6317,
+		"author": "briareos",
+		"date": "2005-12-08T01:56:00+01:00",
+		"text": "*Norscrim a écrit :*\n\n> Hey! mais il serait bien de pouvoir utilisé une lumière assé forte pour aveuglé les joueurs comme si c'etais un sort de lumière aveuglante ?\n\nbah, en Gn, j'ai djà eu des pièges simulé par un flash d'appareil photo (de nuit)... on est pas réellement aveuglé... dans ce gn, tous ceux qui avait vu le flash devaient tomber assomés.\n\nc pas dangereux in real, mais en jeu, c'est mortel comme sort ! avec un seul éclair aveuglant bien placé, un seul magicien peut arrèter 30 guerriers lui fonçant dessus.... difficile de créer un perso doté de ce sort sans créer un gros déséquilibre"
+	},
+	{
+		"id": 6318,
+		"author": "Korrigan",
+		"date": "2005-12-08T12:47:00+01:00",
+		"text": "Dans des conditions normales, un oeil met plus de 20 minutes pour s'habiter totalement à l'obscurité en dilatant au maximum la pupille. Un flash ou éclat lumineux va s'engouffrer un max et provoquer une douleur. De plus la rétine va créer une brave petite image résiduelle durant quelques secondes sans compter le rétrécissement, hélas pas assez rapide, de l'iris.\n\nBref, tu es bel et bien aveuglé pendant quelques secondes et ces quelques secondes peuvent suffir pour se prendre une belle gamelle, voire pire, surtout en forêt. :("
+	},
+	{
+		"id": 6319,
+		"author": "briareos",
+		"date": "2005-12-08T13:19:00+01:00",
+		"text": "ah, lors faut interdire les appareil photo munis de flash sur le territoir national... c'est une arme de destruction massive.\n\ndés fois faut arrêter d'exagèrer dans le tout sécuritaire :D"
+	},
+	{
+		"id": 6320,
+		"author": "Korrigan",
+		"date": "2005-12-08T14:01:00+01:00",
+		"text": "Tout dépend de l'endroit, Briareos. Dans un lieu faiblement éclairé et sans obstacle au sol, pas de gros problème avec un flash, en pleine nuit noire en forêt, c'est autre chose."
+	},
+	{
+		"id": 6321,
+		"author": "sylicer",
+		"date": "2005-12-08T14:35:00+01:00",
+		"text": "Après, ça dépend, si tu es loin du flash, il y a peu de risques, si tu es tout prêt, là c'est autre chose."
+	},
+	{
+		"id": 6322,
+		"author": "briareos",
+		"date": "2005-12-08T15:16:00+01:00",
+		"text": "j'ai subit le coup du flash en pleine nuit noir en Gn (Starship trooper) en pleine forêt ainsi que au moins 6 autres Joueurs....aucun incident à signaler, vraiment pas l'ombre d'un danger !\n\npar contre, courir dans la nuit noir sans lumière voilà le vrai danger !!!!!\n\nt'ain l'autre j'our j'ai pris une photo de ma fille en train de courrir sur une aire de jeux, bah, elle est même pas morte ^^;;;;"
+	},
+	{
+		"id": 6323,
+		"author": "Lord",
+		"date": "2005-12-08T18:07:00+01:00",
+		"text": "c'est fou comme je rigole vous battez pas\n\nPour ce qui est de l'ebouissement les 25cd sont assez desagreable a regarder de face, meme en plein jour...\n\nAutant eviter da la diriger directement en pleine tronche c jamais agreable, surtout pour les PNJ qui s'approche dans le noir avec les masques (il sont deja aveuglé....) dnoc pas la peine d'en rajouter...\n\nPar contre c sur que le pourpre retinien est vite detruit par l'exposition a la lumière blanche...enfin pas de quoi se prendre un arbre non plus...et puis courir en foret c deja stupide alors la nuit......... ;)\n\nJ'aime bien le coup du flash sinon...va falloir que j'y reflechisse....bien que je trouve ça un peu violent (certain ont les yeux tres sensible....)"
+	},
+	{
+		"id": 6324,
+		"author": "worbleook",
+		"date": "2006-03-02T21:04:00+01:00",
+		"text": "Pour une lumière juste visible la nuit, j'ai trouvé [ça](http://www.glowrings.com/)\nça marche sans piles, c'est du gaz qui devient lumineux sous très haute pression, ça pourrait marcher aussi pour une amulette ou autres, ça dure jusqu'à 10 ans...\nje sais qu'on peut les trouver sur d'autres sites, parfois à moins cher"
+	},
+	{
+		"id": 6325,
+		"author": "Zapan",
+		"date": "2006-03-02T21:10:00+01:00",
+		"text": "??? A mon avis y'a embrouille, ça n'a pas l'air d'être autre chose qu'un Cyalume normal, ils doivent sûrement vouloir dire que ça se conserve dix ans maximum, mais pas que ça éclaire pendant dix ans...\nOu alors c'est l'invention du siècle et on peut jeter nos ampoules ?..."
+	},
+	{
+		"id": 6326,
+		"author": "worbleook",
+		"date": "2006-03-02T21:38:00+01:00",
+		"text": "L'intensité lumineuse n'est pas forte(d'après la pub on peut le voir à dix mètres dans le noir), la partie active est un tube d'un peu moins d'un millimètre de diamètre, aux parois recouvertes d'un dérivé de phosphore, et contenant un gaz très faiblement radioactif, émettant des électrons qui produisent des photons en touchant le phosphore..."
+	},
+	{
+		"id": 6327,
+		"author": "lilith",
+		"date": "2006-03-02T22:22:00+01:00",
+		"text": "euuu c'est pas par hasard le genre de truc que t'achètes en boite et que tu payes super cher? (genre 15€ le pti machin) non paske si c'est ça ba ça dure pas bien longtemps, on m'en avait ramené un et il m'a duré quelques jours, même pas 1 semaine...\nmais sinon oui ça se voit assez bien dans le noir mais ça éclaire pas des masses..."
+	},
+	{
+		"id": 6328,
+		"author": "briareos",
+		"date": "2006-03-02T23:22:00+01:00",
+		"text": "oé c'est juste dun tube de phospore phosphorescent scellé dans un prisme de résine et de plasitque... ça se recharge à la lumière du jour... c'est pas une pile atomique ou un morceau de radium, heureusement ^^\n...un matériaux radioactif a une demi vie, c'est à dire que sa radioactivité est divisé par 2 à chaque période de temps indiqué par la demi vie.. donc l'intensité du rayonnement baisse logarytmiquement avec le temps ^^ pas pratique pour s'éclairer sauf avec des matériaux à demi vie de 10 000 ans :D"
+	},
+	{
+		"id": 6329,
+		"author": "Zapan",
+		"date": "2006-03-02T23:58:00+01:00",
+		"text": "Super pour frimer, l'amulette maudite en plutonium spécial cancer de la gorge....\n\nSinon, pour les pendentifs lumineux, y'a quand même assez de choix dans le commerce... [Cristal](http://www.abaxion.com/ccflash.htm) - [flash](http://www.windycitynovelties.com/EPaySoft/Cart/product.asp?ITEM_ID=7615&CatID=292) - [multicolore](http://www.windycitynovelties.com/epaysoft/cart/Category.asp?CatID=325), c'est facile de les customiser en rajoutant de la fimo (déjà cuite !) ou de la colle à chaud..."
+	},
+	{
+		"id": 6330,
+		"author": "Damien",
+		"date": "2006-03-03T12:52:00+01:00",
+		"text": "Je voudrais bien savoir comment on construit des circuits assez petits pour entrer dans un pendentif comme le Cristal."
+	},
+	{
+		"id": 6332,
+		"author": "briareos",
+		"date": "2006-03-03T17:15:00+01:00",
+		"text": "*Damien a écrit :*\n\n> Je voudrais bien savoir comment on construit des circuits assez petits pour entrer dans un pendentif comme le Cristal.\n\nje ne vois de quel cristal tu parles...mais les circuits sont noyés dans le cristal en résine au moment du tirage du cristal dans son moule, je suppose."
+	},
+	{
+		"id": 6333,
+		"author": "Damien",
+		"date": "2006-03-03T17:39:00+01:00",
+		"text": "*briareos a écrit :*\n\n> je ne vois de quel cristal tu parles...\n\nJe fais référence au lien intitulé \"Cristal\" dans le message de Zapan.\n\nLe \"socle\" du pendentif a l'air de petite taille et pourtant il abrite la LED, la pile, le circuit et un éventuel interrupteur."
+	},
+	{
+		"id": 6334,
+		"author": "Zapan",
+		"date": "2006-03-03T20:43:00+01:00",
+		"text": "Je suis pas spécialiste, mais je pense qu'ils utilisent une [Mini-led](https://www.flugmodellbau.de/oscommerce/catalog/images/Beacon_mini_LED.jpg) montée sur pile bouton avec un interrupteur à vis, le capuchon contient donc la pile, la mini-led et une résistance, le tout logé dans le pas-de-vis interrupteur...\nJ'avais vu le même genre en porte-clé [Alien Jar](http://www.wickidsoftware.freeserve.co.uk/keyrings/k_alien.jpg), c'est tellement petit qu'on se demande effectivement comment ils font...\n\nJ'en ai trouvé un autre ajustable et avec la corde en fibre optique, le [Taillight](http://www.playulty.com/products/coolstuff/taillight.cfm)\n\nSinon, en fouillant, je suis tombé sur Le truc ultime du lanceur de sort,\ndisponible en plusieur couleurs, flexible, étanche et avec interrupteur :\n**[Le Flashflight Mini](http://www.playulty.com/products/coolstuff/flashflight_mini.cfm)** !\nBoule de feu ! gnahahaha ! Cône de Froid ! Nuage toxique ! Wouhou ! :magicien:\n(existe en [version Balèze](http://www.playulty.com/products/coolstuff/flashflight.cfm), pour les Elémentaires du Feu !)"
+	},
+	{
+		"id": 6335,
+		"author": "briareos",
+		"date": "2006-03-03T22:53:00+01:00",
+		"text": "*Citer :*\n\n> Je suis pas spécialiste, mais je pense qu'ils utilisent une Mini-led montée sur pile bouton avec un interrupteur à vis, le capuchon contient donc la pile, la mini-led et une résistance, le tout logé dans le pas-de-vis interrupteur...\n> J'avais vu le même genre en porte-clé Alien Jar, c'est tellement petit qu'on se demande effectivement comment ils font...\n>\n> J'en ai trouvé un autre ajustable et avec la corde en fibre optique, le Taillight\n>\n> Sinon, en fouillant, je suis tombé sur Le truc ultime du lanceur de sort,\n> disponible en plusieur couleurs, flexible, étanche et avec interrupteur :\n> Le Flashflight Mini !\n\ntous ça, on peut le trouver à lyon, chez AG électronique (arrêt T1, Liberté)."
+	},
+	{
+		"id": 6336,
+		"author": "Glamdril",
+		"date": "2006-08-23T21:52:00+02:00",
+		"text": "Bon voila,\nJe me suis mis à la confection d'un baton à éffet. (j'avai fait un post au paravant mais a la mauvaise place...) Je les tout construi mais il me reste un problàme a résoudre; je ne suis pas satisfait du système d'éclairage, le baton éclaire vers le haut et j'aimerai que ca produise une lumiere ambiante, qui éclaire au alentoure, je cherche donc un système e réflèction de la lumiere. j'aimerai que vous m'aidié a en trouvé un ... (s'il vous plais :c'est fou comme je rigole: )\n\nune image vaut mille mot et 2 en vallent le double\n\nvoici la bête ( pas encore de latex )\n[*\\[image indisponible : photo66cy4.th.jpg\\]*](http://img181.imageshack.us/my.php?image=photo66cy4.jpg)\n\net voici le système d'éclairage( bouton présion qui alume une ampoule relier a des batries)\n\n[*\\[image indisponible : photo68we0.th.jpg\\]*](http://img292.imageshack.us/my.php?image=photo68we0.jpg)\n\nmoi j'avai pensé au papier d'aluminium mais bon pas sur....\n\nmerci d'avance\n\nGlamdril"
+	},
+	{
+		"id": 6337,
+		"author": "darko",
+		"date": "2006-08-23T22:08:00+02:00",
+		"text": "j aurai proposer des mirroirs, donc le papier d'alumium, sans probleme, sa diffusera o mieu la lumière"
+	},
+	{
+		"id": 6338,
+		"author": "Noware",
+		"date": "2006-08-24T03:18:00+02:00",
+		"text": "Si ta lampe n'est pas exterieur au baton cela va être dur ..."
+	},
+	{
+		"id": 6339,
+		"author": "Glamdril",
+		"date": "2006-08-24T03:54:00+02:00",
+		"text": "he tu peu t'expliqué s'il te plais ?"
+	},
+	{
+		"id": 6340,
+		"author": "caelias",
+		"date": "2006-08-24T06:07:00+02:00",
+		"text": "Ta source de lumiére est entourée de parois. Tu peux les tapisser de papier alu mais ça aura le même effet qu'une lampe torche:, un faisceau de lumiére .\neventullement tu rajoute un cone réflechissant au dessus de ton ampoule pointe vers le bas et au dessus des parois.\npetit dessin pour m'expliquer:\n\nen noir= les parois\nrond jaune= ampoule\nfléche jaune= direction de la lumiére\nen gris= le cone réflechissant\n\n*\\[image manquante : goret.gif\\]*"
+	},
+	{
+		"id": 6341,
+		"author": "Korrigan",
+		"date": "2006-08-24T11:08:00+02:00",
+		"text": "Et une brave petite sphère en palstique dépoli entourant cette source de lumière ?"
+	},
+	{
+		"id": 6342,
+		"author": "worbleook",
+		"date": "2006-08-25T22:28:00+02:00",
+		"text": "Essaie de trouver une balle rebondissante \"depolie\" et colle la au-dessus de l'ampoule, ça devrait diffuser la lumiere et ça ne casse pas"
+	},
+	{
+		"id": 6343,
+		"author": "Glamdril",
+		"date": "2006-08-25T22:37:00+02:00",
+		"text": "dacord je vous envéré des photo dans pas trop longtemps , j'ai fini la pyrogravure et chiu rendu a la 5ème couche de latex...\nreste a trouvé la balle et je vous envoi les photo :P\n(pour le moment chui pas mal content du résultat sa va faire de l'éffet dans mon gn en en vois pas des tonne :P )"
+	},
+	{
+		"id": 6344,
+		"author": "Anonyme",
+		"date": "2006-09-03T17:25:00+02:00",
+		"text": "J'ai trouver une autre alternative à l'encens citer 2 page avant . Le nouveau GLADE WHISP qui lache des bouffés de fumé parfumé à temps pré-réglabe .Ne produit pas de chaleur donc vous ne passerez pas au feu . Coût environs 3.50$ je sais pas en euro . taille 5x5x3 cm environs"
+	},
+	{
+		"id": 6345,
+		"author": "Anonyme",
+		"date": "2007-01-31T03:40:00+01:00",
+		"text": "J'ai une question, quand on met une LED sur un baton, est-ce que la lumière se propage, par que mon père m'a dit qu'une LED sa fait seulement un petit point de lumière, sinon quel lumière pourait propagé de la lumière sans être dangereu ???\n\nMerci d'avance"
+	},
+	{
+		"id": 6346,
+		"author": "Sheppy",
+		"date": "2007-01-31T10:11:00+01:00",
+		"text": "On parle ici de \"super\" led, en gros c'est comme une led mais très lumineux . farfouille dans le forum pour plus d'info."
+	},
+	{
+		"id": 6348,
+		"author": "Anonyme",
+		"date": "2007-02-13T04:23:00+01:00",
+		"text": "est-ce que quelqu'un à fait un croquis pour le réseau de fillage ??"
+	},
+	{
+		"id": 6349,
+		"author": "Anonyme",
+		"date": "2007-02-14T03:08:00+01:00",
+		"text": "C'est pas bien compliqué, tu relis la pile a ta LED et si tu veux avoir le controle sur l'intensité de la lumière tu mets une résistance variable sinon tu mets une \"switch on/off\" pour mettre on/off. Si tu veux un dessin en voici un :\n*\\[image indisponible : prlrk0.png\\]*"
+	},
+	{
+		"id": 6350,
+		"author": "Frunku",
+		"date": "2007-08-11T01:40:00+02:00",
+		"text": "Bon alors j'avais eu ya très longtemps l'idée d'un gant de mage avec led au niveau du pognet. La répomse avait été plutôt mitigée. (Sisi, cherchez le topic)\n\nAlors maintenant que je travaille dans un Dollorama, je cotoie plusieurs bidules à 1$ et je m'efforce de leur trouver des utilités pour le GN.\n\nVoici donc le gant de magos à exactement 3,42$\n\nTrois composants:\n\\-Paire de gants de travail bruns isolés avec du tissus rouge: 1$\n\\-Une lampe super Led de porte clé: 1$\n\\-Un kit de deux bandes de velcro autoadhésives de 76 cm chacune: 1$\n\nAvec 14% de taxes, 3,42$\n\nComme je suis paumé et que je déteste jouer avec de l'électronique, j'ai utilisé le porte clé LED complet. Il est possible de le défaire et d'allonger le connecter batterie-led avec des fils pour monter le bouton sur le dessus de la main, mais ce n'est pas nécéssaire.\n\nTrois étapes faciles:\n1-Prendre le gant et couper le bout des doigts pour le look.\n2-Couper les deux bandes de velcro à une longeur qui fait le tour de votre poignet, les coller dos à dos en prenant la lampe en sandwich au millieu.\n3.Mettre le gant et serrer le bracelet velcro autour.\n\nEt la vous avez un truc vachement pas décorum comme sur la photo.\n*\\[image indisponible : gantdemagebo2.jpg\\]*\nJe compte camoufler le velcro et la lampe avec de la mousse et du latex, ou peut-être du silicone coloré mais pas dilué.\n\nNiveau fonctionalité, c'est top. Il vous faut que vos deux mains. Vous places la gauche par dessus la droite et vous appuyez sur la lampe à l'aide de votre pouce.\n\nLà, ça peut faire deux effets:\n1-Si la paume est relevée: Rayon lumineux qui éclaire assez bien de nuit et qui éblouis si on vous le pointe dans la figure de jour. Fait un tache de 1,5 m de diamètre à 5 m de distance.\n*\\[image indisponible : rayonxh3.jpg\\]*\n2-Si la paume est vers le bas: Le rayon se réfléchit sur l'intérieur de votre main et la lumière semble sortir de celle ci, super comme effet de magie de soins.\n*\\[image indisponible : mainuy5.jpg\\]*\n\nAh oui, grace à ce nouveau job j'ai aussi pu commander des pigments phosphorescents à haut rendement (sur [http://www.glowinc.com](http://www.glowinc.com)), donc je vais pouvoir règler la question du ''Ça marchera, Ça marchera pas de faire une lame qui émet de la lumière bleu comme Dard'' une bonne fois pour toute dans deux semaines au plus tard."
+	},
+	{
+		"id": 6351,
+		"author": "Anonyme",
+		"date": "2007-08-11T05:39:00+02:00",
+		"text": "J'ai eu une idée en regardant le site que Frunku a donné. On pourrais saupoudrer une arme de sabre fluorescent pendant le séchage de l'avant dernière couche de latex! quand ça serait sec, le sable resterait incrusté, et on aurait plus qu'à mettre une dernière couche transparente pour l'empêcher de tomber!\n\nOn peux faire la même chose au bout d'un bâton...\n\nLe sable est 5 fois plus brillant que les produits à base de zinc, et il brille pendant plus de 12 heures!!"
+	},
+	{
+		"id": 6352,
+		"author": "Aldriel",
+		"date": "2007-08-11T05:49:00+02:00",
+		"text": "Il existe des peintures acrylique \"glow in the dark\", mais l'effet est limtié dans le temps et la brillance est assez moyenne en général. Il faut recharger la peinture sous une lumière vive et ça brille dans le noir pendant quelques minute sans plus.\n\nMais lorsqu'exposé à une black light, ça brille très fort."
+	},
+	{
+		"id": 6353,
+		"author": "Anonyme",
+		"date": "2007-08-11T07:29:00+02:00",
+		"text": "Je sais que les peintures ne brillent pas longtemps, c'est pour ça que je parle de sable, pusiqu'il brille pendant plus de 12 heures..."
+	},
+	{
+		"id": 6354,
+		"author": "Frunku",
+		"date": "2007-08-11T08:04:00+02:00",
+		"text": "*Calann a écrit :*\n\n> Je sais que les peintures ne brillent pas longtemps, c'est pour ça que je parle de sable, pusiqu'il brille pendant plus de 12 heures...\n\nEffectivement, c'est du pigment glow in the dark haut de gamme, mais attention à leur truc de 12h. Ça brille quatre à cinq fois plus fort et plus longtemps que le glow in the dark normal, mais après 12h il reste une trace. Après 12h, ca brillera comme du glow in the dark normal le fait apres 1 h. Ça brille avec la force d'un cyalume pendant environ 2-3 minutes, mais après ca reste visible 12 heures.\n\nLa technique ultime pour recharger le tout reste un fourreau avec des LED blacklight à l'intérieur.\n\nIl ne faut aussi pas appliquer de vernis anti UV par dessus la peinture glow in the dark... Sinon elle se charge pas."
+	},
+	{
+		"id": 6355,
+		"author": "Frunku",
+		"date": "2007-08-30T02:30:00+02:00",
+		"text": "J'ai recu tout le bazar:\n\n1 once (28g) de poudre ultra verte résistante à l'eau\n\n1 once de poudre ultra bleue (genre aqua) résistante à l'eau\n\n1 once de poudre bleue pure résistante à l'eau\n\n1 once de poudre mauve (Pour la couleur, pas la puissance)\n\n1/4 d'once de poudre blanche (Simplement pour tester....)\n\nJe n'ai pas de caméra en ce moment mais je vais tester la compatibilité des pigments résistans à l'eau avec le latex et vous en reparler. Si tout se passe bien, il y aura une nouvelle façon de se la pêter avec son épée ''magique'' et d'attirer tous les orques dans un rayon de 1 km. :P\n\nedit: La poudre résistante à l'eau est compatible avec le latex, même s'il est fortement dilué à l'ammoniaque. Pour ce premier teste, je l'ai trop même trop dilué. Le latex plus épais permet aux pigments de rester plus uniformes. Pour faire un effet ''dard'', il faudra plusieurs couches, mais pour des runes et des décorations de gardes, une belle couche épaisse suffit. On peut aussi le saupoudrer sur et le mélanger à de la colle thermofusible. La phosphorescence semble durer un bon moment, et le sac de ultra vert me permettais de voir mon ombre au mur dans une pièce sombre.\n\nLe test sur arme s'en vient, je viens de répeinturer la pauvre dague de test que j'utilises pour toutes mes mixtures en cours de R&D :P"
+	},
+	{
+		"id": 6356,
+		"author": "Frunku",
+		"date": "2007-11-02T01:53:00+01:00",
+		"text": "Oups, oublié de revenir avec mon test.\n\nOk, le test sur arme c'est pas super. De par la nature des pigments (ils ne se dissolvent pas dans le médium) on remarque les grains si on regarde l'arme de proche. En plus, ils ont une texture qu'on remarque au touché.\n\nSi on veut faire une arme avec, mieux vaut ne faire que le millieu (la goutière à sang), des runes, des craquelures ou qqch du genre. Pour les accessoires, c'est champion par exemple. Mélangé à du latex ou du silicone et avec un peu de ruban à masquer, on peut faire un motif sur du tissus.\n\nÇa brille vraiment longtemps dans l'obscurité totale, ça serait visible de 8 heures le soir à six heures le lendemain matin sans rechargement.\n\nPar contre, lorsque fraichement rechargé, c'est visible dès qu'on sort du soleil direct, genre durant le lever de soleil, à l'ombre, ou durant une journée assez nuageuse."
+	},
+	{
+		"id": 6357,
+		"author": "Frunku",
+		"date": "2010-04-03T00:00:00+02:00",
+		"text": "Il y a de ces plans qui mijotent pendant des années...\n\nVoici le squelette de mon bâton de mage à effets. La mécanique et l'électronique est terminée, mais il manque encore la partie ''mousse et latex''. 10 super LED et un système de CO2 inspiré des bazooka paintball mais avec une très très petite chambre à air.\n\nIl tire des carreaux aussi fort qu'une arbalète, avec un peu de talc ou de poudre de craie dans le canon, ça fait un beau nuage. Il tire aussi de l'eau comme un fusil de chasse à plus de 5 m. Les carreaux finaux vont être en forme de boule d'énergie, telle qu'on retrouve souvent à la pointe des bâtons de mage, de façon à ce qu'au repos cela semble être une orbe normale. Il va avoir une trainée enroulée autour du bâton qui va se dérouler lors du lancer. Je peux aussi très probablement installer une LED avec trois batteries de montre sur le carreau, coulé dans du caoutchouc. Présentement le trait est phosphorescent et fluorescent mais c'est vraiment pas assez.\n\nFaites pas attention à ce que je dis dans les vidéos, c'était destiné pour un autre forum à l'origine.\n\nMagic Missile\n[http://www.youtube.com/watch?v=9QetQqfcUxk](http://www.youtube.com/watch?v=9QetQqfcUxk)\n\nTir d'eau\n[http://www.youtube.com/watch?v=xSJfxFkrBZw](http://www.youtube.com/watch?v=xSJfxFkrBZw)\n\nTir de nuit (avec les LED allumées)\n\n[http://www.youtube.com/watch?v=7aNFskFnsUU](http://www.youtube.com/watch?v=7aNFskFnsUU)\n\nOn m'a fait remarquer que la volute de fumée, lorsque faite avec du talc, était très convaincante et que ça représente un bon début pour faire un mousquet fonctionnel de GN. C'est donc dans les plans: une arquebuse avec un canon de 3-4 cm qui s'évase vers le 5-6 cm à la fin, avec une boule de mousse expansive moulée de 5-6 cm qu'on compresse et entre à l'aide d'un bâton. Ce sera beau :D"
+	},
+	{
+		"id": 6358,
+		"author": "Renan",
+		"date": "2010-04-03T10:29:00+02:00",
+		"text": "A feeling, comme ça, je dirais que c'est peut-être un poil puissant non?\nEfficient sur le terme du rendu, mais sans doute un poil trop fort ^^\""
+	},
+	{
+		"id": 6359,
+		"author": "briareos",
+		"date": "2010-04-03T13:18:00+02:00",
+		"text": "avec un projetil type nerf full mousse, ça ne serait sans doute pas un probléme.\n![Image](/images/legacy/235/5c93e2ae-pocket_nerf_howler.jpg)\nLe mécanisme de lancement d'eau m'intéresserait grandement pour une lance jaffa !"
+	},
+	{
+		"id": 6360,
+		"author": "oggar",
+		"date": "2010-04-03T15:44:00+02:00",
+		"text": "est ce que tu pourrais un peu expliquer le principe du système à base de CO2...je bave :mrgreen:"
+	},
+	{
+		"id": 6361,
+		"author": "Frunku",
+		"date": "2010-04-04T00:25:00+02:00",
+		"text": "*Renan a écrit :*\n\n> A feeling, comme ça, je dirais que c'est peut-être un poil puissant non?\n> Efficient sur le terme du rendu, mais sans doute un poil trop fort ^^\"\n\nÀ tirer côte à côte avec une arbalète de GN, le trait fait la même distance avec le même angle, donc c'est forcément la même puissance. De toute façon, si c'était trop fort, il est encore possible de mettre une chambre à air plus petite jusqu'à ce que ça aille la force nécéssaire.\n\nLe principe de base se trouve sur tout les sites de fabrication de bazooka paintball:\n\nsource de co2, adapteur, valve manuelle 1, chambre à air (ici, environ 7-8 cm de tuyau d'acier mince, peut-être 1,25 cm de diamètre) , deuxième valve, canon.\n\nOn ouvre la valve 1 puis on la referme pour emprisonner le co2 entre les deux valves, ensuite la valve 2 sert à tirer. Pour lancer de l'eau, il n'y a pas de mécanisme spécial, il suffit d'en mettre dans le canon. Un bouchon en mousse est à prévoir si on a l'intention de faire du chemin avec un tir d'eau préparé."
+	},
+	{
+		"id": 6362,
+		"author": "briareos",
+		"date": "2010-04-04T08:36:00+02:00",
+		"text": "Ok, c'est un patator au CO2.\non en a déjà parlé sur ce forum, mais on avait effacé les plans, pour des raison de sécurité et de législation française.\n\nje dit pas que le baton de frunku est dangereux... c'est sans doute pas interdit au québec, mais en france ou en suisse, si (les arme à projectile, hors arc et arbalète, sont soumis à des limites de puissance).\n\nla version avec l'eau ne serait sans doute pas interdit en France, mais comme le mécanisme peut être utilisé pour envoyer des projectiles solides, on va éviter de le montrer sur le forum."
+	},
+	{
+		"id": 6363,
+		"author": "meph",
+		"date": "2010-04-04T10:36:00+02:00",
+		"text": "Comment on pourrait adapter ça en France? Avec un ressort?"
+	},
+	{
+		"id": 6364,
+		"author": "briareos",
+		"date": "2010-04-04T11:41:00+02:00",
+		"text": "on a passé le sujet en revue sur le topic suivant :\n[http://www.trollcalibur.com/phpbb/viewtopic.php?f=95&t=1079&p=108396](1079-45.html#p108396)\n\n*briareos a écrit :*\n\n> D'après l’article 2 du décret n° 95-589 du 6 mai 1995, le classement en diverse catégories en fonction des joules du projectile concerne les \"Armes dont le projectile est propulsé par des gaz ou de l'air comprimé\". en dessous de 2 joules, le décret considére que ce n'est pas une arme, au dessus c'est une arme (qui nécessite déclaration au dessus de 10 joules) du point de vu légal.\n>\n> il dit aussi que l'arbaléte est une arme de 6e catégorie (arme blanche)... la baliste ou le lance pierre aussi je suppose : mais seulement si tu met des cailloux dedans...pas de souci avec des balles en mousse :)\n>\n> bref, ça c'est pour rappeler que le patator est techniquement interdit d'usage contre une personne en GN ou ailleurs.\n\nbref, avec un ressort et un projectile innoffensif, avec un objet qui n'a pas l'apparence d'une arme à feu en plus, ça deviendrais légal (sauf jurisprudence l'infirmant...mais je doute qu'il y ai eu plainte pour attaque à la balle en mousse projetée par un ressort)"
+	},
+	{
+		"id": 6365,
+		"author": "Frunku",
+		"date": "2010-04-05T00:50:00+02:00",
+		"text": "C'est effectivement basé sur un principe de lance-patate au co2. Niveau légalité, ça ne semble pas être interdit au canada, pas plus que les marqueurs de paintball. À Bicolline, des gens utilisent des bombardes au PROPANE qui lancent des balles en mousse... niveau arme à feu, ce type d'arme est beaucoup plus douteux en légalité par rapport au bâton pneumatique."
+	},
+	{
+		"id": 6366,
+		"author": "briareos",
+		"date": "2010-04-05T10:42:00+02:00",
+		"text": "si quelqu'un a les texte réglementaire au Canada concernant les lances projectiles, qu'il n'hésite pas à les sortir et à faire un résumé."
+	},
+	{
+		"id": 6367,
+		"author": "Frunku",
+		"date": "2010-04-07T20:24:00+02:00",
+		"text": "Je vais citer un forum de Airsoft et wikipédia:\n[http://www.airsoftcanada.com/showthread.php?t=23034](http://www.airsoftcanada.com/showthread.php?t=23034)\n\n*Citer :*\n\n> A spud gun is not considered a firearm unless it fires a projectile faster than 152.4 meters per second and at a muzzle energy exceeding 5.7 Joules based on the definition of a firearm in the Canadian Criminal Code.\\[2\\] A spud gun may be interpreted as an imitation firearm, and therefore it would be illegal to have it in possession in a public place. The spud gun would most likely be considered a dangerous weapon, and therefore if an offence is committed with it, a possession of a dangerous weapon charge could be issued.\n\nDonc, tant que ça tire pas plus vite que 152 m/s et que l'arme ne peut pas blesser (traits en mousse), c'est pas une arme à feu, donc légal.\n\nVu que c'est au co2, c'est aussi moins suceptible d'être appelé une arme à feu par rapport à une arme dangereuse qui fonctionne au propane ou au fixatif à cheveux..."
+	},
+	{
+		"id": 6368,
+		"author": "briareos",
+		"date": "2010-04-07T21:47:00+02:00",
+		"text": "si on traduit, ça dit aussi :\n\n*Citer :*\n\n> une énergie initiale de plus de 5,7 joules basée sur la définition d'une arme à feu dans le Code criminel canadien.\n\nc'est quoi la définition d'une arme à feu d'après ce code ?\nedit :\nj'ai trouvé (attention, traduction automatique ) :\n\n*Citer :*\n\n> Code criminel du Canada Sec. 2,, où une arme à feu est défini comme:\n> «Une arme à canon à partir de laquelle toute plomb, des balles ou tout autre projectile peut être déchargée et qui est capable de causer des lésions corporelles graves ou la mort à une personne, y compris une carcasse ou le récepteur d'une telle arme à canon et tout ce qui peut être adapté pour une utilisation comme une arme à feu;\n\ndonc si tu peux mettre un caillou dans ton baton de mage, alors il faut le limiter au 5,7 joules aussi."
+	},
+	{
+		"id": 6371,
+		"author": "Cricri",
+		"date": "2010-04-08T00:17:00+02:00",
+		"text": "C'était pas le lien sur le site du Ministère de la Justice.\n\nJ'ai fini par le trouver, en français (vive le bilinguisme officiel 8) )\n\nPARTIE III - ARMES À FEU ET AUTRES ARMES ([http://laws.justice.gc.ca/fra/C-46/page-3.html#anchorbo-ga:l\\_III-gb:s\\_84](http://laws.justice.gc.ca/fra/C-46/page-3.html#anchorbo-ga:l_III-gb:s_84))\n\nAlors, un joli tas de définitions des différentes catégories d'armes, parmi lesquelles se trouve ce que vous citez/traduisez depuis 5 posts, mais là c'est la version française officielle (càd, qui est utilisez en cour)\n\n*Armes réputées ne pas être des armes à feu a écrit :*\n\n> d) toute autre arme pourvue d’un canon dont il est démontré qu’elle n’est ni conçue ni adaptée pour tirer du plomb, des balles ou tout autre projectile à une vitesse initiale de plus de 152,4 m par seconde ou dont l’énergie initiale est de plus de 5,7 joules ou pour tirer du plomb, des balles ou tout autre projectile conçus ou adaptés pour atteindre une vitesse de plus de 152,4 m par seconde ou une énergie de plus de 5,7 joules.\n\nQuelques autres définitions pertinentes:\n\nEdit: rajout de l'arme à autorisation restreinte\n\n*Arme à autorisation restreinte a écrit :*\n\n> « arme à autorisation restreinte » Toute arme — qui n’est pas une arme à feu — désignée comme telle par règlement.\n\n*Arbalète a écrit :*\n\n> « arbalète » Dispositif constitué d’un arc monté sur un fût ou autre monture, conçu pour tirer des flèches, viretons, carreaux ou autres projectiles semblables sur une trajectoire guidée par un barillet ou une rainure et susceptible d’infliger des lésions corporelles graves ou la mort à une personne.\n\n\\*Mais il n'y a aucune définition de l'arc à proprement parler. Il faut donc se référer aux paragraphes traitant des agressions armées et de menaces publiques.\n\n*Fausse arme à feu a écrit :*\n\n> « fausse arme à feu » Tout objet ayant l’apparence d’une arme à feu, y compris une réplique.\n\n*Munitions a écrit :*\n\n> « munitions » Cartouches contenant des projectiles destinés à être tirés par des armes à feu, y compris les cartouches sans douille et les cartouches de chasse.\n\n*Réplique a écrit :*\n\n> « réplique » Tout objet, qui n’est pas une arme à feu, conçu de façon à en avoir l’apparence exacte — ou à la reproduire le plus fidèlement possible — ou auquel on a voulu donner cette apparence. La présente définition exclut tout objet conçu de façon à avoir l’apparence exacte d’une arme à feu historique — ou à la reproduire le plus fidèlement possible — ou auquel on a voulu donner cette apparence.\n\n*Arme à feu historique a écrit :*\n\n> « arme à feu historique » Toute arme à feu fabriquée avant 1898 qui n’a pas été conçue ni modifiée pour l’utilisation de munitions à percussion annulaire ou centrale ou toute arme à feu désignée comme telle par règlement.\n\n\\*L'arme à feu historique est aussi réputé ne pas être une arme à feu."
+	},
+	{
+		"id": 6372,
+		"author": "Frunku",
+		"date": "2010-04-10T06:14:00+02:00",
+		"text": "Dans le fond, cela me fait penser, il est possible que les arbalètes de GN soient illégales..."
+	},
+	{
+		"id": 6373,
+		"author": "briareos",
+		"date": "2010-04-10T12:07:00+02:00",
+		"text": "*Frunku a écrit :*\n\n> Dans le fond, cela me fait penser, il est possible que les arbalètes de GN soient illégales...\n\n*Citer :*\n\n> « arbalète » Dispositif constitué d’un arc monté sur un fût ou autre monture, conçu pour tirer des flèches, viretons, carreaux ou autres projectiles semblables sur une trajectoire guidée par un barillet ou une rainure et **susceptible d’infliger des lésions corporelles graves ou la mort à une personne.**\n\nsi ton arbaléte n'est pas susceptible d'infliger de blessure corporelle grave (carreau en mousse et puissance limité donc), ça ne semble pas illégale au Canada."
+	},
+	{
+		"id": 6374,
+		"author": "oggar",
+		"date": "2010-04-10T12:20:00+02:00",
+		"text": "à mon idée c'est surtout une question de puissance de l'arc, vu que les flèches en mousse tu peux facilement les remplacer par des vraies-qui-font-mal"
+	},
+	{
+		"id": 6375,
+		"author": "Lord",
+		"date": "2010-06-30T18:54:00+02:00",
+		"text": "Un peu hors sujet, mais en cherchant sur la legislation sur les arc et arbalètes (et par extension, tout nos jouets destinés à lancer des projectiles divers et varié - A l'exception des répliques d'armes à feu)\n\n[http://webarcherie.com/forum/index.php?showtopic=7624&hl=legislation](http://webarcherie.com/forum/index.php?showtopic=7624&hl=legislation)\n\nLa conclusion me semble cohérente, d'autant que dans notre cas, nous n'utilisons pas d'objet conçu spécifiquement pour faire des trous dans d'autres créatures vivantes (bon les zombies, ça passe)"
+	},
+	{
+		"id": 6376,
+		"author": "Clément Toke",
+		"date": "2010-08-02T02:02:00+02:00",
+		"text": "Pour en revenir au sujet des batons de mages, et dans l'idée d'un baton qui servirait aussi d'arme, quel idées pour un baton donc le \"haut\" prendrais la forme d'un animal pas encore défini et avec un effet luminesent, style légérement fluo etc"
+	}
+]
