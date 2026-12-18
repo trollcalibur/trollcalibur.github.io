@@ -75,7 +75,7 @@ C’est une bourse à base rectangulaire plutôt que ronde, ce qui permet d’ut
 
 ![Variante en cuir rouge texturé fermée par un cordon passé dans des œillets](./images/0120016.jpg)
 
-![Bourse brune avec passant de ceinture à boucle sur une feuille brodée](./images/0120017.jpg)
+![Bourse brune avec passant de ceinture à boucle et rabat en forme de feuille brodée](./images/0120017.jpg)
 
 ![Bourse en cuir brun avec rabat et cordon clair](./images/0120018.jpg)
 

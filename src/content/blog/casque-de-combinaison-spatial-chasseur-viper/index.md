@@ -28,8 +28,6 @@ Lui donner la forme général du casque souhaité.
 
 (dans mon cas je suis parti sur une forme approchante les casque de pilote viper de Battlestar galactica)
 
-![Casque de pilote argenté à visière, barré d'un filigrane Photobucket](./images/IMG_0002.jpg)
-
 Il n'est pas nécessaire de sculpter les détail ou d'obtenir une forme très lisse.
 
 Ensuite, recouvrez la face gauche (ou droite) de ruban adhésif.

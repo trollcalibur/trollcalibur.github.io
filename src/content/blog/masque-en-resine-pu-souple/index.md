@@ -12,7 +12,7 @@ legacy:
 Je voulais faire un homme croco pour un Gn... bien que ce soit inconfortable j'ai opté pour un masque intégral. Pour réduire l'inconfort, j'ai fait le masque en 2 parties. comme ça la moitié inférieure du masque repose sur les épaules et la partie supérieure sur la tête : ça permet de répartir le poids. en plus, ça laisse pas mal d'espace pour permettre un bon renouvellement d'air au niveau de la bouche.
 
 modelage de la machoire inférieure sur mesure sur un tirage de ma tête :
-![Mâchoire inférieure modelée en plastiline sur le tirage en plâtre de la tête, vue de face](./images/crocomanmachoireinf4.jpg)\[
+![Mâchoire inférieure modelée en plastiline sur le tirage en plâtre de la tête, vue de face](./images/crocomanmachoireinf4.jpg)
 
 ![Modelage écailleux de la mâchoire inférieure de profil, bouche du plâtre dans la gueule](./images/crocomanmachoireinf3.jpg)
 
