@@ -38,7 +38,7 @@ Comme je ne suis pas un grand couturier, j'utilise de la colle à tissu au lieu 
 
 ## Patron de base
 
-![](./images/01.gif)Il va falloir préparer les deux pièces du schéma ci-contre. Il y a des patrons plus compliqués, mais ils sont plus risqués à réaliser et la différence n'est presque pas visible. Libre à vous de tenter des patrons plus compliqués.
+![Patron de base de l'armure : deux pièces avec cotes A, B, C et trou de cou de rayon D](./images/01.gif)Il va falloir préparer les deux pièces du schéma ci-contre. Il y a des patrons plus compliqués, mais ils sont plus risqués à réaliser et la différence n'est presque pas visible. Libre à vous de tenter des patrons plus compliqués.
 
 Ces deux pièces seront coupées dans le tissu de récupération. Elles vont constituer l'intérieur du vêtement.
 
@@ -48,13 +48,13 @@ Partez sur la base établie précédemment et taillez la deuxième pièce.
 
 Collez les deux pièces perpendiculairement l'une à l'autre en superposant le trou du cou.
 
-![](./images/02.jpg)
+![Deux pièces de tissu de récupération collées en croix, trous de cou superposés](./images/02.jpg)
 
 ## Rembourrage
 
 Passons à la phase qui va donner du corps à notre armure. Le rembourrage en ouatine !
 
-![](./images/03.jpg)
+![Plaque de ouatine épaisse vue de près, avec ses couches superposées](./images/03.jpg)
 
 Vous trouverez de la ouatine chez les marchands de tissus comme Toto ou Mondial Textiles. Choisissez une ouatine triple épaisseur. Celle présentée sur la photo est quintuple, c'est très chaud. Mon armure sera donc à réserver pour les GNs d'octobre. Une triple épaisseur reste supportable les après midi d'été, et très appréciable dans la fraîcheur de la nuit
 
@@ -64,7 +64,7 @@ Ensuite, collez ce rembourrage à la colle néoprène. Inutile de forcer sur la 
 
 Vous allez obtenir quelque chose de ce style :
 
-![](./images/04.jpg)
+![Rembourrage en ouatine collé sur la pièce de tissu, vu de près](./images/04.jpg)
 
 ## Extérieur Cuir
 
@@ -78,17 +78,17 @@ Pliez et collez cette pièce de skaï au plus serré sur la pièce de base. Pour
 
 Pour toutes les parties courbes, comme le col, la méthode des petits triangles fonctionne bien, à condition de ne pas fendre le skaï trop loin.
 
-![](./images/05.jpg)
+![Col en skaï fendu en petits triangles et rabattu sur le tissu](./images/05.jpg)
 
 Voila votre armure qui prend forme :
 
-![](./images/06.jpg)
+![Armure recouverte de skaï marron, avant cloutage](./images/06.jpg)
 
 ## Cloutage
 
 Pour cela, nous allons utiliser des clous à griffes.
 
-![](./images/07.jpg)
+![Quatre clous à griffes dorés, vus dessus et dessous](./images/07.jpg)
 
 On en trouve encore chez Rougier&Plé, mais plus pour très longtemps. o­n en utilise beaucoup dans la maroquinerie. si vous n'avez rien trouvé du côté des magasins de fournitures pour les arts créatifs, cherchez de ce côté.
 
@@ -96,7 +96,7 @@ Nous allons les poser à intervalles réguliers sur tout le devant et le derrier
 
 Et voilà le travail :
 
-![](./images/08.jpg)
+![Armure en skaï terminée, rembourrée et cloutée à intervalles réguliers](./images/08.jpg)
 
 Notez que cette armure de cuir n'est pas faites à partir du patron présenté plus haut. Par manque de temps, elle a été réalisée à partir d'un patron rectangulaire. Tout en étant moins joli, cela simplifie encore plus les choses et conserve tout de même un bel effet en GN.
 

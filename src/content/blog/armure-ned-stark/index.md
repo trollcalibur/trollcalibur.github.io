@@ -14,11 +14,11 @@ Dans cette FT sera expliquée la technique pour "reproduire" l’armure que port
 
 L’armure en question ressemble à ceci :
 
-[![](./images/01.jpg)](/images/legacy/6938/01.jpg)[![](./images/02.jpg)](/images/legacy/6938/02.jpg)
+[![Ned Stark dans Game of Thrones, plastron de cuir à lamelles rivetées en losange](./images/01.jpg)](/images/legacy/6938/01.jpg)[![Ned Stark en pied dans Game of Thrones, armure de cuir longue et ceinturée](./images/02.jpg)](/images/legacy/6938/02.jpg)
 
 Le résultat final ressemble à ceci :
 
-[![](./images/03.jpg)](/images/legacy/6938/03.jpg)[![](./images/04.jpg)](/images/legacy/6938/04.jpg)[![](./images/05.jpg)](/images/legacy/6938/05.jpg)
+[![Armure terminée portée, lamelles rivetées en losange sur cuir clair, vue de trois quarts](./images/03.jpg)](/images/legacy/6938/03.jpg)[![Armure terminée portée avec ceinture et épée, vue de face](./images/04.jpg)](/images/legacy/6938/04.jpg)[![Dos de l'armure terminée, sangles et boucles aux épaules et sur les flancs](./images/05.jpg)](/images/legacy/6938/05.jpg)
 
 ## Le matériel nécessaire
 
@@ -28,22 +28,22 @@ Afin de faire cette armure vous aurez besoin du matériel suivant :
 - Une règle (métallique de préférence)
 - Un troussequin (facultatif, mais très pratique pour couper les lamelles et les sangles). Un troussequin ressemble à ceci :
 
-![](./images/06.png)
+![Troussequin en bois pour découper sangles et lamelles](./images/06.png)
 
 En gros c’est un cutter millimétré qui permet de découper des sangles entre 1cm et 10cm.
 
 - Un poseur de rivet
 
-![](./images/07.jpg)
+![Poseur de rivet en métal](./images/07.jpg)
 
 - Un marteau
 - Un emporte-pièce à frapper
 
-![](./images/08.jpg)
+![Jeu d'emporte-pièces à frapper de différents diamètres](./images/08.jpg)
 
 - Un emporte-pièce révolver (facultatif, la version "démultiplication de force" est top ^^)
 
-![](./images/09.jpg)
+![Emporte-pièce révolver à manches rouges](./images/09.jpg)
 
 ## La matière première
 
@@ -60,7 +60,7 @@ Dans mon cas j’ai utilisé du cuir nubuck de 2.5mm d’épaisseur avec une cou
 
 Voici le patron (à l’échelle à quelques cm près) :
 
-[![](./images/10.jpg)](/images/legacy/6938/10.jpg)
+[![Patron coté de l'avant et du dos de l'armure](./images/10.jpg)](/images/legacy/6938/10.jpg)
 
 Comme vous pouvez le voir le dos est à peu près identique à l’avant à quelques détails près :
 
@@ -70,7 +70,7 @@ Comme vous pouvez le voir le dos est à peu près identique à l’avant à quel
 
 Pour vous donner une idée des tailles, je fais du L/XL et mesure 1.8m, avec un tour de taille de 95cm environ. Cependant il y a de la marge. Donc pour quelqu’un de plus mince il faudra revoir les dimensions, mais pour un tour de taille de 105cm ça devrait passer. Lorsque je porte uniquement une chemise le recouvrement des deux parties est maximum, mais elles ne se chevauchent pas :
 
-![](./images/11b.png)
+![Flanc de l'armure portée : languettes au recouvrement maximum, tassettes sans chevauchement](./images/11b.png)
 
 Avec un gambison il y aura encore de la marge. Si on fait le calcul par rapport au patron j’ai 10cm de recouvrement de chaque côté, soit une marge de 20cm (disons 15 pour être sûr).
 
@@ -79,7 +79,7 @@ Avec un gambison il y aura encore de la marge. Si on fait le calcul par rapport 
 - Dessiner le patron sur le cuir prévu pour la base (au dos bien sûr ^^)
 - Découper le cuir avec le cutter. Cela devrait donner quelque chose du genre (ici avec des lamelles)
 
-[![](./images/12.png)](/images/legacy/6938/12.png)
+[![Avant de l'armure découpé dans le cuir, lamelles rivetées en losange](./images/12.png)](/images/legacy/6938/12.png)
 
 - Dans la peau faite pour les lamelles faire un premier bord bien droit avec le cutter
 - Avec le troussequin découper les bandes de 10cm à débiter ensuite en lamelles de 10\*5cm
@@ -89,11 +89,11 @@ Avec un gambison il y aura encore de la marge. Si on fait le calcul par rapport 
     - Lors du repérage souvenez-vous de l’emplacement des lamelles sinon ça ne collera pas ensuite.
     - Pour l’espacement entre les lamelles j’ai dû mettre 15mm dans l’axe des 10cm, et 8mm dans l’axe des 5cm
 
-![](./images/13.png)
+![Gros plan des lamelles rivetées, espacements de 15 mm et 8 mm indiqués](./images/13.png)
 
 - Positionner les rivets. Pour ma part j’ai utilisé des rivets « double cap » de ce genre :
 
-![](./images/14.jpg)
+![Rivet double cap en deux parties](./images/14.jpg)
 
 Cela permet d’avoir un intérieur sans bord coupant. De plus ces rivets se "clipsent" et on peut donc faire des essais sans avoir à les mater.
 

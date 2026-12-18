@@ -17,7 +17,7 @@ Il arrive souvent qu’après un GN animé nos épées se détériorent au nivea
 Voici une méthode qui permet une réparation plus simple et plus durable. Elle peut même être utilisée lors de la construction des épées, bien que je conseille une autre méthode (Cf. article Trollcalibur à ce sujet).
 
 1.  Au niveau de la pointe, à l’endroit exact où vous sentez le bout de l’armature, percez la lame pour mettre à jour l’armature sur 4 cm environ selon un rectangle. Vous devez avoir au moins 1.5 cm de vide autour de l’armature.
-    ![](./images/0004001.gif)
+    ![Schéma de la pointe de lame ouverte en rectangle autour du bout de l'armature](./images/0004001.gif)
 2.  Soyez méticuleux, toute la subtilité de la méthode réside dans la précision chirurgicale avec laquelle vous ouvrirez la lame. Pour cette partie du travail, les outils électriques type DREMEL (mini fraises et têtes à poncer) permettent un travail propre et précis, mais sinon, un bon cutter et une pince à épiler feront l’affaire.
 3.  Lorsque la pointe de l’armature apparaît, nettoyez un minimum la pointe et l’intérieur de la découpe avec du papier de verre. Si vous aviez renforcé la pointe avec une quelconque matière (tissu, mousse….), ôtez le tout, l’armature doit être à nu.
 4.  Placez d’un coté du trou réalisé un morceau de ruban adhésif afin de le boucher. Prévoyez large, le morceau de ruban doit épouser la forme de la lame et tenir relativement bien. N’utilisez pas de ruban trop fort non plus, il ne pourrait pas être enlevé proprement par la suite (ce qui est le but).

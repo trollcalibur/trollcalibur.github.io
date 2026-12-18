@@ -28,19 +28,19 @@ Lui donner la forme général du casque souhaité.
 
 (dans mon cas je suis parti sur une forme approchante les casque de pilote viper de Battlestar galactica)
 
-![](./images/IMG_0002.jpg)
+![Casque de pilote argenté à visière, barré d'un filigrane Photobucket](./images/IMG_0002.jpg)
 
 Il n'est pas nécessaire de sculpter les détail ou d'obtenir une forme très lisse.
 
 Ensuite, recouvrez la face gauche (ou droite) de ruban adhésif.
 
-![](./images/trace_U0301_parties_casque.jpg)
+![Forme du casque couverte de ruban adhésif, contours des pièces tracés au feutre](./images/trace_U0301_parties_casque.jpg)
 
 Tracez au feutre sur le scotch, les contour des morceaux du casque (voir ci-dessus).
 
 Découpez chaque morceau au cuter, en suivant le tracé et décollez chaque pièce une à une après découpe.
 
-![](./images/de_U0301coupagepatronscotch1.jpg) ![](./images/de_U0301coupagepatronscotch2.jpg)
+![Pièce de scotch découpée au cuter et décollée de la forme du casque](./images/de_U0301coupagepatronscotch1.jpg) ![Autre pièce de scotch décollée, prête à être collée sur une feuille](./images/de_U0301coupagepatronscotch2.jpg)
 
 Collez chaque morceau de scotch sur une feuille A4
 
@@ -52,7 +52,7 @@ Photocopiez chaque pièce et découpez pour obtenir un patron papier du casque. 
 
 Reportez ce patron sur une plaque de mousse en tentant de réduire au maximum les espaces entre les pièces, pour ne pas gâcher de mousse.
 
-![](./images/patronmoussecasque.jpg)
+![Pièces du patron tracées sur une plaque de plastazote bleue](./images/patronmoussecasque.jpg)
 
 Pour avoir le patron du coté Droit (ou gauche) symétrique, il suffit de retourner le patron symétrique pour obtenir la pièce symétrique. Il vaut mieux marquer chaque pièce de la lettre D (droite) ou G (gauche) pour éviter les erreurs de collage ou de découpe.
 
@@ -64,23 +64,23 @@ Attention, si 2 pièces doivent se rejoindre en faisant un angle, il faut couper
 
 Vous obtenez l'ébauche du casque en relief.
 
-![](./images/Casquemousse2.jpg)
+![Ébauche du casque en plastazote bleu assemblée, tenue devant le visage](./images/Casquemousse2.jpg)
 
 Reporter la pièce correspondant à la visière transparente sur un morceau de feuille plastique transparente (du PVC 900 micron dans cet exemple) en ajoutant une marge de 2 cm tout autour. Cette marge servira au collage de la visière sur le casque.
 
 Sur l'ébauche du casque en mousse, encoller à la colle néoprène le bord du trou (coté intérieur du casque) destiné à recevoir la visière et la marge laissé sur la visière en plastique : collez après séchage. Attention ce collage est délicat.
 
-![](./images/Casque_visie_U0300re_profil.jpg)
+![Casque en mousse bleue avec visière transparente collée, vue de trois quarts](./images/Casque_visie_U0300re_profil.jpg)
 
 Rajouter des détails sur le casque avec des morceaux de plastazote et des éléments en mousse divers collé à la néoprène.
 
 Il faut ensuite peindre la mousse. vous pouvez utiliser de la peinture élastomère (sikafil ou Dip étanche) incolore. N'oubliez pas que la peinture élastomère incolore doit être teinté dans la masse avant usage et qu'il faut lui ajouter 5% d'eau pour la rendre moins pâteuse. La première couche est teinté avec de l'encre de Chine additionnée à la peinture élastomère pour créer une sous couche unifiante. la deuxième couche est teinté dans la masse avec de la peinture ou des pigments métal. Normalement, il vaut mieux faire 2 ou 3 couches de peinture métallisé, mais dans cet exemple, c'est le manque de temps qui ne m'a fait metre qu'une couche... ce qui explique d'ailleurs que les finitions ne soit pas terrible.
 
-![](./images/casquefini.jpg)![](./images/casquefiniprofil.jpg)
+![Casque terminé peint en gris métallisé, porté, vue de face](./images/casquefini.jpg)![Casque terminé peint en gris métallisé, vue de profil](./images/casquefiniprofil.jpg)
 
 Par contre, le casque ne tient pas bien sur la tête en l'état : il faut fabriquer une "araigné" comme dans les casque de chantier pour que le casque soit bien calé sur la tête du PJ. pour ce faire, j'ai fabriqué une structure  composé de 3 bandes de tapis mousse collée perpendiculaire ment l'une à l'autre. la première bande entoure le front et l'arrière en formant un anneau (frontale) , la deuxième bande (têtière) forme un U, passe par le sommet du crâne et est fixé par de la colle perpendiculairement à la frontale. les deux extrémités du U de la têtière arrive à l'oreille : ces 2 extrémité sont alors collés par une 3e bande perpendiculairement, un peu plus large et qui assure le maintien de la nuque. Une fois que la structure est adapté au porteur sur sa tête, on peut la coller à la néoprène dans le casque :
 
-![](./images/calagete_U0302te.jpg)
+![Intérieur du casque avec l'araignée en bandes de tapis mousse collée](./images/calagete_U0302te.jpg)
 
 Notez que, toujours par manque de temps, je n'ai pas fait de finition à l'intérieur du casque : il convient de peindre en noir ou de recouvrir de tissu noir l'intérieur pour que le tapis mousse ne soit pas visible par la visière.
 

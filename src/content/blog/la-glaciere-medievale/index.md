@@ -17,7 +17,7 @@ Vous voulez des bières fraîches pendant vos GN mais vous trouvez les glacière
 -   une plaque de mousse de polyuréthane de 3cm à 4cm d'épaisseur (c'est le meilleur isolant existant, ça se trouve dans les magasins de matériaux type "point P", dans les 20 euros la plaques de 1m\*1.50m)
 -   du scotche d'isolation aluminium
 
-![](./images/01.jpg)  ![](./images/02.jpg)
+![Plaque de mousse de polyuréthane, vue de la tranche](./images/01.jpg)  ![Rouleau de scotch d'isolation aluminium](./images/02.jpg)
 
 Mousse PU en plaque                                          Scotch d'isolation aluminium
 
@@ -31,9 +31,9 @@ Enfin, on recouvre le tout de scotche d'aluminium pour fignoler l'isolation et a
 
 ## La glacière telle que tout le monde la verra
 
-![](./images/03.jpg)
+![Glacière médiévale fermée : coffre en bois à ferrures noires](./images/03.jpg)
 Pour le couvercle : la plaque d'isolation tiens par calage dans le couvercle qui a une forme adequate.
 
-![](./images/04.jpg)
+![Glacière ouverte : intérieur et couvercle isolés et recouverts de scotch aluminium](./images/04.jpg)
 
 Au GN de la faille 2003, au bout de 4 jours de canicule : j'avais encore des glaçons!

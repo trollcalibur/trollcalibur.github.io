@@ -52,13 +52,13 @@ Le silicone polyaddition, matériaux du masque au final, ne supporte pas certain
 Comme toute les plastilines, la Chavant se ramolie à la chaleur et est réutilisable à l'infini : c'est donc un investissement peu couteux sur la durée. Compter 12,5 euro par pain de 906 g (2 livres).
 N'oubliez pas que le silicone utilisé pour le masque est mou et élastique : ne modelez donc pas d' extentions imposantes comme de grandes cornes par exemple... au final le silicone s'affaisserait sous le poids. De la même façon, attention au risque de déséquilibre entre la gauche et la droite ou entre  l'avant et l'arrièrere : si le déséquilibre est trop important le masque risque de glisser du coté le plus lourd lorsque vous le porterez. Il est néanmoins possible de palier à ces en incluant un casque armature sous le masque, mais le modelage doit se faire par dessus l'armature en question déjà monté sur le buste en plâtre.
 
-![](./images/supportplatre.jpg)
+![Buste en plâtre servant de support, annoté de tracés au crayon](./images/supportplatre.jpg)
 
 Commencez par recouvrir tout le buste en plâtre avec 1 à 2 cm de plastiline, sauf la bouche et les yeux qui doivent rester apparent (il faudra bien voir et respirer une fois dans le masque). Le plus simple est de faire des petites boulettes de Chavant réchaufées une à une dans la main et appliqué d'une pression du pouce sur le plâtre : un lissage rapide avec les doigts permet de faire fusionner les boulettes entre elles. Autre solution, si l'ambiance est froide, et donc la chavant dure, utilisez une étuve (un four électrique règlé sur 45 °C convient très bien) pour la ramollir et pour l'appliquer plus vite. Attention si la Chavant est liquide, elle est très chaude et donc il ne faut pas la toucher à main nue sous peine de se brûler. Notez que les fours à micro-onde ne font pas chauffer et fondre la Chavant, donc à éviter.
 
 Une fois cette première couche appliquée, tracez dessus l'emplacement de chaque grandes masses à ajouter avec une pointe. Évaluez le volume nécessaire (mieux vaut un excès que pas assez) de chavant et appliquez le sur les zones tracées : pour controler l'épaisseur, il est possible appliquer de plaques de chavant réalisées au rouleau à patisserie (8 euro) ou au laminoire à pâte (15 euro)... et on contrôle la forme en utilisant des gabaris en papier pour découper la forme souhaité dans la plastiline. Pour les zones symétriques, utilisez le même volume à droite et à gauche (quitte à peser les 2 morceaux si vous n'avez pas le compas dans l'oeil) et retourner vos gabari papier pour obtenir la forme en symétrie axiale.
 
-![](./images/e_bauchersculpture.jpg)
+![Personne travaillant l'ébauche du masque en plastiline sur le buste](./images/e_bauchersculpture.jpg)
 
 Lisser à l'ébauchoir. Vérifiez régulièrement la symétrie vu du haut, du bas, de face et de l'arrière.
 Enlever grossièrement la matière en excès en raclant avec des mirettes (passer régulièrement de gauche à droite pour conserver la symétrie). Atténuer les traces laissé par les mirettes avec un ébauchoir ou une spatule. Boucher les petits trous qui ont pu apparaitre ou si certaines partie du visage sont trop maigre, ajoutez de la matière. Lisser au maximum la surface aux doigts et à la spatule. Vérifiez une dernière fois que la symétrie est correcte : utilisez un miroir pour cela... les défauts de symétries sont plus flagrant quand on observe l'image inversée).
@@ -70,13 +70,13 @@ commencer par appliquer avec un petit pinceau brosse de l'essence F : après que
 La nature des textures est très variable selon le thème de votre sculpture. Est une peau humaine ? Écailleuse ? À l'aspect de minéral ?...
 En général, les textures sont appliquées en 2 ou 3 couches successives, de la plus grossière et profonde en premier et jusqu'à la dernière, légère et superficielle. Entre 2 couches de texture, on applique un peu d'essence F avec un pinceau souple à aquarelle pour que les 2 couches de texture se fondent l'un dans l'autre et pour gommer la marque des outils ou des tampons. Une texture peut être obtenu en striant, en grattant, en perçant ou en collant des boulettes de chavant, avant d'appliquer l'essence F. on obtient aussi des textures en tapotant la surface avec des matoirs du commerce ou avec des tampons fabriqués ou improvisés (morceau de caillou par exemple): l'angle, la force et le pivotement du tampon permet de varier le motif selon la zone texturé.
 
-![](./images/texturesculptureface.jpg)
+![Sculpture du masque en plastiline texturée, vue de face](./images/texturesculptureface.jpg)
 
-![](./images/texturesculptureprofil.jpg)
+![Sculpture du masque en plastiline texturée, vue de trois quarts](./images/texturesculptureprofil.jpg)
 Ma méthode pour fabriquer un tampon est de faire fondre une noix « d' utile plast » (plastique à bas point de fusion) sur l'extrémité d'un abaisse langue en bois, puis d'appliquer ce plastique encore mou sur une surface texturé (préalablement humidifié) en faisant rouler le tampon en plastique dessus : un passage sous l'eau froide fige le plastique et le rend très dur. Exemple de surface utilisables : peau d'orange, béton abimé, roche,...
 la dernière couche de texture est très superficielle et elle ne survivrait pas à un lissage à l'essence F, c'est pourquoi il ne faut pas lisser la dernière couche de texture (sauf si une partie du masque est censée être très lisse et sans texture). Les outils utilisé pour les textures de finition sont souvent une éponge à barbe, un pinceau brosse, une aiguille, etc... mais ces outils génèrent des micro bouloches collantes et inesthétiques en surface. Le seul moyen de s'en débarrasser est de poudrer préalablement la surface au talc (ou à la poudre libre de maquillage) et d'éliminer talc et boulettes qui s'aglomèrent avec un pinceau à poudre au fur et à mesure du texturage. On élimine le talc excédentaire en soufflant sur la sculpture.
 
-![](./images/texturefineprofil.jpg)
+![Texture fine de finition sur la sculpture du masque, vue de profil](./images/texturefineprofil.jpg)
 Si la surface doit être mat on peut s'arrêter là... mais si on veut une surface brillante, il faut passer délicatement la surface de la structure au sèche cheveux ou au décapeur thermique (de loin) : sous l'action de la chaleur, les corps gras de la Chavant migrent en surface et rendent la surface brillante. Attention, si la chavant est trop chauffée, les détails vont se brouiller, voir si vous êtes maladroit, la chavant va devenir liquide et se mettre à couler testez sur un bout de chavant avant de le faire sur votre sculpture). Un surface brillante ne le reste pas très longtemps : dépêchez vous de la mouler sous peine que la poussière athmosphérique les rendent à nouveau mat... attendez néanmoins d'être sur que la surface de la structure ne sois plus molle (un passage au frigo est possible).
 
 **IV. Moulage en résine stratifié :**
@@ -93,15 +93,15 @@ IV.2 Préparation du moulage :
 Il est crucial de réfléchir où faire passer le Plan de joint (tracé imaginaire séparant 2 partie d'un moule). Si possible, il faut le faire passer par un endroit discret... et si ce n'est pas possible, il faut que moule soit parfait pour que le plan de joint soit invisible.
 Avant d'appliquer la résine, il faut préparer la sculpture. On fabrique des « murets » en argile (1cm de large, 4 cm de haut) humide qui suivent le tracé du plan de joint (et le tour de la base de la sculpture) : Attention de ne pas laisser de trou ou fente à l'interface argile et chavant.
 
-![](./images/Argile.jpg)\->![](./images/fabricationmuretargile.jpg)
+![Pain d'argile pour les murets du plan de joint](./images/Argile.jpg)\->![Bandes d'argile découpées pour fabriquer les murets](./images/fabricationmuretargile.jpg)
 
-![](./images/placementmuretargile.jpg)
+![Murets d'argile placés le long du plan de joint de la sculpture](./images/placementmuretargile.jpg)
 
 La moitié de votre sculpture est maintenant délimitée par des murets d'argile. N'attendez pas pour commencer le moule : l'argile durcirait et serait difficile à enlever sans endommager la sculpture en chavant .
 IV.3 Application du Gelcoat
 En moulage stratifié, il faut commencer par un « gelcoat », c'est à dire une couche de résine thixotropée sans renforts. Cette couche sert à prendre les détails de la structure, mais la solidité du moule viendra surtout des couches suivante contenant des renforts fibre de verre. Le gel coat est thixotropé pour pouvoir être appliqué sans couler comme de l'eau et être d'une épaisseur relativement constante. La résine acrylique peut être thixotropée grâce à un additif spécial (3 gouttes suffisent pour 150 g de résine)...ou il faut ajouter une charge en poudre (carbonate de calcium ou poudre de silice par exemple) pour rendre la résine pâteuse. Attention néanmoins, une résine trop thixo risque d'emprisonner des bulles d'air qui deviendron des défauts au démoulage. le plan de joint délimité par le mur d'argile doit aussi voir une de ses face recouvert de gel coat (il forme une cornière en L vue en coupe).
 
-![](./images/1erepartiemouleface.jpg)
+![Première moitié du moule en résine acrylique appliquée contre le muret d'argile](./images/1erepartiemouleface.jpg)
 
 IV.4 Stratification :
 Attendre 1 à 3 heures avant que la résine polymérise (solide au toucher) selon la température, puis  appliquez les couches de résine + renfort. Il y a plusieurs renfort plus ou moins compatible avec la résine acrylique : les tissus tissé conviennent si les mailles sont assez lâches, en revanche les mat de verre (surtout les grammages élevés) qui sont des fibres de longueur constante foulées (un peu comme le feutre) posent probléme avec cette résine : il y a un liant qui maintient les fibre ensemble, mais la résine acrylique ne dissous pas ce liant et elle est plus pâteuse que les autres résine, du coup la résine peut avoir du mal à imbiber le cœur de la fibre. La solution est de froisser de ses mains le mat de verre, ce gqui émiette le liant et transforme le mat de verre « plat » en « choucroute » de mat de verre, qui laisse bien mieux pénètrer la résine lors de l'application. Les mat de verre de très faible grammage n'ont pas besoin de subir cet préparation :  il sont tellement fin que même la résine acrylique l'imbibe à cœur sans difficulté.

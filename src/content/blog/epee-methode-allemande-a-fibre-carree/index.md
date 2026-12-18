@@ -30,78 +30,78 @@ Petites notes de vocabulaire:
 
 2 : La pointe de la lame
 
-![](./images/01.jpg)
+![Schéma 3D : fibre carrée, bloc de plastazote et bloc d'evazote avant collage en bout de fibre](./images/01.jpg)
 Collez sur le bout de votre fibre de verre 1 morceaux de Plastazote (10mm sur 12mm et 50mm de longueur) ensuite collez un morceaux  d'Evazote de la même taille.
 
-![](./images/02.jpg)
+![Schéma 3D : plastazote et evazote collés bout à bout au bout de la fibre carrée](./images/02.jpg)
 Utilisez de la colle néoprène ou colle de contact en respectant le temps d'attente.
 
-![](./images/03.jpg)
+![Schéma 3D : fines bandes de mousse de caoutchouc encollées, prêtes à poser de chaque côté](./images/03.jpg)
 Collez sur les 2 cotés une fine bande de mousse de caoutchouc en laissant 25mm libre sur le dessus au niveau de l'Evazote.
 
-![](./images/04.jpg)
+![Schéma 3D : bandes de mousse de caoutchouc collées sur les deux côtés de la fibre](./images/04.jpg)
 C'est collé !!!
 
-![](./images/05.jpg)
+![Schéma 3D : bandes de plastazote encollées, prêtes à poser sur le caoutchouc de chaque côté](./images/05.jpg)
 Collez de chaque coté sur la bande de mousse de caoutchouc une bande de 10mm de Plastazote.
 
-![](./images/06.jpg)
+![Schéma 3D : bandes d'evazote latérales encollées, prêtes à poser de chaque côté](./images/06.jpg)
 Ensuite collez de chaque coté une bande d'Evazote dont l'épaisseur sera en rapport avec l'épaisseur de votre lame (10mm minimum et recommandé).
 
-![](./images/07.jpg)
+![Schéma 3D : bandes d'evazote collées sur les côtés, vue du dessus de l'assemblage](./images/07.jpg)
 C'est collé !!!
 
-![](./images/08.jpg)
+![Schéma 3D : bande de mousse de caoutchouc collée sur le dessus, pointe d'evazote laissée libre](./images/08.jpg)
 Collez sur le dessus et le dessous une bande de mousse de caoutchouc d'une largeur de 12mm+16mm (28mm) placé comme sur l'image en laissant toujours 25mm de l'Evazote libre à la pointe.
 
-![](./images/09.jpg)
+![Schéma 3D : bande de cuir encollée, prête à poser sur le dessus de l'assemblage](./images/09.jpg)
 Collez sur le dessus et le dessous une bande de cuir de 12mm+20mm (32mm) comme sur le dessin.
 
-![](./images/10.jpg)
+![Schéma 3D : bande de cuir collée sur le dessus de la lame](./images/10.jpg)
 C'est collé !!!
 
-![](./images/11.jpg)
+![Schéma 3D : plaques d'evazote de 10 mm prêtes à coller dessus et dessous](./images/11.jpg)
 Collez en dessous et au dessous une plaque d'Evazote de 10mm d'épaisseur (avec 6mm d'épaisseur minimum possible dixit Schatzkammer).
 
-![](./images/12.jpg)
+![Schéma 3D : plaque d'evazote collée sur le dessus de la lame](./images/12.jpg)
 C'est collé au dessus !!!
 
-![](./images/13.jpg)
+![Schéma 3D : plaque d'evazote collée en dessous, bloc de lame complet](./images/13.jpg)
 C'est collé en dessous !!!
 
-![](./images/14.jpg)
+![Schéma 3D : découpe de la pointe de la lame au cutter suivant un tracé courbe](./images/14.jpg)
 Coupez la pointe de votre lame.
 
-![](./images/15.jpg)
+![Schéma 3D : bloc de lame avec la pointe arrondie découpée](./images/15.jpg)
 C'est coupé !!!
 
-![](./images/16.jpg)
+![Schéma 3D : lame mise en forme, tranchants biseautés et pointe effilée](./images/16.jpg)
 Travaillez la forme de votre lame.
 
 2 : La garde - 1ere solutions
-![](./images/17.jpg)
+![Schéma 3D de la garde, première solution : couches de plastazote, cuir et evazote](./images/17.jpg)
 Comme sur le dessin donc. Plastazote 10mm interne sur lequel vous collez du cuir et ensuite 10mm d'Evazote.
 
-![](./images/18.jpg)
+![Schéma 3D : couches de la garde collées en un seul bloc](./images/18.jpg)
 C'est collé !!!
 
-![](./images/19.jpg)
+![Schéma 3D : trou carré percé au centre du bloc de garde](./images/19.jpg)
 Vous faites un trou.
 
-![](./images/20.jpg)
+![Schéma 3D : fibre carrée passée dans la garde et insérée dans le manche](./images/20.jpg)
 Vous mettez la fibre dans le manche et collez le tout bien sur.
 
-![](./images/21.jpg)
+![Schéma 3D : garde et manche assemblés sur la fibre, première solution terminée](./images/21.jpg)
 Et voila !!!
 
 2 : La garde - 2ieme solutions
-![](./images/22.jpg)
+![Schéma 3D de la garde, deuxième solution : plastazote collé de chaque côté de la fibre](./images/22.jpg)
 Collez un morceau de Plastazote 10mm de chaque cote de la fibre.
 
-![](./images/23.jpg)
+![Schéma 3D : couches de cuir ajoutées dessus et dessous la garde](./images/23.jpg)
 Collez du cuir en dessous et au dessus.
 
-![](./images/24.jpg)
+![Schéma 3D : garde terminée avec l'evazote de 10 mm collé en surface](./images/24.jpg)
 Collez de l'Evazote 10mm. Et voila !!!
 
 3 : Avantages de la méthode

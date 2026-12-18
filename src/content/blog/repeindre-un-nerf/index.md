@@ -35,25 +35,25 @@ Il va s'agir de re-sculpter votre objet ! En toute logique, il devrait arborer e
 
 Commencez par les faire sauter d'un bon coup de Dremel.
 
-![](./images/01.jpg)
+![Inscriptions en relief du Nerf Recon CS6 meulées à la Dremel](./images/01.jpg)
 
 Ne faites pas dans la dentelle, veillez seulement à ne pas passer au travers du plastique. Une fois que c'est fait, on affine avec un peu de papier de verre et un poil d'huile de coude. Insistez bien surtout. Et n'hésitez pas à y remettre un coup de dremel pour obtenir de belles surfaces bien planes.
 
-![](./images/02.jpg)
+![Ponçage au papier de verre des zones meulées du lanceur](./images/02.jpg)
 
 Et quand vous êtes satisfait, on passe à la finition : la laine d'acier.
 
-![](./images/03.jpg)
+![Finition du corps du pistolet à la laine d'acier](./images/03.jpg)
 
 Vous devriez obtenir une belle surface presque aussi lisse que l'original.
 
 Maintenant que la structure du jouet est débarrassée de tous ces détails disgracieux, customisons un peu notre engin, en commençant par la Dremel.
 
-![](./images/04.jpg)
+![Cercles en relief du rail gris fraisés à la Dremel](./images/04.jpg)
 
 Laine d'acier...
 
-![](./images/05.jpg)
+![Rail gris du lanceur frotté à la laine d'acier, image en partie corrompue](./images/05.jpg)
 
 Voilà qui est fait ! Votre joli pistolet est tout propre... mais il pique à l'œil. Donc, on enchaîne.
 
@@ -65,32 +65,32 @@ Repérez les vis, et avec votre petit tournevis, mettez-vous calmement au travai
 Procédez avec logique, en commençant par les pièces les plus extérieures.
 Attention aux pièces mobiles qui peuvent cacher des vis.
 
-![](./images/06.jpg)
+![Dévissage du canon du Recon au tournevis cruciforme](./images/06.jpg)
 
 Méfiez-vous des ressorts, il y en a de tout petits à bien des endroits ! Quand vous ouvrez, faites-le en douceur.
 
-![](./images/07.jpg)
+![Canon ouvert : deux demi-coques jaunes, tube orange et petites pièces](./images/07.jpg)
 
 Et méfiez-vous aussi des mécaniques pièges, comme les petits loquets d'assemblages du "Recon" par exemple.
 
-![](./images/08.jpg)
+![Pièce jaune du lanceur avec loquet d'assemblage piège](./images/08.jpg)
 
 Non seulement les vis ne sont pas expressément visibles, mais en plus, il y a un micro-ressort !
 
-![](./images/09.jpg)
+![Loquet démonté de la crosse avec ses vis et son micro-ressort](./images/09.jpg)
 
 Maintenant que vous avez enlevé toutes les vis en les classant par taille et par emplacement, on peut ouvrir le corps du lance-fléchettes, toujours avec soin.
 
-![](./images/10.jpg)
+![Corps du pistolet débarrassé de ses vis, prêt à être ouvert](./images/10.jpg)
 
 Ne perdez RIEN sinon, vous n'avez plus qu'à racheter un lanceur !
 
-![](./images/11.jpg)
+![Corps du lanceur ouvert montrant le mécanisme orange et le ressort](./images/11.jpg)
 
 Et enfin, achevez de démonter votre engin en en rangeant les pièces avec soin.
 Pensez aussi à prendre des photos ou des notes pour pouvoir le réassembler.
 
-![](./images/12.jpg)
+![Pièces du Nerf entièrement démonté et rangées](./images/12.jpg)
 
 Vous allez pouvoir passer à la peinture à proprement parler.
 
@@ -99,25 +99,25 @@ Vous allez pouvoir passer à la peinture à proprement parler.
 Cette fois, il s'agit de peindre notre pistolet.
 Commencez par vous préparer un endroit où bomber vos pièces sans danger pour le décor.
 
-![](./images/13.jpg)
+![Pièces disposées sur du papier journal pour la peinture en bombe](./images/13.jpg)
 
 Respectez la notice de votre bombe pour appliquer votre sous-couche. Soyez vigilant, ne laissez aucune trace apparente de cet horrible jaune.
 Personnellement, je préfère sous-coucher en noir. Les couleurs seront plus éclatantes.
 
-![](./images/14.jpg)
+![Pièces du lanceur couvertes de sous-couche noire en bombe](./images/14.jpg)
 
 Procédez par étape pour appliquer des couches fines et être sûr de ne rien oublier.
 La coque passée à la sous-couche :
 
-![](./images/15.jpg)
+![Coque et pièces du pistolet entièrement sous-couchées en noir](./images/15.jpg)
 
 Prenez votre scotch de peintre, votre scalpel et masquez avec soin les parties de l'engin que vous voudrez conserver dans la couleur d'origine.
 
-![](./images/16.jpg)
+![Demi-coque masquée au scotch de peintre découpé au scalpel](./images/16.jpg)
 
 Et un coup de bombe plus tard, on arrive à ça :
 
-![](./images/17.jpg)
+![Pièces masquées après le passage de la teinte métallisée en bombe](./images/17.jpg)
 
 Vous pouvez démasquer et attaquer les finitions.
 
@@ -126,27 +126,27 @@ Vous pouvez démasquer et attaquer les finitions.
 Pour peindre sur de la peinture en bombe bien sèche, l'acrylique est parfaite.
 Ça s'applique au pinceau, et avec un peu de pratique, vous pouvez faire des merveilles.
 
-![](./images/18.jpg)
+![Peinture acrylique argentée prélevée au pinceau dans une palette](./images/18.jpg)
 
 Vous connaissez la peinture sur figurine ? Et le "brossage à sec" ?
 
-![](./images/19.jpg)
+![Pinceau essuyé sur un mouchoir en papier pour le brossage à sec](./images/19.jpg)
 
 Pour ceux qui ne savent pas, le principe est d'imprégner votre pinceau de pigment, puis de l'assécher le plus possible jusqu'à ce qu'il semble sec. En brossant légèrement les reliefs, vous allez déposer une mince couche de pigment uniquement sur les arêtes.
 Et zou ! Vous allez faire péter les détails.
 
-![](./images/20.jpg)
+![Brossage à sec des reliefs du canon noir](./images/20.jpg)
 
 Le maquillage est terminé ? Parfait ! Maintenant, il s'agit de vernir votre engin.
 Je préconise la bombe, ça fait des couches plus fines.
 Mais surtout prenez votre temps, dans le cas contraire, vous risquez la catastrophe, les traces de doigt et les surfaces ternies.
 
-![](./images/21.jpg)
+![Pièces peintes et vernies en train de sécher](./images/21.jpg)
 
 C'est sec ? Vraiment sec ? Sec et archi sec ? Alors vous pouvez remonter, grâce à vos notes, votre petit pistolet.
 
-![](./images/22.jpg)
+![Remontage du mécanisme dans la coque repeinte](./images/22.jpg)
 
 Allez ! Avouez ! Il a meilleure allure comme ça, hein ?
 
-![](./images/23.jpg)
+![Nerf Recon CS6 remonté avec sa nouvelle peinture noire et métal](./images/23.jpg)

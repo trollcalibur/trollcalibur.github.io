@@ -32,6 +32,6 @@ Je vous présente ici ma méthode pour réaliser un fléau d'arme en latex plein
 7.  Découper ensuite des petits triangles de tapis de sol et les coller sur la balle.
 8.  Passer encore quelques couches de latex épaissi et du colorant et ça y est !!
 
-![](./images/0023001.jpg)
+![Fléau d'armes terminé : manche, chaîne en tronçons de gaine et balle à triangles de mousse](./images/0023001.jpg)
 
 Le tour est joué ! Vous avez devant vous le fléau d'armes tel qu'on le fabrique chez [Les Derniers de Solace](http://www.lesderniersdesolace.com/)

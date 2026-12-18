@@ -15,13 +15,13 @@ Ma technique est extrêmement basique et ne respecte sans doute aucune règle de
 
 J’ai utilisé cette méthode pour deux costumes, avec des mesures sensiblement différentes. Je donnerai dans ce tutorial les mesures de ces deux costumes, sachant que je mesure 1m70.
 
-![](./images/0106001.jpg)![](./images/0106002.jpg)
+![Robe de mage rouge ceinturée portée avec un masque de gobelin vert](./images/0106001.jpg)![Robe de mage noire à capuche portée avec un masque de gobelin vert](./images/0106002.jpg)
 
 Pour commencer, prenez un morceau de tissu d'au moins 2m80 de long pour 1m60 de large, c'est à dire deux fois ma taille de l'épaule au sol pour la longueur et l'envergure de mes bras pour la largeur.
 
 Je tiens à préciser qu'il n'est pas facile de trouver du tissu suffisamment large pour couvrir l'envergure des bras, mais ce système permet d'éviter d'avoir a coudre les manches : mes robes sont taillées en un seul morceau !
 
-![](./images/0106003.jpg)
+![Schéma du morceau de tissu de 280 cm sur 160 cm avec la ligne de pliage](./images/0106003.jpg)
 
 Pliez la longueur en deux (pliez sur les pointés).
 
@@ -29,15 +29,15 @@ Après avoir plié le tissu, découpez les deux épaisseurs de tissu selon le de
 
 Sur le dessin, j'ai indiqué en rouge les mesures de la robe rouge et en noir les mesures de la robe noire.
 
-![](./images/0106004.jpg)
+![Patron coté de la robe plié en deux, mesures de la robe rouge et de la robe noire](./images/0106004.jpg)
 
 Nous passons à la couture. Ce n'est pas bien compliqué, il suffit de coudre le long des lignes colorées de rouge.
 
-![](./images/0106005.jpg)
+![Schéma de la robe avec les lignes de couture des manches et des côtés en rouge](./images/0106005.jpg)
 
 La robe rouge a été cousue par quelqu’un qui s’y connais, la noire a été cousue n’importe comment par moi.
 
-![](./images/0106006.jpg)![](./images/0106007.jpg)
+![Robe rouge terminée portée bras écartés pour montrer les manches](./images/0106006.jpg)![Robe noire terminée portée bras écartés pour montrer les manches](./images/0106007.jpg)
 
 Les mesures de la robe rouge ne sont pas parfaites : les manches sont un peu trop longues et sont trop étroites à leur base. La robe est aussi un peu serrée au niveau de la poitrine ce qui la rend un peu difficile à enfiler et a enlever car la toile que j’ai utilisé n’est pas élastique.
 
@@ -45,6 +45,6 @@ La robe noire a profité de mon expérience sur la rouge. J’ai élargi le tors
 
 Vous noterez que cette robe se marie très bien avec ma capuche facile… qui permet par ailleurs de camoufler le col un peu trop large de ma deuxième robe. Une armure de cuir facile complètera aussi à la perfection cet ensemble, pour une protection optimale à moindre effort !
 
-![](./images/0106008.jpg)
+![Robe noire portée avec la capuche et une armure de cuir cloutée](./images/0106008.jpg)
 
 *Sardaar pour Trollcalibur*

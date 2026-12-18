@@ -12,7 +12,7 @@ vignette: "./images/01_l.jpg"
 ---
 Quand on joue un hobbit (eh oui, ça peut arriver)… c’est bien d’avoir les pieds poilus, un pantacourt, une jolie chemise aux couleurs chatoyantes, et une belle veste. Mais que serait le hobbit sans sa jolie petite maison ? Ou comment camoufler sa tente rapidement… hé oui car le hobbit est très bricoleur ;) (et ici en version 3 parties démontables réalisées en 2 jours)
 
-[![](./images/01_l.jpg)](/images/legacy/6761/01.jpg)
+[![Tente camouflée en maison de hobbit, porte ronde verte et petite barrière](./images/01_l.jpg)](/images/legacy/6761/01.jpg)
 
 ## Matériel
 
@@ -45,11 +45,11 @@ Quand on joue un hobbit (eh oui, ça peut arriver)… c’est bien d’avoir les
 
 Assembler les lattes de parquet pour avoir un rectangle de 80x200, tracer un cercle de 80cm de diamètre, le couper, et clouer les tasseaux pour obtenir ceci :
 
-![](./images/02.jpg)
+![Porte ronde en lattes de lambris renforcée de tasseaux cloués, vue de derrière](./images/02.jpg)
 
 Fixer la poignée et la partie mobile de la charnière pour obtenir ceci :
 
-![](./images/03.JPG)
+![Porte ronde avec sa poignée et la partie mobile de la charnière, avant peinture](./images/03.JPG)
 
 Enfin, peindre la porte en vert.
 
@@ -57,11 +57,11 @@ Enfin, peindre la porte en vert.
 
 Sur la plaque de contreplaqué, tracer 2 demi-cercles de diamètre 70cm à l’intérieur, et 100cm à l’extérieur.
 
-![](./images/04.gif)
+![Schéma de l'encadrement : demi-cercle de 70 cm intérieur et 100 cm extérieur](./images/04.gif)
 
 Couper les tasseaux en faisant ceci (vue de derrière) et clouer les 2 demi-cercles sur les tasseaux.
 
-![](./images/05.gif)
+![Schéma des tasseaux de l'encadrement vu de derrière, avec les demi-cercles](./images/05.gif)
 
 Fixer la 2ème partie de la charnière (le charnier) avec les 4 vis + écrous pour tenir la porte, puis vernir l’encadrement avec le vernis foncé.
 
@@ -69,15 +69,15 @@ Fixer la 2ème partie de la charnière (le charnier) avec les 4 vis + écrous po
 
 Avec les chutes des lattes de la porte, on doit pouvoir faire le dessus de la porte (rectangle de 20cm x 80cm) et rajouter des lattes de chaque côté pour obtenir ceci :
 
-![](./images/06.jpg)
+![Façade centrale en lattes autour de l'ouverture ronde de la porte](./images/06.jpg)
 
 Ensuite, assembler les autres lattes et les couper en triangle pour obtenir ceci :
 
-![](./images/07.jpg)
+![Partie latérale de la façade en lattes coupées en triangle](./images/07.jpg)
 
 Faire un « H » avec les tasseaux pour pouvoir assembler les 3 parties de la façade entre elles comme ceci (la partie la plus claire des tasseaux est la partie amovible) :
 
-![](./images/08.jpg)
+![Assemblage en « H » des tasseaux reliant deux parties de la façade](./images/08.jpg)
 
 Fixer les crochets sur le dessus de la façade, ça servira à accrocher la bâche de camouflage.
 
@@ -85,17 +85,17 @@ Fixer les crochets sur le dessus de la façade, ça servira à accrocher la bâc
 
 Limer toutes les lattes afin d’enlever d’éventuelles échardes. Couper les 2 pieds des montants de la porte en « V » afin de pouvoir les planter dans le sol, et vous devriez obtenir quelque chose comme ça :
 
-![](./images/09.jpg)
+![Façade de hobbit terminée avec porte ronde verte et encadrement verni](./images/09.jpg)
 
 ### Petits plus pour la décoration
 
 Pour ma part, j’ai fixé un support pour accrocher un porte-bougie comme ceci :
 
-![](./images/10.jpg)
+![Support de porte-bougie fixé à côté de la porte](./images/10.jpg)
 
 J’ai aussi mis 2 petites barrières en bois utilisées pour les jardins :
 
-![](./images/11.jpg)
+![Petite barrière de jardin en bois](./images/11.jpg)
 
 On peut aussi ajouter des fleurs en plastique, du lierre, etc.
 

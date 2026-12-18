@@ -48,7 +48,7 @@ Ici c'est principalement des choses liées au travail du cuir. Si vous êtes dé
 
 Découpez une pièce circulaire dans le cuir, le diamètre doit faire 2 ou 3cm de plus que la mesure prise sur votre propre crâne de la pointe d'une oreille à l'autre.
 
-![](./images/IM000157.JPG)
+![Disque de cuir végétal découpé](./images/IM000157.JPG)
 
 Ensuite, plongez cette pièce dans de l'eau tiède et laissez la jusqu'à ce que le cuir ait bu tout ce qu'il pouvait, qu'il soit bien souple.
 
@@ -56,15 +56,15 @@ Ensuite, plongez cette pièce dans de l'eau tiède et laissez la jusqu'à ce que
 
 Placez le disque de cuir humide au fond du creux à former, coté fleur (lisse) contre le platre, et travaillez aux vos deux pouces pour lui faire prendre au maximum la forme du moule. Vous allez avoir des plis, c'est normal.
 
-![](./images/IM000159.JPG)
+![Disque de cuir humide placé dans le creux à former en plâtre, avec ses plis](./images/IM000159.JPG)
 
 Travaillez ces plis pour un avoir le minimum puis entaillez le plus gros d'un seul coup de cutter le plus droit possible et faites se chevaucher les deux parties du pli. Retravaillez encore le cuir avec vos deux pouces pour parvenir au resultat ci-dessous.
 
-![](./images/IM000160.JPG)
+![Cuir retravaillé épousant le fond du creux à former, pli entaillé](./images/IM000160.JPG)
 
 Epongez du mieux que vous pouvez le cuir avec un linge sec de façon à enlever le surplus d'eau. Pour terminer d'éponger et maintenir la pression contre les parois du moule, bourrez de papier journal.
 
-![](./images/IM000161.JPG)
+![Creux à former bourré de papier journal pour maintenir le cuir](./images/IM000161.JPG)
 
 Laissez comme ça pendant 24h le temps que l'eau soit bien absorbée.
 
@@ -76,7 +76,7 @@ Une fois la forme désirée atteinte, servez-vous de l'épaisseur du cuir chevau
 
 Utilisez des serre-livres pour maintenir la pièce dans la forme voulue et les deux bords de la découpe en pression l'une contre l'autre. Vous allez obtenir une pièce ovale ressemblant à ceci :
 
-![](./images/IM000162.JPG)
+![Bol de cuir ovale maintenu entre deux serre-livres pendant le séchage](./images/IM000162.JPG)
 
 Laissez sécher complétement, jusqu'à ce que le cuir soit redevenu totalement rigide.
 
@@ -88,33 +88,33 @@ Masquage de la découpe
 
 Je voulais masquer l'entaille faite dans le casque. J'ai utilisé une pièce de cuir préalablement découpée, percée à la pince emporte pièce, et teinte que j'ai centré au dessus de l'entaille à l'aide d'un seul rivet. Le rivet n'est pas trop sérré de façon à ce que la pièce puisse encore tourner autour.
 
-![](./images/IM000183.JPG)
+![Pièce de cuir teinte percée, centrée sur l'entaille du casque par un rivet](./images/IM000183.JPG)
 
 De là, reportez l'emplacement des trous dans le cuir du casque à l'aide d'une alène de sellier. Une fois tous les emplacements marqués, faites tourner la pièce de façon à pouvoir utiliser la pince emporte-pièce. Vous pouvez aussi utiliser des emporte-pièces à frapper, mais dans ce cas utilisez une surface adéquate pour caler le casque et frapper. Puis rivetez complétement.
 
-![](./images/IM000185.JPG)
+![Pièce centrale entièrement rivetée sur le bol de cuir](./images/IM000185.JPG)
 
 Je pensais m'en tenir à cette étape et garder le casque tel quel. Mais cette pièce centrale avait un rendu bizarre. Peut être que la couleur tranchait trop ... ou que le cuir était trop épais ... ou que la forme n'était pas tout à fait adaptée à une utilisation purement ornementale. Alors j'en ai rajouté ...
 
 Tout le tour du casque j'ai ajouté une bande de cuir de même couleur que cette pièce centrale, préalablement teinte donc, et préalablement percée. Selon la même méthode que précédement, l'emplacement des trous est reporté à l'aide de l'alène de sellier et le casque percé à la pince emporte-pièce.
 
-![](./images/IM000188.JPG) ![](./images/IM000189.JPG)
+![Bande périphérique débordant légèrement sur la pièce centrale](./images/IM000188.JPG) ![Report des trous de la bande périphérique sur le casque à l'alène](./images/IM000189.JPG)
 
 Vous pouvez voir sur la photo de gauche ci-dessus que la bande de cuir déborde légèrement par dessus la pièce d'ornementation centrale. C'est voulu et ce sera retaillé au plus juste d'un coup de cutter une fois la bande périphérique totalement rivetée. La même méthode est utilisée pour jointer de l'autre coté de la pièce centrale. Un petit coup de teinture appliquée au pinceau sera nécessaire à cet endroit.
 
 Suivant la forme de votre surface de frappe, il est parfois plus facile de riveter à l'envers, c'est à dire en frappant le pied du rivet depuis l'intérieur du casque plutôt que la tête par l'exterieur. Posez tous les rivets prévus sauf les deux qui recevront la bride du casque. Si vous voulez qu'il tienne sur votre tête, c'est mieux d'avoir une bride ...
 
-![](./images/IM000193.JPG)
+![Rivetage depuis l'intérieur du casque, au marteau sur un étau](./images/IM000193.JPG)
 
 Voici l'attache de la bride vu par l'intérieur et par l'extérieur. Elle est évidemment réalisé avec le rivet permettant l'assemblage de 3 épaisseurs de notre cuir.
 
-![](./images/IM000194.JPG) ![](./images/IM000195.JPG)
+![Attache de la bride rivetée, vue de l'intérieur du casque](./images/IM000194.JPG) ![Rivets de la bande périphérique et de la bride, vus de l'extérieur](./images/IM000195.JPG)
 
 Pour la finition, je voulais garder un aspect le plus naturel possible pour mon cuir, j'ai donc utilisé un simple cirage marron étalé et lustré au chiffon.
 
 Voici le rendu final de ce petit essai de casque "à l'arrache" :
 
-![](./images/IM000199.JPG)
+![Cervelière en cuir terminée, cirée, avec sa bande périphérique rivetée](./images/IM000199.JPG)
 
 ## Améliorations possibles
 

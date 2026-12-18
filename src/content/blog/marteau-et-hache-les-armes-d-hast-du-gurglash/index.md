@@ -21,11 +21,11 @@ Gurglash
 
 * * *
 
-![](./images/hache_1_lame.jpg)
+![Hache à deux mains avec un fer et deux crocs, vue entière](./images/hache_1_lame.jpg)
 
 Hache à 2 mains avec un fer et 2 crocs. Longueur 1,50 m
 
-![](./images/marteau.jpg)
+![Marteau de guerre à un fer et un croc, manche gainé de noir et rouge](./images/marteau.jpg)
 
 Marteau à un fer et un croc, longueur  1,10 m
 
@@ -63,7 +63,7 @@ Enroulez du fil de fer sur 40cm d'une extrémité du bambou (du côté le plus g
 
 Le fil de fer et la mousse doivent être d'un diamètre inférieur ou égal à celui de l'intérieur du tube pvc.
 
-![](./images/Hast.renfort.gif)
+![Schéma du bambou renforcé de fil de fer et de bandes de mousse glissé dans le tube PVC](./images/Hast.renfort.gif)
 
 Enduire de colle néoprène de fixation le bambou renforcé sur la mousse et le fil de fer. Glisser le à l'intérieur du tube pvc. Laisser sécher la colle durant une nuit. Boucher les extrémités au pistolet de colle à chaud.
 
@@ -86,11 +86,11 @@ Toutes les découpes sont effectuées au couteau électrique de cuisine. C'est l
 
 ### Marto
 
-![](./images/marteau_3_4.jpg)
+![Tête du marteau vue de trois quarts](./images/marteau_3_4.jpg)
 
 Le marteau à une surface de frappe principale = le marteau, & une surface de frappe secondaire = le croc.
 
-![](./images/marteau_tete_masque.gif)
+![Schéma de la tête du marteau : tapis mou, tapis dur et mousse à cellule ouverte](./images/marteau_tete_masque.gif)
 
 Le marteau est constitué d'un coffrage de tapis de sol autour d'un bloc de mousse cellule ouverte.
 
@@ -98,11 +98,11 @@ Vert : tapis sol "mou"
 Bleu : tapis sol "dur"
 Jaune : mousse cellule ouverte
 
-![](./images/marteau_tete_masque_2.gif)
+![Schéma du croc du marteau en tapis de sol dur, renforts en cuir en rouge](./images/marteau_tete_masque_2.gif)
 
 Le croc est composé d'un sandwich de 2 couches tapis sol "dur" + 2 "mou" + 2 "dur" = 64 mm d'épaisseur.
 
-![](./images/marteau_tete_coupe.gif) Vue de coupe
+![Vue en coupe du croc : couches de tapis de sol dur et mou en sandwich](./images/marteau_tete_coupe.gif) Vue de coupe
 
 Il doit être renforcé dans sa partie inférieure et supérieure par une bande de cuir. Cela empêche l'arrachement du croc.
 
@@ -112,19 +112,19 @@ L'épaisseur totale de l'arme est de 60 … 70 mm
 
 ### Ach d Guer
 
-![](./images/hache_1L_fer.jpg)![](./images/hache1L_fer_masque.gif)
+![Fer de la hache, contour du tranchant surligné en rouge](./images/hache_1L_fer.jpg)![Schéma du fer de la hache : tranchant, mousse, longerons et contrefort](./images/hache1L_fer_masque.gif)
 
 Le fer de la hache est un coffrage de 2 tapis sol "mou" pour le tranchant (vert) + plaque de mousse cellule ouverte (jaune) + 2 tapis de sol "dur" (Bleu) pour les flancs et les longerons + un contrefort en plastazote (Gris)
 
 Le fer est construit séparément du reste de l'arme.
 
-![](./images/Hache1L_coupe.gif)
+![Vue en coupe du fer de la hache, couches de mousse et contrefort](./images/Hache1L_coupe.gif)
 
-![](./images/hache_1L_assise.jpg)
+![Assise en mousse d'emballage sous le contrefort, zones entourées en rouge](./images/hache_1L_assise.jpg)
 
 Le contrefort repose sur une assise en mousse d'emballage à haute densité et peu souple
 
-![](./images/hache_1L_sandwitch.jpg)
+![Longerons de la tête de hache entourés en rouge avant le sandwich de tapis de sol](./images/hache_1L_sandwitch.jpg)
 
 Le tout est pris en sandwich par 2 mousses tapis de sol "dures". Avant de coller la mousse, on place des renforts en tissus sur les longerons (même principe que le renfort de pointe de l'épée)
 
@@ -136,13 +136,13 @@ Les crocs sont fabriqués avec la même méthode que celui du marteau.
 
 Une fois la tête terminée, il faut passer au renfort des parties faibles pour éviter tout déchirement de la mousse
 
-![](./images/hache_1L_croc.jpg)
+![Renfort en cuir sur l'évidement en rond et sous le croc, surligné en rouge](./images/hache_1L_croc.jpg)
 
 -   Un premier renfort avec du cuir épais sur l'évidement en rond pour solidifier les crocs supérieur et inférieur
 -    Un autre renfort se trouve dans la partie inférieure du croc.
     Il est composé d'une première couche en cuir épais en contact direct avec la mousse, suivi d'un plat en plastique thermo-formé au décapeur thermique (2 mm d'épaisseur X 10 mm  de large). Ce renfort est recouvert d'une épaisseur de tapis de sol
 
-![](./images/hache_1L_renfort_fer.jpg)
+![Bande de cuir de renfort sous le fer, tracée en rouge](./images/hache_1L_renfort_fer.jpg)
 
 -   La partie inférieure du fer est renforcée par une bande de cuir épais
 
@@ -154,9 +154,9 @@ Une fois la tête terminée, il faut passer au renfort des parties faibles pour 
 
 Sous la tête, on entoure le pvc avec du tube de mousse d'isolation. Les 20 cm sous la tête doivent être renforcés par des anneaux en tapis de sol "mou" (comme du cerclage de fer). Agrémenter le tout de pointes en mousse et de décorations en mousse diverses.
 
-![](./images/hast_mache_1.jpg)
+![Manche sous la tête garni d'anneaux et de pointes en mousse](./images/hast_mache_1.jpg)
 
-![](./images/hast_mache_2.jpg)
+![Manche du marteau garni d'anneaux de mousse torsadés](./images/hast_mache_2.jpg)
 
 Il faut réserver une longueur de 40-50 cm sans mousse pour la prise en main.
 

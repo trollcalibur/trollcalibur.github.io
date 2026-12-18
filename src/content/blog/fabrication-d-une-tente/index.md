@@ -11,7 +11,7 @@ legacy:
 ---
 Ce tutorial détaille la réalisation d'une tente de 4 m², permettant d'accueillir 2 personnes et leur équipement.
 
-![](./images/01.jpg)
+![Tente terminée montée, vue de face avec ses tendeurs](./images/01.jpg)
 
 ## Petites précisions
 
@@ -45,7 +45,7 @@ Pour commencer, il faut déterminer les dimensions de la tente.
 
 Après avoir choisi vos longueurs, il ne reste plus qu’à déterminer la longueur B. Un petit dessin et la formule précalculée pour visualiser :
 
-![](./images/02.jpg)
+![Schéma des cotes F, D, E et du toit B pour le calcul avec Pythagore](./images/02.jpg)
 
 Nous cherchons B. Avec Pythagore, il nous faut les longueurs F-D et E pour trouver B.
 Ce qui nous donne cette formule : (F – D) ² + E² = B²
@@ -61,7 +61,7 @@ Maintenant que nous avons toutes les distances nécessaires, vient le traçage d
 
 ### Le patron de la toile principale (toit et côtés)
 
-![](./images/03.jpg)
+![Patron de la toile principale : deux pans de toit et deux côtés](./images/03.jpg)
 
 Les deux traits entre les droites rouges et les droites bleues sont les endroits où nous allons faire passer un tendeur. Si votre toile est assez solide comme la mienne, une simple fente aux ciseaux suffit. Sinon, deux œillets et l’affaire est faite.
 
@@ -69,7 +69,7 @@ Si votre toile n’est pas assez grande utilisez deux largeurs pour arriver à l
 
 ### Le patron pour une porte (à faire deux fois donc)
 
-![](./images/04.jpg)
+![Patron d'une porte : rectangle coupé en diagonale en deux demi-portes](./images/04.jpg)
 
 ## Quatrième étape
 
@@ -80,7 +80,7 @@ Attention, il faut respecter cet ordre dans la couture sinon ça devient impossi
 2\. Coudre les portes sur la toile au niveau de la longueur B comme sur ce schéma ci-après.
 3\. Coudre les coins sur les longueurs D.
 
-![](./images/05.jpg)
+![Schéma d'assemblage des quatre demi-portes autour du toit et des côtés](./images/05.jpg)
 
 ## Cinquième étape
 
@@ -92,7 +92,7 @@ Ce système est facile à ouvrir et à fermer. Il y a aussi la fermeture éclair
 
 Petit schéma :
 
-![](./images/06.jpg)
+![Schéma de fermeture de la porte, œillets au milieu de la hauteur et aux coins](./images/06.jpg)
 
 ## Sixième étape
 
@@ -102,13 +102,13 @@ Pour la structure, j’ai utilisé des lattes de bois de 2 cm x 3 cm x 3 m que j
 -   Elle vous sépare du voisin si vous dormez à deux, vous évitant de vous retrouver en dehors de votre matelas. Et pour les amoureux ils n’ont qu’à dormir du même côté et de mettre toutes les affaires de l’autre.
 -   Elle vous permet d’y fixer ou d’y attacher vos affaires qu’elles soient trempées ou juste dans le chemin ou pour éviter de les salir/mouiller.
 
-![](./images/07.jpg)
+![Intérieur de la tente : structure en lattes de bois nouées sous la toile](./images/07.jpg)
 
 Pour cette tente, les lattes de bois sont simplement nouées entre elles. Mais la faitière et les 3 piquets peuvent être assemblés.
 
 Le plus simple est de forer dans la faitière et de tailler des tenons dans les piquets pour les emboiter. Quant à la dernière latte il suffit de la nouer aux autres :
 
-![](./images/08.jpg)
+![Schéma de la structure en lattes nouées, détail du tenon dans la faîtière](./images/08.jpg)
 
 Les tenons qui dépassent servent à fixer les tendeurs à la structure pour la tenir en place.
 
@@ -129,8 +129,8 @@ C’est l’heure du montage. Voici les étapes à suivre :
 
 ### Dernier schéma pour le positionnement des tendeurs
 
-![](./images/09.jpg)
+![Schéma vu de dessus de la position des tendeurs autour de la tente](./images/09.jpg)
 
 Et voici une dernière photo de la tente terminée :
 
-![](./images/10.jpg)
+![Tente terminée vue de trois quarts, lattes passées dans les boucles du toit](./images/10.jpg)

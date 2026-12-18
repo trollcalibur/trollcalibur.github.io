@@ -12,7 +12,7 @@ vignette: "./images/pavillon_IMAGE01.jpg"
 ---
 Cette fiche technique vise à construire un pavillon médiéval de 4,5 m de diamètre à la base. Ce pavillon est porté par une structure en bois et ne comporte pas de fil qui dépasse. L'ensemble est en effet tenu par la toile du pavillon qui est fixée au sol à l'aide de sardines.
 
-![](./images/pavillon_IMAGE01.jpg)
+![Pavillon médiéval rouge et blanc monté, entre deux tentes de toile blanche](./images/pavillon_IMAGE01.jpg)
 
 Le coût de revient du pavillon est de l'ordre de 300 € de tissu (22 m de tissu en largeur 2,8 m), plus le bois (environ 100 €, éventuellement rien du tout si vous récupérez ça dans les encombrants de votre ville), plus l'imperméabilisant, vis et autres petits éléments (environ 50 €).
 
@@ -47,15 +47,15 @@ Quelqu'un de bien équipé et ayant un bon sens du bricolage et de la couture me
 
 -   le mât : le mât central supporte toute la charge, il doit donc avoir une section suffisante. Le mien est fait à partir de poutre de 10 cm par 10 cm (c'est surdimensionné, j'ai utilisé ce que j'avais en réserve). Il est en deux parties, une partie de 220 cm et une autre de 150 cm.
 
-![](./images/pavillon_IMAGE02.jpg)
+![Croquis de la structure : partie haute et basse du mât, moyeu, huit rayons et pied](./images/pavillon_IMAGE02.jpg)
 
 -   les rayons : servent à donner sa forme au pavillon. J'ai utilisé de simples tasseaux de 3 cm de côté.
 -   pied : Le pied est un élément très important (il n'en a pas l'air, je sais). En effet, la toile du pavillon, et donc son maintien, sont conditionnés par un bon réglage de la hauteur du moyeu par rapport au sol. Pour cela, un pied avec une partie creuse permet d'ajuster la hauteur (jusqu'à 20 cm de marge) en utilisant du sable ou autre chose que l'on met dans le pied pour mettre l'ensemble à la bonne hauteur. Le pied, c'est la même chose que le moyeu (voir ci-dessous), en en conservant seulement la moitié (une seule planche de 50\*50), et sans les chutes de tasseaux.
 -   le moyeu : le moyeu est la partie la plus complexe à fabriquer en bois, mais rien n'est infaisable avec une scie sauteuse, beaucoup de vis, une visseuse électrique, et de la patience. Voir les indications sur l'image ci-dessous.
 
-[![](./images/pavillon_IMAGE03.jpg)](/images/legacy/7376/pavillon_IMAGE03.jpg)
+[![Croquis de fabrication du moyeu : plaques octogonales, manchons, renforts et chutes de tasseau](./images/pavillon_IMAGE03.jpg)](/images/legacy/7376/pavillon_IMAGE03.jpg)
 
-[![](./images/pavillon_IMAGE04.jpg)](/images/legacy/7376/pavillon_IMAGE04.jpg)
+[![Moyeu octogonal en bois assemblé, vu de dessus, de dessous et de côté](./images/pavillon_IMAGE04.jpg)](/images/legacy/7376/pavillon_IMAGE04.jpg)
 
 ### Fabriquer le moyeu
 

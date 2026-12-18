@@ -21,9 +21,9 @@ Méme si la mousse n'a pas l'air de dégager de fumée, travaillez dans un local
 
 -   De la mousse thermoformable à celulles fermées en épaisseur de 5mm minimum. Plastazote ou tapis de sol quasi exclusivement. Caoutchouc, mousse de latex, polystiréne, mousse à coussins sont à exclure.
 -   un fer à souder avec une panne fine et longue. (La panne est la pointe du fer a souder, elles sont interchangeables et peuvent s'acheter à part).
-    ![](./images/0064002.jpg)
+    ![Fer à souder à panne fine et longue, l'outil recommandé](./images/0064002.jpg)
     Exclure les pointes de pistolets à colle ou les fers souder à fil comme ci dessous
-    ![](./images/0064003.jpg)
+    ![Pistolet à souder à fil, type de fer à exclure](./images/0064003.jpg)
     Le fer à fil élargira trop le sillon quand vous tournerez, et le pistolet à colle fera des sillons en V avec un rapport profondeur/largeur assez faible. Les sillons en V se combleront assez vite au moment du latexage, aténuant le relief et l'aspect bois.
 -   De la peinture acrylique noire et marron clair
 -   De l'encre couleur noisette
@@ -38,11 +38,11 @@ Méme si vous voulez recouvrir un manche d'arme, le mieux est encore de travaill
 
 Vous pouvez travailler directement sur de la gaine en mousse type Hutchinson pour les manches, mais souvent ces gaines réagissent moins bien au fer et on ne visualise pas auss bien l'effet d'ensemble que sur une plaque de plastazote.
 
-![](./images/0064009.jpg)
+![Manche en mousse gravée et peinte imitant le bois, tenu à deux mains](./images/0064009.jpg)
 
 Un bois artificiel raté provient le plus souvent d'un motif à l'aspect peu naturel. N'hesitez pas à faire des essais au crayon sur du papier, puis au fer a souder sur une chute de mousse pour vérifier l'aspect de votre motif. Aidez vous d'une photo de planche pour bien visualiser ce que vous voulez obtenir. Si vous craignez vraiment de graver votre mousse à main levée, dessinez votre motif au feutre indélibile à pointe fine sur la mousse.
 
-![](./images/0064004.jpg)
+![Planche de vrai bois veiné servant de modèle pour le motif](./images/0064004.jpg)
 
 Gardez à l'esprit que le bois prend son allure générale au fil du temps, naturellement. Si vous dérapez, déviez plus que prévu de votre trajectoire, elargissez trop un sillon, utilisez cette erreur comme un élément que vous devez insérer dans votre motif.
 
@@ -52,11 +52,11 @@ Pour avoir des planches, découpez et gravez chaque planche de mousse séparemen
 
 Vous avez choisi la mousse et vous connaissez ses réactions, votre fer à souder est bien chaud, sa panne est propre. Vous allez enfin pouvoir graver les deux faces de votre pavois de 140 sur 90.
 
-![](./images/0064005.jpg)
+![Gravure de sillons au fer à souder sur une plaque de mousse bleue](./images/0064005.jpg)
 
 Un impératif: garder le fer a souder perpendiculaire à la plaque de mousse. Si vous penchez trop le fer a souder sur coté, votre sillon s'élargira beaucoup et l'erreur sera quasi irrécuperrable. En revanche l'inclinaison dans le sens du sillon a peu d'importance.Partez du haut de la plaque pour descendre vers vous.
 
-![](./images/0064006.jpg)
+![Panne du fer tenue perpendiculaire à la mousse, sillons ondulés gravés](./images/0064006.jpg)
 
 ### Important
 
@@ -70,7 +70,7 @@ Avec une seule panne vous pouvez jouer sur la largeur des sillons. En tirant le 
 
 En cas de grosse erreur, on peut se rattraper. Soit en créant un noeud, soit en augmentant le défaut pour en faire une entaille comme si le bois avait prit un coup de lame.
 
-![](./images/0064007.jpg)
+![Doigt désignant un défaut dans les sillons gravés sur la mousse](./images/0064007.jpg)
 
 N'oubliez pas que votre surface de travail est censée étre une planche découpée dans un tronc. Faites donc vos sillons de bord à bord. Faites les aussi là où vous comptez rajouter un ornement par dessus. L'illusion à la jonction n'en sera que meilleure une fois l'objet fini.
 
@@ -88,7 +88,7 @@ Commencez par deux ou trois couches de latex non dilué mélangé avec de la pei
 
 Progressivement, sur les couches suivantes ajoutez de la peinture noire pour foncer le tout, eventuellement rajoutez de l'encre couleur noisette pour donner une teinte plus chaleureuse. Inutile de faire un mélange parfaitement homogéne de noir et de marron. Si il y a de fines trainées plus sombres dans le mélange, elles donneront une teinte changeante au bois au fur et à mesure de l'application.
 
-![](./images/0064010.jpg)
+![Plaque de mousse gravée, latexée et peinte aux teintes irrégulières](./images/0064010.jpg)
 
 L'irrégularité de de la peinture a aussi son importance dans l'aspect final.
 
@@ -100,12 +100,12 @@ Evitez de de recouvrir intégralement la mousse avec du DIP ou du SIKAFILL surto
 
 Vous ferez cette sorte de lavis au latex aussi si vous collez des ornements (ferrures, omblon, rivets,..). La jonction bois/fer aura l'air plus authentique et ça masquera éventuellement la colle qui aurait pu déborder...
 
-![](./images/0064008.jpg)
+![Gros plan du bois imité avec lavis sombre et ornement en forme de crâne](./images/0064008.jpg)
 
 On peut utiliser cette technique pour fabriquer toute sorte d'objets en simili bois (livres, coffrets, tabourets..) intégralements en mousse. Effet de surprise garanti quand on lance l'objet à la téte de l'adversaire.
 
 Le gravage du bois est fastidieux mais ne serait-ce qu'au niveau du grip d'un manche ça en vaut la peine. C'est incomparablement plus agréable a tenir qu'un manche lisse.
 
-![](./images/0064001.jpg)
+![Rondache terminée en imitation bois, cerclée et ornée d'un crâne](./images/0064001.jpg)
 
 *Retrouvez d'autres créations selon cette technique ou d'autres sur mon site [http://www.donjonfacile.com/](http://donjonfacile.com/)*

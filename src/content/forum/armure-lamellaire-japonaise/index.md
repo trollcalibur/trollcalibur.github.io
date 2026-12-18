@@ -19,7 +19,7 @@ Appartenant à la délégation Scarabée, société au background japano-asiatiq
 
 Pour les costumes, les principales sources d’inspirations ont été les deux photos suivantes:
 
-[![](./images/01.jpg)](/images/legacy/7305/01.jpg)[![](./images/02.jpg)](/images/legacy/7305/02.jpg)
+[![Figurine peinte d'ashigaru en armure, coiffé d'un chapeau conique, arquebuse en main](./images/01.jpg)](/images/legacy/7305/01.jpg)[![Dessin d'un ashigaru en armure lamellaire, chapeau conique, arquebuse à la main](./images/02.jpg)](/images/legacy/7305/02.jpg)
 
 La réalisation des armures devait revenir le moins cher possible car il fallait en effet les fabriquer en quatre exemplaires. J’ai donc retenu un matériau économique que je voulais tester: le revêtement plastique pour sol, plus communément nommé *lino*.
 
@@ -27,7 +27,7 @@ La réalisation des armures devait revenir le moins cher possible car il fallait
 
 L’inspiration de l’armure provient de cette image trouvée sur Internet:
 
-[![](./images/03.jpg)](/images/legacy/7305/03.jpg)
+[![Dessin de l'armure hatamaki dépliée : plastron, bretelles et tassettes lacées](./images/03.jpg)](/images/legacy/7305/03.jpg)
 
 Pour de plus amples informations, voila un petit article déniché à cette adresse: [http://www.samourais-et-ikebana.com/samourais/armures\_japonaises.html](http://www.samourais-et-ikebana.com/samourais/armures_japonaises.html). En résumé, il est dit que ce type de protection était très souvent porté par les fantassins et la soldatesque de base. Ca tombe bien, c’est exactement l’effet recherché.
 
@@ -95,7 +95,7 @@ Il s’agit de peindre les pièces précédemment découpées sur la surface "mo
 
 Il y a deux couches de peinture sur chaque pièce, la mousse absorbant pas mal. Avec une seconde couche, le rendu est un plus brillant et donne un effet laqué assez joli.
 
-[![](./images/04.jpg)](/images/legacy/7305/04.jpg)
+[![Pièces de lino découpées, peintes en noir brillant à la glycéro](./images/04.jpg)](/images/legacy/7305/04.jpg)
 
 Comptez de 3 à 8 heures entre chaque couche de peinture, histoire de ne pas avoir de mauvaise surprise. Personnellement, j’ai travaillé sur des week-ends avec la première couche le vendredi soir, la seconde le samedi après-midi... et le dimanche pour faire le reste.
 
@@ -131,7 +131,7 @@ Une fois tous les gabarits prêts, on peut passer au marquage en série des piè
 
 Et c’est à ce moment très précis qu’on regrette de s’être lancé dans cette entreprise quand on se rend compte du nombre de trous qu’il va falloir réaliser... Juste vous et un bête emporte-pièce, seul, abandonné... Alors faites comme moi, demandez l’aide d’un gentil esclave pour qu’il vous donne un coup de main...
 
-![](./images/05.JPG)
+![Personne perçant une plaque de lino à l'emporte-pièce, plaques percées à côté](./images/05.JPG)
 
 Autant prévenir tout de suite, c’est très ennuyeux à faire et aussi très fatiguant pour la main. Prévoyez de bons copains, débrouillez-vous pour vous procurer un second emporte-pièce, mettez de la musique... Bref, faites ça dans une ambiance cool et détendue pour éviter la crise de nerfs et envoyer tout valdinguer avant la fin.
 
@@ -141,9 +141,9 @@ Autre remarque : vous allez rapidement vous rendre compte que vous participez sa
 
 Mais une fois ces difficultés surmontées, vous aurez le plaisir de découvrir votre œuvre, à savoir des dizaines de plaques enfin terminées n’attendant plus que d’être montée en armure.
 
-![](./images/06.JPG)
+![Piles de plaques de lino percées et noircies, avec les pièces sous les bras](./images/06.JPG)
 
-![](./images/07.JPG)
+![Plaques d'armure terminées et percées, en tas, avec une bobine de lacet bleu](./images/07.JPG)
 
 ## Dernière étape : mise en place des lacets de soutien
 
@@ -155,18 +155,18 @@ Le laçage que j’ai réalisé sur ces armures est faux historiquement d’apr�
 
 Voila en images le résultat (presque) final des armures. Vous remarquerez qu’il manque des lacets sur certaines plaques ; c’est normal puisque les photos ont été prises au moment des essayages.
 
-![](./images/08.JPG)
+![Plaques du torse assemblées par laçage bleu, pince emporte-pièce à côté](./images/08.JPG)
 
-![](./images/09.JPG)
+![Bande de plaques du torse lacées à plat, vue d'ensemble](./images/09.JPG)
 
 Vous remarquerez également qu’il y a certaines plaques du Kusazuri qui comportent 5 rangées de trous au lieu de 3 sur les photos suivantes. J’avais dans l’idée au départ d’en faire autant que sur le dessin me servant de base… idée que j’ai vite abandonné quand j’ai vu le nombre de trous à faire...
 
-[![](./images/10.JPG)](/images/legacy/7305/10.JPG) | [![](./images/11.JPG)](/images/legacy/7305/11.JPG) | [![](./images/12.JPG)](/images/legacy/7305/12.JPG) |
-[![](./images/13.JPG)](/images/legacy/7305/13.JPG) | [![](./images/14.JPG)](/images/legacy/7305/14.JPG) | [![](./images/15.JPG)](/images/legacy/7305/15.JPG) |
+[![Plastron lacé porté pendant l'essayage, vue de face](./images/10.JPG)](/images/legacy/7305/10.JPG) | [![Torse de l'armure porté, vue de profil avec laçage latéral bleu](./images/11.JPG)](/images/legacy/7305/11.JPG) | [![Dos de l'armure porté : deux bandes fermées par un laçage croisé bleu](./images/12.JPG)](/images/legacy/7305/12.JPG) |
+[![Armure complète à l'essayage : torse, ceinture et kusazuri lacés, vue de face](./images/13.JPG)](/images/legacy/7305/13.JPG) | [![Armure portée de profil, tassettes du kusazuri pendant sur la cuisse](./images/14.JPG)](/images/legacy/7305/14.JPG) | [![Ceinture et tassettes du kusazuri à cinq rangées de trous, portées](./images/15.JPG)](/images/legacy/7305/15.JPG) |
 
 En voilà le résultat terminé, porté sur le GN avec le costume...
 
-[![](./images/16.jpg)](/images/legacy/7305/16.jpg) [![](./images/17.jpg)](/images/legacy/7305/17.jpg)
+[![Joueur en costume d'ashigaru avec l'armure terminée, chapeau conique et lance](./images/16.jpg)](/images/legacy/7305/16.jpg) [![Joueur en costume d'ashigaru avec l'armure terminée, arquebuse en main](./images/17.jpg)](/images/legacy/7305/17.jpg)
 
 Ils sont pas beaux, nos valeureux fantassins japonais ?
 

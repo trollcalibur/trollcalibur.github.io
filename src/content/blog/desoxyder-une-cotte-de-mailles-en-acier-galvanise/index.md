@@ -18,7 +18,7 @@ Avant toute chose il faut savoir que cette technique demande de la patience et d
 Pour nettoyer une cotte de mailles il faut l'étirer (voir schéma), ce qui permet d'avoir une meilleure accessibilité des zones à nettoyer. De plus, il vaut mieux progresser par petite surface (par exemple 30 cm²).
 
 Étirement dans le bon sens | Étirement dans le mauvais sens |
-![](./images/01_1.jpg) | ![](./images/01_2.jpg) |
+![Schéma de la maille étirée à l'horizontale, dans le bon sens](./images/01_1.jpg) | ![Schéma de la maille étirée à la verticale, dans le mauvais sens](./images/01_2.jpg) |
 
 ## Matériel
 
@@ -35,7 +35,7 @@ Deux variantes sont présentées ici car elles utilisent des produits différent
 
 ### Utilisation de produits rénovateurs du cuivre et du laiton
 
-![](./images/02.jpg)
+![Flacon de Miror formule cuivre, rénovateur pour cuivre et laiton](./images/02.jpg)
 
 Les produits utilisés ici sont le Miror formule cuivre (disponible en grande surface) et le rénovateur cuivre de Stanhome, mais il en existe beaucoup d'autres. Comme ces produits sont applicables sur le laiton, il est probable qu'ils soient aussi applicables sur la couche de zinc de l'acier galvanisé puisque le laiton est un alliage de cuivre et de zinc. Toutefois, faites un essai préalable sur un échantillon pour vous assurer que le produit que vous avez choisi est utilisable sur le galva.
 
@@ -45,7 +45,7 @@ Appliquer le Miror sur la zone à nettoyer puis frotter énergiquement sur l'end
 
 ### Utilisation de la pierre d'argent
 
-![](./images/03.jpg)
+![Pot de pierre d'argent ouvert avec son éponge](./images/03.jpg)
 
 La pierre d'argent (aucune propriété magique [http://www.passat.fr](http://www.passat.fr), disponible notamment chez Castorama pour ~9 €) est un mélange de savon, d'argile et de graisses végétales qui offre l'avantage d'être sans danger pour la peau et de donner le même aspect final qu'avec du Miror.
 
@@ -68,11 +68,11 @@ L'utilisation de ces deux techniques est pratiquement le même aspect final (voi
 
 ### Nettoyage d'un camail avec le Miror
 
-![](./images/04.jpg) | ![](./images/05.jpg) |
+![Camail nettoyé au Miror, zone oxydée et zone nettoyée indiquées](./images/04.jpg) | ![Gros plan de la maille nettoyée au Miror, zone oxydée contre zone nettoyée](./images/05.jpg) |
 
 ### Nettoyage d'un camail avec la pierre d'argent
 
-![](./images/06.jpg) | ![](./images/07.jpg) |
+![Camail nettoyé à la pierre d'argent, zone oxydée et zone nettoyée indiquées](./images/06.jpg) | ![Gros plan de la maille nettoyée à la pierre d'argent, zones oxydée et nettoyée](./images/07.jpg) |
 
 ## Résistance à l'oxydation
 

@@ -11,7 +11,7 @@ legacy:
 ---
 Le kilt est une jupe type portefeuille et se compose de ce que j'appelle le sous-apron (qui se met devant), les plis (qui s'enroulent autour des hanches et sur les fesses), le sur-apron ou apron, qui vient se refermer devant, au-dessus du sous-apron (il a souvent des franges à son extrémité)...
 
-![](./images/0114003.jpg)
+![Petit kilt écossais terminé, à carreaux, plis repassés et franges sur le côté](./images/0114003.jpg)
 
 ## Kilt
 
@@ -26,15 +26,15 @@ Vous aurez aussi besoin d'un fer à repasser.
 *Note avant de commencer : le kilt est une jupe type portefeuille et se compose de ce que j'appelle le sous-apron (qui se met devant), les plis (qui s'enroulent autour des hanches et sur les fesses), le sur-apron ou apron, qui vient se refermer devant, au-dessus du sous-apron (il a souvent des franges à son extrémité).
 Chez les hommes, le kilt se ferme à droite (franges droite), chez les femmes il se ferme à gauche. Je donnerai mes explications pour un kilt masculin, désolé mesdames, il vous suffira de faire une inversion miroir pour votre kilt.*
 
-![](./images/0114001.jpg)
+![Schéma du kilt en vignette minuscule, illisible](./images/0114001.jpg)
 
-![](./images/0114003.jpg)
+![Kilt à carreaux étalé, sous-apron, plis et apron frangé](./images/0114003.jpg)
 
 ### Quel est le patron à utiliser ?
 
 ...Un rectangle...
 
-![](./images/0114004.jpg)
+![Croquis du patron : rectangle de 5 mètres minimum, hauteur de la taille au genou](./images/0114004.jpg)
 
 -   Longueur :
 
@@ -79,7 +79,7 @@ un petit ourlet dans le sens de la longueur pour ce qui sera le bas du kilt.
 
 Utilisez la technique de l'ourlet invisible : l'ourlet est plié vers l'intérieur, et quand vous piquez devant, sur la partie externe, ne prenez qu'un fil de trame dans votre couture avant de replonger dans le tissu. Ça explose bien les yeux mais c'est plus beau de ne pas avoir une vieille-couture-à-mémé en bas du kilt.
 
- ![](./images/0114005.jpg)
+ ![Croquis du rectangle de tissu avec l'ourlet du bas indiqué](./images/0114005.jpg)
 
 * * *
 
@@ -88,7 +88,7 @@ Utilisez la technique de l'ourlet invisible : l'ourlet est plié vers l'intérie
 Calmez-vous, si vous y arrivez du premier coup c'est que vous êtes doués, sinon c'est que vous êtes comme moi...
 Il va falloir mesurer :
 
-![](./images/0114006.jpg)
+![Schéma des mesures des plis en vignette minuscule, illisible](./images/0114006.jpg)
 
 Voilà, alors vous marquez toutes les arêtes dotées d'un numéro avec des épingles par exemple. C'est très fastidieux, il faut faire cela tout du long et ne pas décaler d'un millimètre. Si votre tissu a un motif à carreaux, ça aide à voir si on se décale.
 Asseyez-vous au bout d'une grande table, inspirez fort, le côté sous-apron vers vous. Prenez une 200aine d'épingles, un réglet fin en bois ou en métal.
@@ -106,7 +106,7 @@ Le gros problème, avec des beaux plis qui se chevauchent, est de ne pas coudre 
 Dur dur de suivre ? désolé... D'où l'utilité du réglet !
 Placé en long entre le "pan qui va" et le "pan qui vient" du pli situé sous le pli que vous épinglez, votre aiguille s'arrêtera où vous le désirez ! Sans faire des brochettes indigestes pour un bon kilt.
 
-![](./images/0114008.jpg)
+![Croquis des plis superposés montrant les bonnes et mauvaises positions d'épingle](./images/0114008.jpg)
 
 Une fois ce système compris, rabattez encore et toujours:
 2a sur 2b; 3a sur 3b, etc. jusqu'à ce que vos plis soient terminés.
@@ -141,7 +141,7 @@ Vous allez à présent écraser les plis, de façon à ce qu'ils soient bien mar
 Repassez bien le kilt à la vapeur. Retirez les épingles, elles ont peut-être laissé des marques, tâchez de les aplanir.
 Mouillez un chiffon, et essorez-le vaguement, juste de quoi ne pas tremper la moquette dans le voyage salle de bain-buanderie. Posez-le sur les plis et repassez fortement : cette technique s'appelle la patemouille. (remouillez souvent le chiffon).
 
-![](./images/0114009.jpg) ![](./images/0114010.jpg)
+![Kilt à carreaux aux plis repassés, vu de l'extérieur](./images/0114009.jpg) ![Kilt à plat après repassage, plis marqués et franges de l'apron](./images/0114010.jpg)
 
 C'est beau hein ? Allez, maintenant on fait les franges.
 Côté Apron, vous allez effilocher le bord, fil par fil sur environ 5 cm, puis vous faites une couture de sécurité tout le long pour que le kilt ne continue pas à s'effilocher tout seul.
@@ -151,19 +151,19 @@ Posez une bande de tissu au niveau de la taille, c'est la ceinture, si vous ne v
 
 On trouve des attaches comme celles-ci dans toute mercerie qui se respecte.
 
- ![](./images/0114011.jpg)
+ ![Attache de kilt : sangle à boucle cousue sur la ceinture](./images/0114011.jpg)
 
 Le mieux est d'avoir un vrai kilt pour se faire une idée, mais voyez plutôt ces photos si vous n'en avez pas.
 
-![](./images/0114012.jpg)
+![Bord frangé de l'apron avec ses sangles d'attache cousues](./images/0114012.jpg)
 
-![](./images/0114013.jpg)
+![Boucles d'attache cousues sur la ceinture au-dessus des plis](./images/0114013.jpg)
 
-![](./images/0114014.jpg)
+![Emplacement des attaches à boucle sur le haut du kilt](./images/0114014.jpg)
 
 Il faut évidemment les poser en fonction de vos mensurations. Cousez-les avec un fil que vous aurez doublé, c'est important.
 
-![](./images/0114015.jpg)
+![Fente dans la ceinture pour passer l'attache, à côté de la boucle](./images/0114015.jpg)
 
 C'est fini ! Portez le tout avec une forte ceinture : ce n'est pas que les attaches soient insuffisantes, mais c'est plus classe !
 

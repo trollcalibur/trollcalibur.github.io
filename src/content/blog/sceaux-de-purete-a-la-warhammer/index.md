@@ -11,7 +11,7 @@ legacy:
 ---
 Dans l'univers de Warhammer (et Warhammer 40k), les sceaux de pureté servent à indiquer qu'un objet, généralement une arme ou une armure, a subit certains rites de purification et est excempte de la corruption du Chaos. Il s'agit d'un sceau en cire, généralement rouge, avec des bandes de papier sur lesquelles sont écrites des prières.
 
-![](./images/sceaux8.jpg)
+![Sceau de pureté terminé : cachet rouge à crâne et bandes de prière vieillies](./images/sceaux8.jpg)
 
 **Matériel**
 
@@ -41,7 +41,7 @@ Pour ma part, comme je voulais faire plusieurs exemplaires, j'ai d'abord sculpte
 
 **Attention** ! Mouler de la pâte fimo avec de la pâte fimo c'est pas évident et peu efficace. En effet elle colle à elle-même et on perd vite des détails. Ca marche pour des petites pièces plates mais guère pour des trucs volumineux ou détaillés. Je laisse Briareos proposer des métodes plus efficace de moulage, pour ma part j'avais juste de la pâte fimo qui traînait par là et ne voulais pas faire plus de frais... j'en ai sué mais le résultat reste correct au final.
 
-![](./images/sceaux1.jpg)
+![Sceaux en pâte Fimo rouge timbrés d'un crâne, avec l'original et son négatif bleu](./images/sceaux1.jpg)
 
 En bas à droite, vous pouvez voir l'original et son négatif en bleu.
 
@@ -49,7 +49,7 @@ N.B. : prenez soin d'insérer à l'arrière de vos sceaux avant cuisson une piè
 
 Comme le rouge d'origine était trop clair et avait un aspect trop... pâte à modelé, une fois mes sceaux cuits je les ai peint à la bombe. D'abord une sous-couche de brun, puis une légère couche de rouge brillant.
 
-![](./images/sceaux6.jpg)
+![Cinq sceaux cuits et peints en brun puis rouge brillant](./images/sceaux6.jpg)
 
 **Etape 2 : papiers de prière**
 
@@ -59,7 +59,7 @@ Avec votre traitement de texte préféré, créez un document sur lequel vous pl
 
 Faites un essai après impression pour voir si la dimension des papiers est correcte.
 
-![](./images/sceaux2.jpg)
+![Essai d'impression des papiers de prière en binaire et latin, avec un sceau pour l'échelle](./images/sceaux2.jpg)
 
 **Etape 3 : vieillir le papier**
 
@@ -69,7 +69,7 @@ J'ai réutiliser la méthode décrite dans le tutoriel pour les parchemins maiso
 
 J'ai mis du café avec un peu d'huile sur une plaque de cuisson
 
-![](./images/sceaux2bis.jpg)
+![Café mêlé d'un peu d'huile dans une plaque de cuisson pour vieillir le papier](./images/sceaux2bis.jpg)
 
 Miam la bonne soupe !
 
@@ -83,12 +83,12 @@ une fois cuit, découpez vos bandes de papier à la bonne forme. Vous pouvez fai
 
 Enfin, passer un coup de bombe de vernis plastifiant sur chaque face.
 
-![](./images/sceaux4.jpg)
+![Bandes de prière vieillies, découpées et aux bords brûlés](./images/sceaux4.jpg)
 
 **Etape finale : assemblage**
 
 C'est tout simple, il suffit de coller à la colle epoxyde les papiers avec les sceaux en pâte à modeler. Prévoyez un trou dans le papier pour laisser passer le truc mis dans la fimo pour fixer l'ensemble.
 
-![](./images/sceaux7.jpg)
+![Cinq sceaux de pureté assemblés, papiers collés sous les cachets rouges](./images/sceaux7.jpg)
 
 Voili voilà, bonne chasse aux hérétiques !

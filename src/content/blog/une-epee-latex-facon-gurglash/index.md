@@ -23,7 +23,7 @@ Gaa fo du matos !
 •Colle néoprène de fixation
 •Pistolet à colle à chaud
 \--------------------------------------------------------------------------------
-![](./images/tapisol.jpg)
+![Bandes de tapis de sol en mousse verte découpées à la largeur de la lame](./images/tapisol.jpg)
 Gaa pren la mesur d la vi !
 Découper avec une paire de ciseaux, le tapis de sol en bande de la largeur de la lame. Toute l'arme est faite avec cette largeur. Cela permet le travail à la chaîne et d'économiser au maximum le tapis de sol.
 Type > Dia Fibre > Largeur Lame > Fusée > Longueur totale
@@ -36,58 +36,58 @@ Gaa Tien thon nez pés par le manch !
 •Percer un trou à un bout de la fibre
 •Y introduire l'extrémité du fil de fer.
 •Découper le tube PVC à la longueur de la fusée
-![](./images/photofildefer.jpg)
+![Fil de fer enroulé sur la tige en fibre de verre tenue par une main gantée](./images/photofildefer.jpg)
 
 A l'aide d'une perceuse à l'autre extrémité de la fibre, enrouler le fil de fer sur la tige jusqu'à un diamètre maxi de 25 mm sur toute la longueur de la garde.
 Il faut être 2 personnes, une à la perceuse et l'autre qui s'occupe du fil de fer avec des gants.
 Le fil de fer doit être enroulée sur toute la longueur de la fibre de verre.
 En continuant de faire tourner la perceuse lentement, enduire le fil de fer de colle néoprène de fixation puis emmancher le tube PVC. Bouchez l'extrémité au pistolet à colle.
-![](./images/schemafildefer.gif)
-![](./images/fuseealu.jpg)
+![Schéma du tube PVC emmanché sur l'enroulement de fil de fer autour de la fibre](./images/schemafildefer.gif)
+![Fusée en tube PVC ovalisée par des barres d'aluminium collées, sous la garde en mousse](./images/fuseealu.jpg)
 Cette masse de fil de fer + colle assure une solide tenue de la fusée. Il faut laisser sécher la colle pendant 24 heures. De plus le lestage et l'équilibrage de l'arme est assurée automatiquement.
-![](./images/fuseecolle.jpg)
+![Extrémité du tube PVC de la fusée bouchée au pistolet à colle](./images/fuseecolle.jpg)
 Pour ovaliser le manche, je colle au pistolet à colle, 2 barres concaves en alu de chaque coté.
 Pour finir, un bloc de mousse dure pour le pommeau et du cuir pour entourer la poignée.
 
 \--------------------------------------------------------------------------------
 L'm d nez pèz
 Prendre, une bande de mousse, découper à la longueur de la fibre de verre + 7 cm. En se servant de la fibre comme règle, tracer son contour sur la mousse. évider le centre de la bande avec une paire de ciseaux ou un cutter.
-![](./images/colleame.jpg)
-![](./images/schemacolleame.gif)
+![Collage de la tige en fibre de verre dans la bande de mousse évidée](./images/colleame.jpg)
+![Schéma de la fibre de verre et de la bande de mousse évidée au centre](./images/schemacolleame.gif)
 Coller à la néoprène liquide la fibre à l'intérieur de la bande de mousse.
 Astuce : mettre uniquement la tige sur une table, puis coller la mousse en commençant par le haut. Ainsi la mousse est collée sur le même plan sans o­ndulation.
 
 \--------------------------------------------------------------------------------
 Gaa fo Ren forsé tousa !
-![](./images/schemapointe.gif)
+![Schéma du renfort de pointe collé sur la mousse au bout de la fibre](./images/schemapointe.gif)
 La pointe de l'arme est la partie la plus fragile de l'arme.
 Elle doit être renforcée afin d'éviter que la fibre ne transperce la mousse.
 Collez 2 rectangles de cuir ou de tissu épais de chaque coté de la mousse. Puis, Il faut les coudre ensemble en faisant des points très larges à travers la mousse.
-![](./images/renfortstissu.jpg)
+![Lame d'épée à deux mains avec plusieurs renforts de tissu cousus sur la mousse](./images/renfortstissu.jpg)
 Plus l'arme est grande, plus il faut multiplier les renforts. Ici une épée à 2 mains.
 
 Diverses techniques existent. Je n'ai pas encore trouvé à ce jour la méthode idéale. Aprés une saison de 4 GN d'utilisations intensives par les PNJ environ 50% des pointes sont à refaire !!
 
 \--------------------------------------------------------------------------------
 La pella tart !
-![](./images/pelleatarte.gif)
+![Schéma numéroté de l'assemblage des rectangles de garde et des bandes de mousse](./images/pelleatarte.gif)
 Pour faire la garde, collez un rectangle de mousse (1) pour la garde, suivi de 2 plus petits (2 & 3) pour élargir la mousse centrale, puis le rectangle (4) de l'autre face.
 On recycle les chutes de bande pour faire la garde. Longueur de la garde : 3 fois la largeur de la lame.
 Découpez les 2 bandes de mousse (5 & 6) à la longueur utile. Puis vous les collez de chaque coté de l'àme centrale.
 Durant les opérations de collage, ne pas oublier de mettre de la colle sur les tranches des bandes de mousse qui sont collées ensemble : 2 & 3 sur àme centrale et 5 & 6 sur garde.
-Et voici une belle pelle à tarte à deux mains !![](./images/bellepelleatarte.jpg)
+Et voici une belle pelle à tarte à deux mains !![Épée à deux mains assemblée en mousse avant découpe, garde dessinée au marqueur](./images/bellepelleatarte.jpg)
 La garde est élargie. o­n utilise la technique de la garde pour les ergots
 
 \--------------------------------------------------------------------------------
 Gaa pren thon razoir !
-![](./images/thonrazoir.gif)
+![Schéma en section de la découpe des tranchants de la lame](./images/thonrazoir.gif)
 Dessiner avec un marqueur noir sur la mousse la forme de l'épée et de la garde.
 Attention : avec le temps le marqueur migre de la mousse sur le latex !!!
 Pour une épée à 2 mains :
 La couche centrale est en mousse "molle" et les extérieures en mousse "dure"
-![](./images/coupesectionmousse.jpg)
+![Tranche des trois couches de mousse, molle au centre et dure à l'extérieur](./images/coupesectionmousse.jpg)
 Dessin de garde sur une épée à 2 mains, avant découpe
-![](./images/garde.jpg)
+![Motif de garde d'épée à deux mains dessiné au marqueur sur la mousse, avant découpe](./images/garde.jpg)
 Taillez les tranchants de la lame et la forme de la garde au cutter ou à la pyro-scie.
 Cela demande :
 •une lame de cutter neuve toutes les 3 lames d'épée longue environ
@@ -97,11 +97,11 @@ Pour la sculpture (peu profonde) de la mousse utiliser un pyrograveur (ou un tro
 
 \--------------------------------------------------------------------------------
 Gaa tu peu varié !
-![](./images/crocsdecombat.jpg)
+![Deux crocs de combat latexés, lames de part et d'autre d'une fusée centrale](./images/crocsdecombat.jpg)
 Crocs de combat
 La fusée est au centre de la fibre de verre
 épée de feu
-![](./images/epeedefeu.jpg)
+![Épée de feu latexée, lame noire ornée de flammes rouges](./images/epeedefeu.jpg)
 
 \--------------------------------------------------------------------------------
 Gaa fo latex hé !

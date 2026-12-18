@@ -15,7 +15,7 @@ Etape n°1 : dessin du modèle
 
 Avant toute choses j'ai fait plusieurs croquis jusqu'à arriver à un modèle qui me plaise
 
-![](/images/legacy/5222/IMG_1581.jpg)
+![Croquis au crayon du chemisier : col montant plissé, manches bouffantes, longs poignets](/images/legacy/5222/IMG_1581.jpg)
 
 Etape n°2 : choix du patron
 
@@ -30,15 +30,15 @@ Au passage, je conseille de ne pas découper les patrons "à la pièce" mais de 
 
 J'ai donc feuilleté ma petite collection de livres et magazines et trouvé ce patron, assez approchant pour nécessiter peu de modifications :
 
-![](/images/legacy/5222/IMG_1566.jpg)
+![Chemise de style cowboy du magazine, modèle de base du patron](/images/legacy/5222/IMG_1566.jpg)
 
 Etape n°3 : modifications à apporter
 
 J'ai ensuite fait quelques croquis et pris les mesures nécessaires pour mes quelques modifications : j'ai prévu d'élargir le haut des manches pour y ajouter des fronces et d'allonger les poignets pour donner plus de bouffant, mais aussi de virer les parmentures façon "cowboy", de changer complètement le col et d'ajouter des pinces au niveau de la poitrine et du dos pour cintrer le modèle.
 Ici les croquis pour les manches et le col :
 
-![](/images/legacy/5222/IMG_1585.jpg)
+![Croquis coté du poignet : bande de 35 cm à couper en deux exemplaires](/images/legacy/5222/IMG_1585.jpg)
 
-![](/images/legacy/5222/IMG_1586.jpg)
+![Croquis coté du col plissé : bandes A de 70 cm et B de 39 cm](/images/legacy/5222/IMG_1586.jpg)
 
 Je conseille au passage ce [lien très intéressant sur les sifférentes façons de modifier des manches](http://threadandneedles.fr/blog/2010/04/28/tuto-maison-la-traversee-de-la-manche/).

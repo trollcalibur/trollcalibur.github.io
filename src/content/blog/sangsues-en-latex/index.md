@@ -29,38 +29,38 @@ Cet article est la traduction d'un article publié sous license [CC-BY-NC-SA](ht
 
 Donnez à un petit morceau de pâte la forme d'une "saucisse".
 
-![](./images/01.jpg)
+![Petit boudin de pâte polymère en forme de saucisse](./images/01.jpg)
 
 Pressez la avec quelque chose de plat, pour lui donner la forme d'une sangsue. Lissez la du mieux possible.
 
-![](./images/02.jpg)
+![Pâte aplatie et lissée en forme de sangsue](./images/02.jpg)
 
 Roulez le bouchon de bouteille de soda le long de la sangsue pour lui imprimer des petites nervures.
 
-![](./images/03.jpg)
+![Bouchon de soda roulé sur la sangsue pour imprimer des nervures](./images/03.jpg)
 
 Avec le dos de la lame du couteau suisse, gravez quelques rainures plus profondes pour qu'on voie clairement les "segments" de la sangsue.
 
-![](./images/04.jpg)
+![Sangsue nervurée et couteau suisse pour graver les segments](./images/04.jpg)
 
 Réalisez quelques autres sangsues, et faites les cuire selon les indications du fabriquant. Pendant qu'elles cuisent, remplissez la forme rectangulaire (dans ce cas le couvercle de boite de chocolat) avec ce qu'il reste de pâte polymère. Accessoirement, vous pouvez manger les chocolats.
 
-![](./images/05.jpg)
+![Couvercle de boîte rempli de pâte polymère pour le moule](./images/05.jpg)
 
 Lorsque les sangsues sont cuites et ont refroidi, pressez les dans la pâte polymère. Vous pouvez les ressortir pratiquement sa dégât à l'aide d'une aiguille fine.
 
-![](./images/06.jpg)
+![Sangsues cuites pressées dans la pâte du moule](./images/06.jpg)
 
 À présent faites cuire le moule lui-même (retirez le de la forme en plastique avant, si celle-ci ne supporte pas la chaleur). Une fois cuit le moule devrait ressembler à la photo ci-dessous.
 
 Jusqu'ici ça aurait du vous prendre environ 1.h30-2h, cuisson inclue.
 
-![](./images/07.jpg)
+![Moule en pâte polymère cuit avec les empreintes de quatre sangsues](./images/07.jpg)
 
 Vous pouvez à présent remplir le moule de latex. Le latex doit être teinté en noir dans la masse à l'aide de la peinture acrylique (pour le ratio exact vous allez devoir tester vous-même). Même si vos sangsues vont s'assombrir en séchant, il est possible d'obtenir quelque chose de trop clair au premier(s) essais. En fonction de la taille et de la profondeur de votre moule, il peut être nécessaire d'attendre jusqu'à une demi-journée avant qu'elles soient prêtes à être démoulées.
 
-![](./images/08.jpg)
+![Moule rempli de latex teinté en noir](./images/08.jpg)
 
 Découpez les bords proprements, retirez le latex en trop, et c'est fini. Vous trouverez ci-dessous une photo de mes premières sangsues, un peu trop claires et ayant subit quelques bulles capturées dans le latex (vous pouvez éviter ça en coulant doucement le latex, et en tapottant le moule pour faire remonter les bulles). Vous pouvez encore vernis les sangsues si vous voulez leur donner un air brillant.
 
-![](./images/09.jpg)
+![Quatre sangsues en latex noir démoulées et ébarbées](./images/09.jpg)

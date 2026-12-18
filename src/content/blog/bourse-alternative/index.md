@@ -29,39 +29,39 @@ C’est une bourse à base rectangulaire plutôt que ronde, ce qui permet d’ut
 -   Stylo-feutre
 -   Un bout de carton pour faire le gabarit, pour les plus pressés on peut s’en passer et tracer-couper direct…
 
-![](./images/0120001.jpg)
+![Matériel : cuir, lacet, fil, ciseaux, pince à œillet, poinçon et cutter](./images/0120001.jpg)
 
 ## Réalisation
 
 -   Décider des dimensions de la bourse : hauteur H, largeur L, profondeur P… Ça peut être utile si on veut ranger un objet spécifique dedans… Dans cet exemple, H = 9 cm = 3.5 pouces, L = 8 cm = 3.1 pouces et P = 6 cm = 2.4 pouces.
 -   Tracer sur le carton deux gabarits avec les dimensions choisies, un grand (base) et un petit (côté), puis découper. Les couleurs du schéma suivant représentent les côtés à coudre les uns avec les autres (rose avec rose, etc.)
 
-![](./images/0120002.jpg)
+![Schéma des gabarits base, côté et séparation optionnelle, côtés à coudre en couleur](./images/0120002.jpg)
 
-![](./images/0120003.jpg)
+![Gabarits de la base et du côté découpés dans du carton](./images/0120003.jpg)
 
 -   Couper le cuir / la peau selon les gabarits : une base et deux côtés.
 
-![](./images/0120004.jpg) ![](./images/0120005.jpg)
+![Gabarit en carton maintenu par une règle métallique sur le cuir avant la coupe](./images/0120004.jpg) ![Une base et deux côtés découpés dans le cuir](./images/0120005.jpg)
 
 -   Pré-percer tous les 5 mm les côtés à coudre (rose, vert et jaune, bleu en option) avec le poinçon, surtout si on choisit une grosse aiguille et un gros fil ou bien du cuir assez épais.
 -   Coudre les côtés à la base selon les couleurs du schéma précédent. On laissera un bon centimètre en haut pour faire les passages pour le lacet. On peut au choix faire la couture à l’intérieur de la bourse (les « beaux côtés » l’un contre l’autre quand on coud puis on retournera le tout à la fin) ou bien apparente (les « beaux côtés » dos à dos).
 
     Pour le point utilisé, c’est au choix, point arrière ou point de tige. Dans l’exemple la couture sera au point de tige assez large, avec du fil poissé, et située à l’intérieur.
 
-![](./images/0120008.jpg) ![](./images/0120009.jpg)
+![Couture d'un côté sur la base au fil poissé, aiguilles en place](./images/0120008.jpg) ![Gros plan sur la couture d'un coin de la bourse](./images/0120009.jpg)
 
 -   Marquer et percer 3 trous sur les largeurs du grand gabarit et 2 sur le haut du petit, séparés d’égale distance de préférence. Reporter ces repères sur l’envers de la bourse, percer, retourner.
 
-![](./images/0120010.jpg) ![](./images/0120011.jpg)
+![Trous percés à égale distance en haut du gabarit en carton](./images/0120010.jpg) ![Bourse cousue et retournée, trous percés le long du bord supérieur](./images/0120011.jpg)
 
 -   Fixer les œillets. Ce n’est pas indispensable mais ça assurera une plus grande solidité et donc longévité à la bourse.
 
-![](./images/0120012.jpg)
+![Pose des œillets à la pince sur le bord de la bourse](./images/0120012.jpg)
 
 -   Passer le cordon, plus ou moins si on désire ou non attacher la bourse à sa ceinture. Faire des nœuds aux extrémités du cordon, remplir de sous, fermer et c’est fini…
 
-![](./images/0120013.jpg) ![](./images/0120014.jpg)
+![Bourse ouverte vue de dessus, cordon passé dans les œillets](./images/0120013.jpg) ![Bourse terminée fermée par son cordon noué](./images/0120014.jpg)
 
 ## Options-améliorations si le cœur vous en dit
 
@@ -71,12 +71,12 @@ C’est une bourse à base rectangulaire plutôt que ronde, ce qui permet d’ut
 -   Intégrer un système de fixation à la ceinture.
 -   Broder, perler (de préférence avant de coudre les bords)…
 
-![](./images/0120015.jpg)
+![Variante en cuir brun avec rabat en forme de feuille brodée](./images/0120015.jpg)
 
-![](./images/0120016.jpg)
+![Variante en cuir rouge texturé fermée par un cordon passé dans des œillets](./images/0120016.jpg)
 
-![](./images/0120017.jpg)
+![Bourse brune avec passant de ceinture à boucle sur une feuille brodée](./images/0120017.jpg)
 
-![](./images/0120018.jpg)
+![Bourse en cuir brun avec rabat et cordon clair](./images/0120018.jpg)
 
-![](./images/0120019.jpg)
+![Bourse en cuir noir brodée d'un motif de dragon, tenue en main](./images/0120019.jpg)

@@ -23,7 +23,7 @@ Ingrédients
 -   200 g de sucre
 -   1 g de safran
 
-![](./images/ingredients.jpg)
+![Ingrédients : bouteille d'alcool pour fruits, sachet de sucre et fiole de safran](./images/ingredients.jpg)
 
 ## Marche à suivre
 
@@ -32,7 +32,7 @@ Mélanger le sucre et le reste de l'alcool, jusqu'à ce que tout le sucre soit d
 
 Ajouter le safran
 
-![](./images/safran.jpg)
+![Pistils de safran délayés dans un peu d'alcool](./images/safran.jpg)
 
 Laisser infuser jusqu'à ce que le safran perde sa belle couleur rouge (de 3 à 5 jours)
 
@@ -40,4 +40,4 @@ Filtrer et mettre en bouteille.
 
 A consommer avec modération, l’abus d’alcool est dangereux pour la santé.
 
-![](./images/bouteille.jpg)
+![Liqueur de Sangdaemon jaune en bouteille bouchée de liège, ornée d'un soleil](./images/bouteille.jpg)

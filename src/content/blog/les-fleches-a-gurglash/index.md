@@ -17,7 +17,7 @@ Flèches
 
 ## Flaich
 
-![](./images/fagot_fleches.jpg)
+![Cinq flèches de GN terminées, empennage Flu-Flu et têtes en mousse](./images/fagot_fleches.jpg)
 
 Je fabrique la totalité de la flèche pour des raisons économiques et de praticité.
 
@@ -42,14 +42,14 @@ Je préfère un empennage rouge avec encoche rouge fluo pour un meilleur repéra
 
 ## *Flu-Flu o fon d boua*
 
-![](./images/empennage_fleche_lateral.jpg)
+![Empennage vu de côté : plumes collées près de l'encoche rouge fluo](./images/empennage_fleche_lateral.jpg)
 
 -   Couper le fût à la longueur de tir. 75 à 80 cm est une longueur passe partout.
 -   Tailler une extrémité en pointe avec un taille crayon
 -   Coller l'encoche avec de la colle bi-composant style araldite
 -   Coller les plumes à 3 cm du talon avec de la colle spécifique.
 
-![](./images/360_fleches.jpg)
+![Empennage vu depuis l'encoche, montrant la répartition des plumes autour du fût](./images/360_fleches.jpg)
 
 -   La plume coq (celle de couleur différente) est collée dans le plan de l'encoche. (La corde dans l'encoche est perpendiculaire à la coq)
 -   Les 3 plumes doivent former un angle de 120° en elles. L'idéal est d'utiliser une empenneuse.
@@ -58,7 +58,7 @@ Je préfère un empennage rouge avec encoche rouge fluo pour un meilleur repéra
 
 ## *Point d flaich*
 
-![](./images/tete_fleche.gif)
+![Schéma en coupe de la tête : fût, embout, liège, tube de mousse, rondelle et bloc](./images/tete_fleche.gif)
 
 -   Mettre l'embout de chaise sur l'extrémité du fût
 -   Percer légèrement le 1/2 bouchon de liège afin de le coller sur l'embout avec de la colle de fixation néoprène
@@ -68,7 +68,7 @@ Je préfère un empennage rouge avec encoche rouge fluo pour un meilleur repéra
 
 *Je ne colle pas l'embout au fût. Je solidarise les 2 avec du scotch d'électricien. Cela permet de réutiliser très facilement les têtes quand la flèches est cassée. En 4 ans de GN, je n'ai jamais eu de problème de tête qui se désolidarise.*
 
-![](./images/tete_fleche_2.jpg)
+![Premier modèle de tête, sans rondelle, scotchée sur le fût](./images/tete_fleche_2.jpg)
 
 -   Couler un peu de colle à chaud dans le vide sur le liège pour consolider la fixation.
 -   Entourer la mousse au niveau du liège avec 1 ou 2 tour de scotch.
@@ -76,7 +76,7 @@ Je préfère un empennage rouge avec encoche rouge fluo pour un meilleur repéra
 
 *La photo représente un premier modèle sans la rondelle en tapis de sol*
 
-![](./images/Tete_fleche_3.jpg)
+![Tête de flèche vue de face, bloc de mousse profilé au fil chaud](./images/Tete_fleche_3.jpg)
 
 -   **Amélioration** : Coller une rondelle de tapis de sol sur le tube en mousse
 -   Coller un bloc de mousse de cellule ouverte par dessus

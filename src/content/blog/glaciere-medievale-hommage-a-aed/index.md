@@ -18,4 +18,4 @@ Voilà, si vous voulez des précisions, demandez et vous recevrez.
 
 P.S.  Occupez-vous pas des bouts de  bois à l’intérieur, ils sont juste là pour tenir les côtés pendant que la colle sèche
 
-![](./images/IMG_0102.JPG)![](./images/IMG_0103.JPG)![](./images/IMG_0105.JPG)![](./images/IMG_0107.JPG)![](./images/IMG_0108.JPG)![](./images/IMG_0111.JPG)![](./images/IMG_0112.JPG)
+![Coffre-glacière en pin teinté au chalumeau, vue plongeante de trois quarts](./images/IMG_0102.JPG)![Coffre-glacière vu de côté, avec poignée en métal et ferrures noires](./images/IMG_0103.JPG)![Angle du couvercle avec cornière, charnière noire et sculpture au dos](./images/IMG_0105.JPG)![Sculpture au dos du coffre : deux feuilles d'érable](./images/IMG_0107.JPG)![Ferrure noire décorative au bas du coffre, détail](./images/IMG_0108.JPG)![Bord intérieur du coffre ouvert, isolant et bande métallisée sous le couvercle](./images/IMG_0111.JPG)![Intérieur isolé de la glacière, avec les tasseaux provisoires de collage](./images/IMG_0112.JPG)

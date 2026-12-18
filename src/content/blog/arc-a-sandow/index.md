@@ -31,13 +31,13 @@ Pour faire au plus simple
 
 1.  commencez par reperer le centre de la longueur de votre planche et faites une marque au crayon à papier
 2.  depuis ce repere, dessinez à main levée la moitié de votre arc à la forme que vous desirez
-    ![](./images/0018001.jpg)
+    ![Planche de bois brute sur laquelle tracer la moitié de l'arc](./images/0018001.jpg)
 3.  découpez à la scie sauteuse
 4.  servez vous de la chute resultant de la découpe pour reporter la forme de l'autre côté et de chaque côté 4 cm plus bas
 5.  découpez selon les tracés
-    ![](./images/0018002.jpg)
+    ![Planche portant les tracés de découpe de plusieurs arcs](./images/0018002.jpg)
 6.  Vous avez votre arc !
-    ![](./images/0018003.jpg)
+    ![Deux arcs découpés à la scie sauteuse](./images/0018003.jpg)
 
 note : si votre planche est suffisamment large, vous pouvez reporter la forme de l'arc découpé autant de fois que la largeur en contient et ainsi dupliquer l'arc à la chaine. C'est ce que nous avons fait ....
 
@@ -47,25 +47,25 @@ Il va falloir fixer la corde et un support pour poser la fleche au tir (facultat
 
 On commence par réaliser 2 trous de chaque côtés à la perceuses.
 
-![](./images/0018004.jpg)
+![Extrémité de l'arc percée de deux trous pour la corde](./images/0018004.jpg)
 
 Pourquoi 4 et non 2 ? 2 c'est aussi possible mais c'est moins joli, o­n ne peut pas fixer la corde de la maniere suivante :
 
-![](./images/0018005.jpg)
+![Corde en sandow passée dans les deux trous au bout de l'arc](./images/0018005.jpg)
 
 Reglez la longueur de la corde à votre convenance, mais ni trop tendue, ni pas assez. Faites des essais avec vos fleches pour trouver la bonne longueur. Quoi qu'il en soit, pour un arc de 120 cm, une corde de 1 m sera un grand maximum.
 
 Pour arreter la corde dans les trous, un simple noeud bien sérré suffit.
 
-![](./images/0018008.jpg)
+![Gros plan du nœud serré qui arrête le sandow](./images/0018008.jpg)
 
 Ensuite, en guise de repose fleche, nous allons tailler une piece de bois rectangulaire dans les chutes et la passer à la meuleuse pour lui donner la forme suivante :
 
-![](./images/0018006.jpg)
+![Pièce de bois taillée à la meuleuse pour servir de repose-flèche](./images/0018006.jpg)
 
 Elle sera fixée par des vis à bois et nous renforcerons eventuellement le tout par un collage au gel ou au mastic néoprene.
 
-![](./images/0018007.jpg)
+![Repose-flèche vissé sur l'arc, corde en sandow à côté](./images/0018007.jpg)
 
 ## Préparation des fleches
 
@@ -74,7 +74,7 @@ l'affaire).
 
 Avec la tête cylindrique, o­n creuse le cul de la fleche en arc de cercle.
 
-![](./images/0018009.jpg)
+![Arrière de flèche creusé en arc de cercle au Dremel](./images/0018009.jpg)
 
 Cela permettra d'éviter de voir la flêche riper lors du tir...
 

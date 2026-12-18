@@ -31,7 +31,7 @@ Ces recettes sont à base de vin qui, même s’il est cuit, reste **à consomme
 -   1 pincée de citronnelle
 -   1 pincée de reglisse
 
-![](./images/01.jpg)
+![Ingrédients du vin cuit : bouteille de vin, pot de miel et épices](./images/01.jpg)
 
 Pour le vin, prenez un vin rouge léger (un vin de table de type vin de Loire ou Bourgogne) ou un vin blanc sec. Pas la peine de prendre un bon vin ni de vous ruiner, le goût des épices couvrira tout le reste.
 
@@ -39,7 +39,7 @@ Pour le miel, choisissez un miel doux également (acacia, colza). Evitez les mie
 
 Pour les épices, si vous n’avez pas tout, vous pouvez utiliser canelle, girofle, cardamome et gingembre, qui sont à la base de la recette de l’hypocras et sont assez faciles à trouver en grande surface. Sinon essayez les magasins bio, vous trouverez de tout, mais pas forcément à des prix interessants.
 
-![](./images/02.jpg)
+![Épices entières broyées dans un mortier avec son pilon](./images/02.jpg)
 
 La saveur est plus développée avec des épices entières, et le filtrage est plus difficile avec des épices en poudre. Il faudra préférer la canelle en bâton et la noix de muscade sous forme d’écorce.
 Broyez toutes les épices ensemble, puis les mettre dans un carré de tissu en coton, noué. Vous pouvez également choisir de mettre les épices directement dans le vin, mais la filtration sera plus ardue.
@@ -48,7 +48,7 @@ Broyez toutes les épices ensemble, puis les mettre dans un carré de tissu en c
 
 Faites chauffer le miel dans une casserole à feu doux en délayant avec un peu de vin. Une fois le mélange tiède, utilisez le pour rincer tous les ustensiles ou le miel a collé.
 
-![](./images/03.jpg)
+![Miel délayé avec un peu de vin dans une casserole, cuillère en bois](./images/03.jpg)
 
 Versez le reste du vin dans la casserole et faites chauffer, toujours à feu doux, en remuant.
 
@@ -56,7 +56,7 @@ Au premier bouillon, retirez la casserole du feu, faites tremper le pochon d’�
 
 Nettoyez tout de suite le plan de travail car le vin tache.
 
-![](./images/04.jpg)
+![Pochon d'épices noué trempant dans le vin chaud de la casserole](./images/04.jpg)
 
 ### Variantes
 
@@ -68,7 +68,7 @@ Nettoyez tout de suite le plan de travail car le vin tache.
 
 Vous avez choisi la méthode “barbare” en mettant toutes les épices directement dans le vin ? Alors il va falloir filtrer le mélange, en commençant par utiliser une passoire de cuisine pour enlever les plus gros morceaux, puis en utilisant des filtres de plus en plus fins (gaze d’apiculteur ou de fromager), pour finir par plusieurs filtrations au travers d’un filtre à café. C’est très long, il faut être patient. Ne pas utiliser de tissu pour filtrer, il y a trop de pertes.
 
-![](./images/05.jpg)
+![Bouteille remplie à l'entonnoir, passoire et gaze de filtration à côté](./images/05.jpg)
 
 Avec la méthode “pochon d’épices”: la filtration n’est pas nécessaire, ou alors vous pouvez en faire une seule au filtre à café.
 
@@ -78,7 +78,7 @@ Le mieux est d’utiliser une bouteille en verre avec bouchon intégré, comme c
 
 Vous pouvez les décorer avec de la peinture vitrail (j’ai utilisé la marque Pébéo, qui résiste à l’eau).
 
-![](./images/06.jpg)
+![Deux bouteilles à bouchon mécanique, l'une décorée de peinture vitrail](./images/06.jpg)
 
 Le vin cuit peut se garder longtemps (4 à 6 mois) dans une cave, à l’abri de la lumière. Dès que la bouteille est entamée, il vaut mieux ne pas la garder plus de 2 jours.
 

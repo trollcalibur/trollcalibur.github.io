@@ -11,7 +11,7 @@ legacy:
 ---
 Ce qui va suivre est un résumé des étapes de fabrication que l’on a faites pour réaliser une réplique à notre sauce de la porte des étoiles de la série / film Stargate, à l’échelle ½.
 
-[![](./images/23.jpg)](/images/legacy/6762/23.jpg)
+[![Réplique de la porte des étoiles terminée, chevrons orange et symboles blancs](./images/23.jpg)](/images/legacy/6762/23.jpg)
 
 ## Les matières premières
 
@@ -31,19 +31,19 @@ Ce qui va suivre est un résumé des étapes de fabrication que l’on a faites 
 -   Une visseuse électrique (pas une visseuse à accu qui va vous lâcher au bout de 50 vis… il y a environ 1000 vis à mettre)
 -   Une défonceuse portative
 
-![](./images/01.jpg)
+![Défonceuse portative tenue à deux mains](./images/01.jpg)
 
 -   Une scie à ruban
 
-![](./images/02.jpg)
+![Scie à ruban d'atelier](./images/02.jpg)
 
 -   Un combiné de menuiserie, avec raboteuse, et toupie
 
-![](./images/03.jpg)
+![Combiné de menuiserie avec raboteuse et toupie](./images/03.jpg)
 
 -   Une ponceuse, de préférence pour un lapidaire
 
-![](./images/04.jpg)
+![Ponceuse à disque de type lapidaire](./images/04.jpg)
 
 ## La réalisation
 
@@ -55,7 +55,7 @@ Ce qui va suivre est un résumé des étapes de fabrication que l’on a faites 
 Remarque :
 Un burin, un bout de ficelle et un marqueur feront un très bon compas
 
-![](./images/5.jpg)
+![Gabarit en carton tracé au compas à ficelle, arcs des cercles visibles](./images/5.jpg)
 
 2) Découper le gabarit de l’arc de cercle
 
@@ -66,32 +66,32 @@ L’anneau intérieur que nous avions fait ne nous a jamais servi, donc pas la p
 
 4) Numéroter les 7 segments
 
-![](./images/6.jpg)
+![Gabarit de l'anneau en carton découpé en segments numérotés](./images/6.jpg)
 
 5) Raboter les planches pour qu’elles aient toutes la même épaisseur et au moins une surface propre
 
 6) Reporter les segments sur le bois
 
-![](./images/07.jpg)
+![Report d'un segment du gabarit sur la planche au crayon](./images/07.jpg)
 
 7) Si pour un segment vous avez besoin de plusieurs morceaux de bois, les rassembler avec des tasseaux.
 
 Remarque :
 Numéroter les segments de 1A, à 7A
 
-![](./images/08.jpg)
+![Planches rassemblées par des tasseaux pour former un segment](./images/08.jpg)
 
 8) Ébaucher les segments à la scie à ruban
 
-![](./images/09.jpg)
+![Ébauche d'un segment en bois à la scie à ruban](./images/09.jpg)
 
 9) Réaliser un premier segment à la toupie
 
-![](./images/10.jpg)
+![Usinage d'un segment courbe à la toupie](./images/10.jpg)
 
 10) Utiliser un outil à recopier les profils pour avoir des segments avec la même courbure (voir ci-dessous)
 
-![](./images/11.jpg)
+![Outil à recopier les profils monté sur la toupie, vue de près](./images/11.jpg)
 
 11) Résultat intermédiaire après avoir fait les 7 premiers segments
 
@@ -99,7 +99,7 @@ Numéroter les segments de 1A, à 7A
 Remarque :
 Numéroter les segments de 1B, à 7B
 
-![](./images/12.jpg)
+![Première série de segments en bois assemblés en arc de cercle](./images/12.jpg)
 
 13) Couper l’isorel en arc de cercle :
 
@@ -109,54 +109,54 @@ Numéroter les segments de 1B, à 7B
 Remarque :
 Il faut 3 arcs de cercles comme celui-ci
 
-![](./images/13.jpg)
+![Arcs de cercle d'isorel découpés à la défonceuse](./images/13.jpg)
 
 14) Disposer l’isorel sur les segments assemblés en bois
 
 15) Tracer et couper l’isorel à la taille des segments
 
-![](./images/14.jpg)
+![Isorel disposé sur l'anneau de segments en bois assemblés](./images/14.jpg)
 
 16) Visser l’isorel sur les segments avec un recouvrement / chevauchement de 5cm (vis de 3\*17)
 
 17) Mettre deux segments côte à côte, visser sur un des deux segments un tasseau de bois qui va dépasser (mini 15cm) sur le deuxième segment
 
-![](./images/15.jpg)
+![Vissage d'un tasseau dépassant sur le segment 4A recouvert d'isorel](./images/15.jpg)
 
 18) Visser (vis de 4\*35) sur le segment en regard du tasseau un « pont » qui va recevoir le tasseau. Le tasseau du segment voisin doit venir s’embouter dedans en emmanchement forcé
 
-![](./images/16.jpg)
+![Vissage du pont recevant le tasseau du segment voisin](./images/16.jpg)
 
 19) Visser (vis de 3\*17) des morceaux de tasseau sur l’isorel côté « intérieur » du caisson. Ci-contre, les segments prêts à être montés en caisson
 
 20) Couper des bandes d’isorel pour former la tranche extérieure (30cm) et intérieure de la porte (26cm). C’est ce qui va former l’épaisseur de la porte
 
-![](./images/17.jpg)
+![Segments en isorel garnis de morceaux de tasseau, prêts pour les caissons](./images/17.jpg)
 
 21) Mettre les morceaux 1A et 1B en vis-à-vis, écartés de 30cm en haut (et 26cm en bas en théorie, cette mesure peut changer en fonction de l’épaisseur des segments en sapin).
 
 Remarque :
 Verrouiller un des deux morceaux à l’aide de serre-joints. Il faut être minimum deux pour l’assemblage des caissons, 3 étant idéal
 
-![](./images/18.jpg)
+![Segments 1A et 1B face à face, l'un bloqué par un serre-joint](./images/18.jpg)
 
 22) Visser (vis de 3\*17) l’isorel de 30cm sur la surface extérieure des segments et le 26cm sur la surface intérieure
 
-![](./images/19.jpg)
+![Vissage de la bande d'isorel sur la tranche des segments](./images/19.jpg)
 
 23) Recommencer le vissage pour tous les segments et vérifier que l’assemblage se fait correctement
 
-![](./images/20.jpg)
+![Caissons de la porte vissés et assemblés pour vérification](./images/20.jpg)
 
 24) Mettre un corps gras (le suif étant idéal) sur toutes les parties mâles des assemblages pour faciliter le montage
 
-![](./images/21.jpg)
+![Suif appliqué sur la partie mâle d'un assemblage de caisson](./images/21.jpg)
 
 25) Faire un montage pour essai.
 
 Remarque : Il y aura certainement des retouches à faire sur les jonctions entre certains segments, d’où l’utilité de la ponceuse
 
-![](./images/22.jpg)
+![Montage d'essai de l'anneau complet de la porte, non peint](./images/22.jpg)
 
 26) Étape finale : la décoration
 
@@ -164,7 +164,7 @@ Remarque : Il y aura certainement des retouches à faire sur les jonctions entre
 -   Découpage de chevrons en carton peint en orange, avec contour au marqueur noir, agrafés sur le bois
 -   Symboles imprimés sur papier et agrafés
 
-![](./images/23.jpg)
+![Porte décorée de chevrons en carton orange et de symboles agrafés](./images/23.jpg)
 
 Avec quelques ajustements au niveau de la décoration, cette Porte des Étoiles peut se transformer en portail interdimensionnel, cercle d’invocation, etc.
 

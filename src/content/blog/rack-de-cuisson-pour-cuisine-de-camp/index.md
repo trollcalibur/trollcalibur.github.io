@@ -14,7 +14,7 @@ legacy:
 
 Cet article est la traduction d'un article publié sous license [CC-BY](https://creativecommons.org/licenses/by/3.0/) par ["Outdoor Ed" Livesay](http://www.instructables.com/member/edlivesay/). Vous pouvez trouver l'original (en anglais) sur [instructables.com](http://www.instructables.com/id/Chuckwagon-Campfire-Cooking-Rack). La traduction elle-même est sous license [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 
-## ![](./images/01.jpg)
+## ![Rack de cuisson monté, deux marmites suspendues par des chaînes au-dessus du bois](./images/01.jpg)
 
 ## Matériel
 
@@ -23,7 +23,7 @@ Cet article est la traduction d'un article publié sous license [CC-BY](https://
 -   au moins 2 chaînes de 60cm chacunes
 -   2 mousquetons ou crochets en "S" pour chacune de vos chaînes
 
-![](./images/02.jpg)
+![Matériel : trois tuyaux d'acier noir, deux connecteurs en T, chaînes et mousquetons](./images/02.jpg)
 
 ## Réalisation
 
@@ -31,7 +31,7 @@ Cet article est la traduction d'un article publié sous license [CC-BY](https://
 
 Rien de compliqué: contentez-vous de visser une barre en face de la petite extremité de chaque connecteur en T:
 
-![](./images/03.jpg)
+![Connecteur en T vissé au bout d'un tuyau, tenu en main](./images/03.jpg)
 
 ### Installer le rack
 
@@ -39,23 +39,23 @@ Prenez les deux barres munies d'un connecteur en T. A l'aide d'un maillet, enfon
 
 Les deux barres ne doivent pas être plus espacées l'une de l'autre que la longueur de la 3ème barre (1m20 dans ce cas, mais vous pouvez en utiliser une plus grande au besoin). Faites ensuite passer la 3ème barre dans chaque connecteur en T (elle doit pouvoir y coulisser librement, le connecteur étant plus large que le diamètre de la barre).
 
-![](./images/04.jpg)
+![Barre horizontale passée dans le connecteur en T d'un montant](./images/04.jpg)
 
 ### Préparer les crochets
 
 Accrochez un mousqueton ou un crochet en "S" aux extrémités de chacune des chaines.
 
-![](./images/05.jpg)
+![Chaîne munie d'un mousqueton à chaque extrémité](./images/05.jpg)
 
 Puis faites glisser l'un de ces mousquetons autour de la barre horizontale. Installez ainsi toutes les chaînes.
 
-![](./images/06.jpg)
+![Mousqueton de la chaîne accroché autour de la barre horizontale](./images/06.jpg)
 
 ## Attachez les marmites
 
 La hauteur de chaque marmite peut être réglée en passant la chaîne correspondante à travers la hanse, puis en accrochant le mousqueton à un anneau de la chaîne. En modifiant la longueur de cette manière en cours de route, on peut contrôler la température et donc la cuisson dans chaque récipient.
 
-![](./images/07.jpg)
+![Personne réglant la hauteur d'une marmite suspendue au rack](./images/07.jpg)
 
 ## A noter
 

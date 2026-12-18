@@ -27,7 +27,7 @@ La couture : pour l’armure d’écailles, elles auront plus de mobilité & c�
 
 Pensez à le renforcer avec du tissu sur les zones fragiles. Pour une chemise par exemple, doubler toutes les coutures avec une bande de tissu.
 
-![](./images/cuirtiksam07.jpg)
+![Couture d'un cuir fin renforcée par une bande de tissu, vue de près](./images/cuirtiksam07.jpg)
 
 ## Les outils pour la couture
 
@@ -44,7 +44,7 @@ Ce qu’il faut, c’est une aiguille adaptée (une grosse aiguille à jean ou �
 
 En général, ce sera à la main, et avec une alène pour faire des trous à l’avance. L’aiguille pour cuir n’est pas pointue, donc pas besoin de dé à coudre. Normal, puisque vous faites les trous pour passer l’aiguille à l’avance.
 
-![](./images/cuirtiksam08.jpg)
+![Assortiment de grosses aiguilles piquées dans une bande de tissu](./images/cuirtiksam08.jpg)
 
 C’est une grande et grosse aiguille, d’environ 0,8mm d’épaisseur avec un grand et gros chat. Mais toute autre grosse aiguille peut faire l’affaire. Dans le rayon mercerie de n’importe quel supermarché, on trouve un assortiment d’aiguilles de toute forme et toute taille pour multiples travaux. C’est un « assortiment pour travaux d’ameublement » qu’on appelle ça il me semble. Prévoyez 2 aiguilles pour pratiquer la couture au point de sellier.
 
@@ -79,23 +79,23 @@ Pour maintenir les 2 cuirs ensembles lorsque je vais percer les trous, il faut q
 
 Pour une aumônière en cul de vilain (c’est le nom), j’en fait 5 : les extrémités puis les points stratégiques des courbes. Puis je fais le reste des trous une fois les nœuds fixés, ainsi les cuirs restent alignés:
 
-![](./images/cuirtiksam09.jpg)
+![Schéma d'aumônière en cul de vilain avec les cinq points de repère numérotés](./images/cuirtiksam09.jpg)
 
 On passe le fil dans le 1er trou. De chaque coté du trou on doit avoir la même longueur de fil.
 Puis pour chaque trou, on passe les 2 aiguilles. Et ainsi de suite.
 
 *Si vous n’arrivez pas à retirer l’aiguille : utilisez la pince (attention à éviter d’écraser voir casser le chat de l’aiguille) ou repasser un coup d’alène pour agrandir les trous.*
 
-![](./images/cuirtiksam10.jpg)
+![Schéma du point de sellier en trois étapes A, B et C avec deux aiguilles](./images/cuirtiksam10.jpg)
 
 Au bout, passez si possible les aiguilles entre les 2 épaisseur de cuir et faite un nœud dedans, **la couture est alors parfaitement invisible** (un coup de marteau léger pour aplatir le tout si il faut).
 Sinon, gardez du fil après le nœud et passez à l’aide des aiguille le trop plein de fil dans 2-3 boucles de la couture puis coupez le trop plein de fil, ainsi les fils du nœud ne pendouillent pas.
 
-*![](./images/cuirtiksam11.jpg)*
+*![Schéma de fin de couture : nœud caché entre les deux épaisseurs de cuir](./images/cuirtiksam11.jpg)*
 
 **Remarque** : Le cuir possède une épaisseur, du coup coudre plusieurs épaisseur sur une pièce en volume, en ronde, en bosse et non pas en aplat peut nécessiter d’avoir une pièce plus grande que l’autre ou des trous pour la couture décalés. Je m’explique : un brassard fait de 2 cuirs l’un sur l’autre (pour augmenter l’épaisseur de cuir par exemple), c’est l’équivalent de 2 tuyaux emboîtés. Pour cela, l’un doit avoir un diamètre plus grand que l’autre pour les emboîter. C’est du à l’épaisseur du tuyau.
 
-![](./images/cuirtiksam12.jpg)
+![Schéma oui/non : percer deux cuirs cintrés sur un rondin plutôt qu'à plat](./images/cuirtiksam12.jpg)
 
 Et bien avec le cuir, ce sera pareil. Pour faire les trous, ne les faites pas en posant à plat les 2 cuirs mais bien en les posant sur un rondin de bois pour avoir quelque chose de correcte lorsque vous allez percer les trous.
 
@@ -111,11 +111,11 @@ On peut aussi cumuler les épaisseurs de cuir.
 -   Pour une Lorica segmentata (armure romaine) ? A la limite les épaule car il faut garder la forme. Et encore, on peut très bien riveter dessous une fine lame de métal pour conserver la forme.
 -   Pour reproduire des pièces d’armure équivalente à une armure de plate ? Oui et non. Une pièce bombée, comme une coudière, genouillère, un plastron, si elle est faite en une seule pièce, elle doit être en cuir moulé (« bouilli »). Mais avec une astuce dans la forme et une couture, on peut s’en passer :
 
-![](./images/cuirtiksam13.jpg)
+![Schéma d'une pièce bombée obtenue par découpe en encoches puis couture](./images/cuirtiksam13.jpg)
 
 Pour le reste des pièces, ce n’est pas utile. On peut aussi tricher en cousant, rivetant une lame de métal, en collant le cuir sur une forme en plastique ou dieu sait quoi d’autre si c’est sous le cuir.
 
-![](./images/cuirtiksam15.jpg) ![](./images/cuirtiksam14.jpg)
+![Paire de brassards en cuir ornés d'entrelacs celtiques clairs et de rivets](./images/cuirtiksam15.jpg) ![Brassard en cuir renforcé d'une plaque de métal gravée et rivetée](./images/cuirtiksam14.jpg)
 
 Le cuir bouilli, ce n'est qu’un terme hérité du Moyen Age qui constitue aujourd’hui un abus de langage. Faire bouillir notre cuir pour en faire une armure le ferait brûler et le rendrait inutilisable, cassant comme du verre… Pour le GN, il est préférable d’utiliser le terme de cuir moulé.
 
@@ -284,7 +284,7 @@ On peut arrondir aussi en martelant les bords comme pour du métal (maillet doux
 
 L’abat carre permet de donner un angle de coin ou arrondi au cuir, c’est esthétique et utile. Abat carrer les bords empêche qu'ils s'éliment trop vite et rend les pièces d'armure plus confortables. Ce dernier point est surtout vrai pour les pièces portées à même la peau ou aux poignets par exemple. C’est un outil qui demande de l’entraînement pour que ce soit régulier.
 
-![](./images/cuirtiksam16.jpg)
+![Schéma de la tranche du cuir avant (A) et après passage de l'abat carre (B)](./images/cuirtiksam16.jpg)
 
 ***Astuce pour débutant:** utilisez un cutter et entamer légèrement la fleur, lorsque vous passerez un coup d’abat carre, la coupe préalable va le diriger.* *Si vous faites cela, vous pouvez très bien ensuite passez un coup de cutter incliné pour obtenir le même résultat sans avoir d’abat carre chez vous. Dans la mesure ou de toute façon, l’abat carre nécessite de l’entraînement pour une coupe régulière!*
 
@@ -296,19 +296,19 @@ On peut aussi peaufiner l’abat carre en passant un coup de roulette en plastiq
 
 On peut aussi teinter le bord du cuir avec un coup de marqueur indélébile noir, c’est suffisant. Sinon de la peinture appliquée au chiffon avec pas trop de peinture évite les débordements. J’ai vu un artisan faire ça avec un coton tige même.
 
-![](./images/cuirtiksam17.jpg)
+![Rabat en cuir au bord teinté en noir, orné de spirales claires](./images/cuirtiksam17.jpg)
 
 On peut ajouter une rainure/gouttière tout le long des bords des cuirs (sur un cuir souple, ça devient difficile, humidifier légèrement le cuir au chiffon marque mieux).
 
-![](./images/cuirtiksam19.jpg)
+![Aumônière en cuir à rabat, rainure tracée le long des bords](./images/cuirtiksam19.jpg)
 
 Il y a un outil pour : c’est **la reinette**, ça possède d’autre nom. Il y en a des réglables: on peut ainsi choisir à quelle distance du bord faire sa rainure. Le principe est simple, on passe plusieurs fois dessus: ça chauffe le cuir en l’enfonçant, il garde alors la forme sans autre traitement.
 
-![](./images/cuirtiksam18.jpg)
+![Schéma de la reinette appuyée contre le bord du cuir (A) et rainure obtenue (B)](./images/cuirtiksam18.jpg)
 
 La version simple de cet outil est un bout de bois. On arrondi la "lame" qui va creuser la rainure pour éviter de déchirer le cuir et voilà! Dans le commerce, c’est un peu comme une spatule de bois pour sculpteur avec plusieurs tranchées dedans, comme des coups de scie. Une "lame" s’applique contre le bord du cuir, pour garder la distance et une "lame" se pose sur le cuir, c’est elle qui va creuser la rainure.
 
-![](./images/cuirtiksam20.jpg)
+![Reinette à extrémité fendue en deux lames](./images/cuirtiksam20.jpg)
 
 Donc un bout de bois, un coup de scie de l’épaisseur que l’on veut pour faire l’espace entre le bord du cuir et la rainure, un autre pour former la lame, un coup de lime pour arrondir le tout et vous venez de vous faire une reinette en bois pour 0 euros!
 
@@ -333,23 +333,23 @@ Autre méthode : humidifier le cuir au chiffon, retracer le motif au stylo bille
 
 Vérifiez toujours que tout le motif a été reproduit avant de détacher, retirer la feuille de transfert car il manque souvent un trait par ci par là oublié ou qui s’efface.
 
-![](./images/cuirtiksam21.jpg) ![](./images/cuirtiksam22.jpg)
+![Pièce de cuir découpée avant gravure, motif encore à peine marqué](./images/cuirtiksam21.jpg) ![Même pièce de cuir après découpe ajourée d'un motif d'entrelacs](./images/cuirtiksam22.jpg)
 
 #### Creuser (gravage) / écraser (ciselage, repoussage)
 
 L'écrasage ne peut pas vraiment se faire sur un cuir souple. On comprend très bien qu’écraser ne tient pas vraiment la forme sur un souple, vu qu’il aura tendance à reprendre sa forme, mais creuser (à la fraise de mini perceuse) un cuir souple a un problème, c’est qu’il y a effilochage sur les bords de l’épiderme creusé. Pour un cuir souple, le mieux, c’est la pyrogravure.
 
-![](./images/cuirtiksam23.jpg)
+![Pièce ajourée annotée : entrelacs au bâton de glace, bordures à la mini perceuse](./images/cuirtiksam23.jpg)
 
 #### Pour un motif simple
 
 Le bâton de crème glacé pour faire une rainure peut re-servir pour faire, non pas une rainure, mais un motif.
 
-![](./images/cuirtiksam25.jpg)
+![Aumônière dont le rabat porte des frises d'entrelacs marquées en creux](./images/cuirtiksam25.jpg)
 
 Pour une rainure très fine, un tournevis qu’on a élimé marche bien aussi.
 
-![](./images/cuirtiksam24.jpg)
+![Schéma d'un tournevis avant (A) et après limage de la pointe (B)](./images/cuirtiksam24.jpg)
 
 #### Pour un motif complexe
 
@@ -357,36 +357,36 @@ Pour une rainure très fine, un tournevis qu’on a élimé marche bien aussi.
 
 Pas trop chaud pour éviter de brûler le cuir et passer au travers s’il est fin! (En plus ça le fragilise, il peut se déchirer si trop profond au niveau de la brûlure). Si vous n’avez pas de thermostat, faites-le dehors ou avec un ventilo dessus, ça va le baisser en température.
 
-![](./images/cuirtiksam26.jpg)
+![Bouclier rond en cuir pyrogravé d'animaux et d'entrelacs, bordé de fourrure](./images/cuirtiksam26.jpg)
 
 De toute façon, avec les odeurs, vous aurez sûrement envie de le faire de vous-même l’aération. Portez un masque, les cuirs vernis, siliconés et tout ça, ça peut engendré des vapeurs très désagréables pour les muqueuses, voir des lunettes si ça irrite les yeux, on ne sait jamais.
 
-![](./images/cuirtiksam27.jpg)
+![Paire de brassards lacés en cuir bicolore aux contours pyrogravés](./images/cuirtiksam27.jpg)
 
 Choisissez une pointe arrondie pour éviter d’accrocher le cuir (vous avancez avec la main et la pointe heurte un défaut du cuir, la pointe se coince et fait un trou ou reste trop longtemps et brûle le cuir).
 
-![](./images/cuirtiksam29.jpg)
+![Schéma de deux pointes de pyrograveur, l'une arrondie, l'autre pointue](./images/cuirtiksam29.jpg)
 
 C’est délicat : il faut le faire avec souplesse pour ne brûler qu’une fine couche, juste le derme en surface.
 
 A tenter (non testé): humidifier le cuir avant, pour être sur de ne pas le brûler trop fort ou trop profondément.
 
-![](./images/cuirtiksam28.jpg)
+![Bourse en cuir dont le rabat porte un motif pyrogravé](./images/cuirtiksam28.jpg)
 
 #####
 La mini perceuse de maquettiste - pour cuirs rigides
 
 Certains cuirs souples acceptent les fraisages, mais pas tous; Faites un essai avant. Dremel est la référence en France, la plus facile à trouver (en magasins de bricolage), mais reste chère (cf. [les outils](/blog/la-bible-du-cuir-part-1-2/) à ce propos).
 
-![](./images/cuirtiksam30.jpg)
+![Sacoche en cuir à sangles, ornée d'une bande d'entrelacs fraisée](./images/cuirtiksam30.jpg)
 
 Avec une fraise adaptée, on creuse le cuir: on retire simplement l’épiderme du cuir en surface, le derme plus profond étant clair, le motif est parfaitement visible en général.
 
-![](./images/cuirtiksam15.jpg)
+![Brassards aux entrelacs creusés à la fraise, le derme clair dessinant le motif](./images/cuirtiksam15.jpg)
 
 Voici 3 types de fraises que j’utilise. Ce sont les tailles minimum que j’ai trouvé à Castorama/ Leroy-Merlin:
 
-![](./images/cuirtiksam31.jpg)
+![Schéma de trois fraises de mini perceuse A, B et C avec leurs diamètres](./images/cuirtiksam31.jpg)
 
 -   A et C sont des formes avec des rugosité, faisant penser à du papier de verre en quelque sorte. Pour le cuir, c’est parfait. Surtout la C car l’extrémité est bien plus fine que la version boule (modèle A).
 -   La B, ce sont des lames arrondies sur un axe central, ça a tendance à déchiqueter le cuir, mais parfois ça marche. Je l’utilise essentiellement pour graver le métal de la même manière.
@@ -398,7 +398,7 @@ Accentuer le motif
 
 Marqueur noir, stylo à peinture (les stylo à encre doré, argenté existe en version non pas à encre pour papier mais à peinture tout support) trouvé en papeterie... dans les rainures. Comme avant, un coup de vernis quelconque pour qu’il dure un peu plus longtemps dans le temps (un vernis très liquide et pas très agressif). Mais ce vernis, soit il est spécial cuir et vous en mettez sur tout le cuir, soit vous l’appliquez au pinceau, liquide juste pour qu’il coule dans la rainure.
 
-![](./images/cuirtiksam32.jpg)
+![Pièce de cuir gravée, rinceaux rehaussés de clair dans les rainures](./images/cuirtiksam32.jpg)
 
 Il existe des teintures de "fond" qui vont se jeter dans les gravures pour les rendre plus foncées et il y en a qui font le contraire (elles laissent le fond des gravures claires et assombrissent la surface). En fait, en plus de la texture de ces teintures, la technique pour les appliquer varie.
 
@@ -409,7 +409,7 @@ Aussi, utiliser différentes teintures en fonction des reliefs peut donner un se
 
 #### Marteler, ciseler, repousser, embosser le cuir
 
-![](./images/cuirtiksam33.jpg)
+![Phénix martelé dans un cercle écrasé au tournevis sur cuir souple](./images/cuirtiksam33.jpg)
 
 -   Ici j’ai coupé au cutter les bords du phoenix
 -   Le cercle autour, c’est juste écrasé avec un tournevis
@@ -430,7 +430,7 @@ Personnellement, je trouve que découper le cuir est une étape qui rend le trav
 
 Dernière étape, on martèle avec un matoir à tête incliné pour donner du relief. L’inclinaison du mattoir permet de donner un sens au relief.
 
-![](./images/cuirtiksam34.jpg)
+![Schéma de matoirs et du relief qu'ils laissent dans le cuir, en coupe](./images/cuirtiksam34.jpg)
 
 Un burin, une tête de clou arrondi, ça marche aussi. L’arrondi permet d’éviter le déchirement de l’épiderme lors de l’écrasement. Le martelage fonce le cuir au niveau de l’écrasement. Vous pouvez encore accentuer le relief/motif en teintant en plus sombre le cuir écrasé ou colorer le motif en relief.
 
@@ -465,7 +465,7 @@ C’est décoratifs; Les boucles, les anneaux, les rivets aussi.
 
 Souvent on utilise un rivet tubulaire à marteler en 2 pièces. Il faut savoir une chose: le cuir, c’est comme le tissu, c’est mou, ça bouge. Aussi quand vous allez marteler, le rivet aura tendance à se plier de travers. Pour éviter ça: travailler bien à plat, sur une surface dure (plat de l’étau, plaque de fonte...), le cuir tenu fermement contre la surface dure si possible.
 
-![](./images/cuirtiksam35.jpg)
+![Schéma de pose d'un rivet tubulaire en deux pièces, et rivet plié de travers](./images/cuirtiksam35.jpg)
 
 Le cuir fait un mouvement de ressort, si la surface sur laquelle vous marteler fait de même (le bois de la table, aussi dur soit-il est mou et élastique quand même), le pied du rivet bouge pendant le martelage, c’est donc la fin des haricots.
 
@@ -478,7 +478,7 @@ Couture & Laçage
 
 #### Couture ou laçage décoratif
 
-![](./images/cuirtiksam36.jpg)
+![Trois exemples de laçage en croix et de coutures décoratives au fil clair](./images/cuirtiksam36.jpg)
 
 Une couture ou un laçage en croix, c’est toujours joli. Choisir une couleur bien apparente peut être très décoratif.
 

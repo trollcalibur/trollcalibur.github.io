@@ -20,7 +20,7 @@ Le cuir choisi était un colletin de bœuf de 3mm d’épaisseur, tannage végé
 
 Lorsque nous avons fait les grèves, nous avions deux paires à produire ainsi que d’autres pièces, donc un colletin entier a été nécessaire.
 
-![](./images/01.jpg)
+![Colletin de bœuf entier à côté d'une règle métallique](./images/01.jpg)
 
 Pour information, à partir de cette pièce de cuir de 1,5 m², nous avons pu réaliser deux paires de grèves, deux paires de poignets de force de 12 cm de long, et une paire de spalières (sangles comprises). Cette pièce a été achetée chez un grossiste au prix de 30 EUR HT le m², soit environ 50 EUR TTC pour la pièce entière.
 
@@ -39,7 +39,7 @@ Cuir de bœuf en croûte (ne pas confondre avec de la croûte de cuir) - tannage
 -   Une pince emporte pièce
 -   Des rivets à mater (8mm et 12mm)
 
-![](./images/09.jpg)
+![Rivets à mater, parties mâles et femelles](./images/09.jpg)
 
 -   Un marteau
 -   6 boucles de 30 mm et 6 passe sangles
@@ -51,7 +51,7 @@ Cuir de bœuf en croûte (ne pas confondre avec de la croûte de cuir) - tannage
 
 Commencez par reporter le patron ci-dessous sur du papier.
 
-![](./images/02.gif)
+![Patron de la demi-grève en trois pièces avec cotes A à D, boucles et sangles](./images/02.gif)
 
 ### Légende
 
@@ -62,7 +62,7 @@ Commencez par reporter le patron ci-dessous sur du papier.
 
 Nous aurions pu decouper des pièces correspondants à "greve+sangle" en une seule pièce de cuir comme ceci:
 
-![](./images/13.gif)
+![Schéma d'une pièce de grève découpée d'un seul tenant avec ses sangles](./images/13.gif)
 
 Découper les sangles à part nous a permis d'économiser sur le cuir.
 
@@ -76,9 +76,9 @@ Superposez les différentes « strates » de cuir de la façon désirée, puis m
 
 Il ne vous reste plus qu’à assembler à l’aide des rivets. Enfoncez les parties mâles des rivets côté croûte (côté rugueux), posez la partie à assembler en faisant correspondre les trous. Enfin, fermez les rivets à l’aide des parties femelles que vous écraserez sur les parties mâles au marteau.
 
-![](./images/03.jpg) ![](./images/04.jpg)
+![Pièces de cuir de la grève superposées et perforées pour les rivets](./images/03.jpg) ![Strates de cuir de la grève assemblées par des rivets à mater](./images/04.jpg)
 
-![](./images/05.jpg)
+![Tranche de la grève rivetée montrant le chevauchement des strates](./images/05.jpg)
 
 #### Notes
 
@@ -101,7 +101,7 @@ Dans l’optique de simple mise en forme que nous recherchons, l’eau chaude se
 
 Plongez donc vos pièces dans l’eau chaude de votre baignoire. Noyez le cuir : vous verrez s’échapper une multitude de très fines bulles : preuves que vous avez bien choisi votre cuir. Un bain de 10 à 15 minutes devrait amplement suffire.
 
-![](./images/06.jpg)
+![Pièces de cuir rivetées plongées dans le bain d'eau chaude de la baignoire](./images/06.jpg)
 
 ### Mise en forme
 
@@ -109,7 +109,7 @@ Nous allons former les pièces directement sur le porteur. Travailler à deux es
 
 Posez les pièces à même la peau et compressez les sur les tibias et tout autour des mollets à l’aide des bandes de tissu ou de plastique.
 
-![](./images/07.jpg)
+![Cuir mouillé maintenu sur les jambes par des sacs poubelle et du ruban adhésif](./images/07.jpg)
 
 N’utilisez pas de bandes médicales. La grosseur du tissage laisserait des empreintes inesthétiques dans le cuir. A défaut d’avoir du tissu en quantités suffisantes, nous avons utilisé des sacs poubelle. Le maintien en place des bandes est fait à l’aide de ruban adhésif de bricolage. Sur du tissu, utilisez des épingles à nourrice. Inutile de serrer très fort : c’est inutile tant que le cuir épouse au mieux la forme du tibia et du mollet, et cela laisserait encore des traces et des déformations disgracieuses après séchage.
 
@@ -119,7 +119,7 @@ Otez les bandes et dégagez délicatement les pièces de cuir de leur modèle. T
 
 Pour le reste du séchage, posez les demi grèves sur une surface plane en appui sur leurs arrêtes, donc le devant face à vous.
 
-![](./images/08.jpg)
+![Deux demi-grèves moulées posées sur leurs arêtes pour sécher](./images/08.jpg)
 
 Laissez ainsi jusqu’à évaporation totale de l’eau, au moins 24h. Le cuir devra être parfaitement sec pour la suite des opérations.
 
@@ -133,17 +133,17 @@ Leur longueur sera égale à deux fois l'espace d'ouverture que vous avez décid
 
 Cette photo montre une petite astuce pour poser un rivet à mater sur une pièce courbe :
 
-![](./images/11.jpg)
+![Grève courbe posée sur une barre métallique pour mater un rivet au marteau](./images/11.jpg)
 
 Moins de 3cm fragiliserait l'ensemble et l'exposerait à la déchirure lors du serrage des sangles. Ne percez pas les trous pour l'aiguille des boucles maintenant, posez d'abord ces dernières.
 
 Les deuxièmes bandes de cuir, plus courtes, vont servir à fixer les boucles et les passe sangles. Elles auront la même forme que les sangles, avec les bords arrondis, mais ne feront que 5 à 6 cm de long :
 
-![](./images/10.gif)
+![Schéma de la bande de fixation de boucle avec deux trous et rainure centrale](./images/10.gif)
 
 Lorsque vous allez plier ces pièces autour de la boucle, trempez les dans l'eau tiède et pliez les très doucement. Si vous ne prenez pas ces précautions, vous risquez de casser net le cuir, même si celui-ci n'a pas été durci. Vous pouvez aussi faire une rainure sur la zone de pliage, côté croûte, à l'aide d'une petite lime ronde. Cela facilite encore le pliage. Avant de poser le rivet, n'oubliez pas non plus d'insérer le passe sangle derrière la boucle.
 
-![](./images/12.jpg)
+![Boucle et passe-sangle fixés par une bande de cuir pliée et un rivet, légendés](./images/12.jpg)
 
 Les boucles seront-elles aussi fixées à 3 ou 4 cm du bord de la grève, comme les sangles. Mais avant de les fixer, vérifiez que vos sangles sont assez longues pour atteindre les boucles. Si ce n'était pas le cas, il vous faudrait fixer les boucles plus prêt du bord, à vos risques et périls...
 
@@ -161,7 +161,7 @@ Enfin, votre cuir reste malgré tous les traitements que nous lui avons fait sub
 
 Voici les grêves finies :
 
-![](./images/14.jpg)
+![Paire de demi-grèves teintes en noir, avec sangles et boucles](./images/14.jpg)
 
 ## Et ensuite ?
 

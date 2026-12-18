@@ -15,7 +15,7 @@ Basé sur un modèle historique, il convient pour toute la période celte et dar
 
 Voilà ce à quoi ça devrait ressembler au final :
 
-![](./images/final.jpg)
+![Dessin du pantalon terminé avec sa ceinture coulissante à cordon](./images/final.jpg)
 
 ### Le tissu
 
@@ -27,7 +27,7 @@ Sinon, du lin d'ameublement, ça a un aspect sympa, moins propre que du coton.
 
 Pour commencer, avec un tissu de 1m50 de large, pliez-le en deux comme indiqué :
 
-![](./images/pliage.jpg)
+![Schéma du tissu plié en deux avec les points repères du tracé](./images/pliage.jpg)
 
 Puis épinglez les deux épaisseurs ensemble, pour ne pas que ça bouge, et tracez comme sur le schéma.
 Comme mesure, j'ai pris :
@@ -42,7 +42,7 @@ Ensuite, coupez dans les deux épaisseurs, sans couper entre a et e, ça vous é
 
 Cousez entre d et c, sur les deux jambes.
 
-![](./images/scan167.jpg)
+![Schéma des deux jambes cousues entre d et c, encore séparées](./images/scan167.jpg)
 
 Épinglez les deux jambes ensemble, entre b et c.
 Maintenant, essayez et faites l'ourlet du bas des jambes à la longueur nécessaire.
@@ -50,7 +50,7 @@ Maintenant, essayez et faites l'ourlet du bas des jambes à la longueur nécessa
 Essayez et regardez jusqu'où ça remonte, ça devrait pas être loin du nombril.
 Repliez la longueur nécessaire. Sur toute cette longueur, à l'avant, faites un ourlet de chaque côté, vers l'intérieur, puis cousez les deux jambes ensemble, sans coudre là où vous venez de faire l'ourlet.
 
-![](./images/scan169.jpg)
+![Schéma des deux jambes assemblées, ouverture laissée à l'avant](./images/scan169.jpg)
 
 Ensuite, retournez le pantalon, que les coutures soient à l'intérieur.
 
@@ -58,7 +58,7 @@ Repliez le haut (là où vous avez laissé une ouverture) et cousez, après avoi
 
 Vous venez de terminer votre pantalon ! Merci qui ? Merci tonton migul !
 
-![](./images/pantalon.jpg)
+![Pantalon terminé en tissu écossais avec son cordon à la taille](./images/pantalon.jpg)
 
 ### Si vous ne cherchez pas l'historique
 

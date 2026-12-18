@@ -41,7 +41,7 @@ Les ingrédients listés ci-dessous devraient suffire à nourrir 5-6 personnes e
 -   1 oignon de taille moyenne
 -   7dl d'eau chaude
 
-## [![](./images/01a.JPG)](/images/legacy/7529/01a.JPG) [![](./images/01b.JPG)](/images/legacy/7529/01b.JPG)
+## [![Ingrédients : haricots trempés dans une passoire, lard, oignons, moutarde, mélasse, sucre brun](./images/01a.JPG)](/images/legacy/7529/01a.JPG) [![Ingrédients et ustensiles au camp : marmite, lard, moutarde, oignon haché, planche et couteau](./images/01b.JPG)](/images/legacy/7529/01b.JPG)
 
 ## Marche à suivre
 
@@ -55,44 +55,44 @@ Découpez le lard en gros lardons, et hachez grossièrement l'oignon. Si vos clo
 
 Pour éviter de pleurer en hachant les oignons, commencez par les couper en deux et les tremper dans un bol plein d'eau, pendant que vous préparez le reste des ingrédients.
 
-[![](./images/02.JPG)](/images/legacy/7529/02.JPG)
+[![Haricots égouttés, lardons, oignon haché et sauce préparés](./images/02.JPG)](/images/legacy/7529/02.JPG)
 
 Remplissez votre marmite comme suit:
 
 -   La moitié du lard, de préférence les morceaux les plus gras, au fond de la marmite
 
-[![](./images/03.JPG)](/images/legacy/7529/03.JPG)
+[![Première moitié du lard en morceaux au fond de la marmite](./images/03.JPG)](/images/legacy/7529/03.JPG)
 
 -   La moitié des haricots
 
-[![](./images/04b.JPG)](/images/legacy/7529/04b.JPG)
+[![Couche de haricots dans la marmite suspendue au-dessus du bac à charbons](./images/04b.JPG)](/images/legacy/7529/04b.JPG)
 
 -   Les oignons hachés
 
-[![](./images/05a.JPG)](/images/legacy/7529/05a.JPG)
+[![Couche d'oignons hachés étalée sur les haricots dans la marmite](./images/05a.JPG)](/images/legacy/7529/05a.JPG)
 
 -   Le reste des haricots
 
-[![](./images/06.JPG)](/images/legacy/7529/06.JPG)
+[![Reste des haricots ajouté dans la marmite suspendue](./images/06.JPG)](/images/legacy/7529/06.JPG)
 
 -   Enfin, le reste du lard
 
-[![](./images/07.JPG)](/images/legacy/7529/07.JPG)
+[![Reste du lard en morceaux réparti sur la dernière couche de haricots](./images/07.JPG)](/images/legacy/7529/07.JPG)
 
 Préparez la sauce en mélangeant la moutarde, la mélasse, le sucre brun, les clous de girofle moulus, et l'eau chaude. Pas de panique si vous n'arrivez pas à bien homogénéiser le mélange, ça ne devrait pas avoir d'impact sur le goût final (j'ai parfois la moutarde qui peine un peu à se mélanger au reste).
 
 Rajouter la sauce dans la marmite, elle devrait tout juste couvrir le reste des ingrédients. Refermez la marmite avec un couvercle.
 
-[![](./images/08a.JPG)](/images/legacy/7529/08a.JPG) [![](./images/08b.JPG)](/images/legacy/7529/08b.JPG)
+[![Marmite remplie de sauce couvrant tout juste haricots et lard](./images/08a.JPG)](/images/legacy/7529/08a.JPG) [![Marmite remplie de sauce suspendue au-dessus des charbons](./images/08b.JPG)](/images/legacy/7529/08b.JPG)
 
 La recette originale préconise de cuire 8h au four à 120°C, ou dans une mijoteuse à feu doux, jusqu'à ce que les haricots soient tendres. Par expérience ça fonctionne aussi très bien sur une marmite couverte accrochée au-dessus d'un bac à charbons, et on peut se permettre de cuire un peu moins longtemps (dans le doute, goûtez).
 
-![](./images/09.JPG)
+![Marmite suspendue à un trépied au-dessus du bac à charbons pour la cuisson](./images/09.JPG)
 
 En cours de cuisson, vérifiez l'aspect de vos haricots, et n'hésitez pas à rajouter un peu d'eau au besoin (surtout lors d'une cuisson au four). Vous pouvez aussi mélanger un peu vos haricots après quelques heures de cuisson, pour éviter que ceux sur le dessus ne se désèchent.
 
-![](./images/10.JPG)
+![Haricots en fin de cuisson dans la marmite suspendue au trépied, de nuit](./images/10.JPG)
 
 Salez à votre convenance, et dégustez :). A noter que c'est un plat qui se réchauffe très bien, si vous avez des restes ils peuvent tenir quelques temps au frigo sans problème.
 
-[![](./images/11.JPG)](/images/legacy/7529/11.JPG)
+[![Haricots cuits et caramélisés dans la marmite, cuillère en bois](./images/11.JPG)](/images/legacy/7529/11.JPG)

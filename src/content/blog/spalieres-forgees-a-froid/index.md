@@ -18,7 +18,7 @@ Pour réaliser ces spalières il vous faudra :
 -   Pas mal d'outillage, de motivation et d'organisation.
 -   Le reste de ce dont vous avez besoin est décrit plus loin dans le texte.
 
-![](./images/0109001.jpg)
+![Spalière en acier poli portée sur l'épaule, avec croix rivetée et lames articulées](./images/0109001.jpg)
 
 ## LE TRACÉ
 
@@ -26,7 +26,7 @@ La base mais aussi l'étape la plus importante de la réalisation, j'ai vu que b
 
 ### Matériel
 
-1.  ### ![](./images/0109002.jpg)
+1.  ### ![Matériel de traçage numéroté : papier millimétré, pointe sèche, compas, règles, mètre ruban, tôle](./images/0109002.jpg)
 
     Du papier millimétré avec ce genre de papier on dessine plus vite et sans équerre. Une fois l'étude du patron terminée et son dessin exécuté on peut le reproduire à l'identique sur la tôle puis le conserver précieusement et reprendre des mesures dessus au cas où.
 
@@ -53,7 +53,7 @@ Je ne peux pas vous mâcher plus le travail, il faut bien que vous bossiez un pe
 
 Avant de commencer à découper votre tôle munissez-vous de toutes les protections adéquates :
 
-![](./images/0109003.jpg)
+![Équipement de protection : gants en cuir, lunettes couvrantes, protections auditives et masque](./images/0109003.jpg)
 
 *Avertissement : Trollcalibur et moi-même ne saurions être responsables des blessures que vous pourriez subir en utilisant les techniques et les outils décrits dans cet article. Si vous ne vous sentez pas capables de réaliser ces pièces d'armures ne le faites pas vous risquez de sérieuses blessures si vous ne respectez pas les règles élémentaires de sécurité !!!*
 
@@ -68,7 +68,7 @@ J'en ai fait la triste expérience il y a peu, je coupais la tôle avec ma meule
 
 Passons à la découpe, il suffit de fixer la tôle sur un établi à l'aide de serre-joints et de découper vos formes avec une meuleuse et un disque à tronçonner de 2 voire 1 mm d'épaisseur, vous pouvez le faire avec une scie sauteuse mais je n'utilise pas cette technique, je préfère la meuleuse.
 
-![](./images/0109004.jpg)On découpe la pièce tout en laissant 2 mm environ de marge sur tout le tour, vous pouvez vous servir du disque pour dégrossir en effectuant des passes sur les bords de la pièce mais toujours de l'intérieur du disque vers l'extérieur, c'est ce qu'on appelle meuler, pour cette opération vous pouvez utiliser un disque plus épais appelé "disque à meuler" ou à "ébarber".
+![Pièce principale de spalière découpée et percée dans la tôle, tracés visibles](./images/0109004.jpg)On découpe la pièce tout en laissant 2 mm environ de marge sur tout le tour, vous pouvez vous servir du disque pour dégrossir en effectuant des passes sur les bords de la pièce mais toujours de l'intérieur du disque vers l'extérieur, c'est ce qu'on appelle meuler, pour cette opération vous pouvez utiliser un disque plus épais appelé "disque à meuler" ou à "ébarber".
 
 Une fois la pièce dégrossie j'utilise un disque à lamelles pour poncer les deux millimètres restant et arriver pile poil sur mon tracé, ce disque est composé d'une centaine de lamelles de toile abrasive qui servent à poncer ou ébarber les pièces de métal, je ne sais pas si on peut en trouver dans le commerce, personnellement c'est mon père qui travaille dans les fournitures industrielles qui me les fournit.
 
@@ -76,7 +76,7 @@ Il existe plusieurs granulométries différentes, j'utilise le grain 80 pour cet
 
 ### La meuleuse
 
-![](./images/0109005.jpg)J'utilise une petite meuleuse de 125 mm que je tiens à une main, j'ai enlevé la poignée qui ne me sert pas, orienté le cache disque de manière à avoir le maximum de disque sorti pour faire des découpes complexes et des ponçages précis sans pour autant rendre la meuleuse dangereuse : le cache disque sert de garde et empêche la main de rentrer en contact avec le disque.
+![Petite meuleuse sans poignée équipée d'un disque à lamelles](./images/0109005.jpg)J'utilise une petite meuleuse de 125 mm que je tiens à une main, j'ai enlevé la poignée qui ne me sert pas, orienté le cache disque de manière à avoir le maximum de disque sorti pour faire des découpes complexes et des ponçages précis sans pour autant rendre la meuleuse dangereuse : le cache disque sert de garde et empêche la main de rentrer en contact avec le disque.
 
 Choisissez une meuleuse avec un interrupteur vers la tête car c'est à cet endroit que vous devez la tenir pour éviter de fatiguer trop vite et faire un travail précis et sans trop de danger. Vous n'êtes pas obligés de la tenir à une main mais moi je préfère, après si vous n'êtes pas très doués utilisez-la à deux mains mais vous aurez plus de mal.
 
@@ -84,7 +84,7 @@ La meuleuse munie d'un disque à lamelles.
 
 ## LE PERÇAGE
 
-![](./images/0109006.jpg)
+![Perceuse à colonne utilisée pour percer les trous de la tôle](./images/0109006.jpg)
 
 Une fois votre pièce coupée et ébarbée, percez les trous que vous avez définis au traçage, pour ce faire vous pouvez utiliser une perceuse normale ou bien si vous avez de la chance avec une perceuse à colonne.
 
@@ -96,7 +96,7 @@ Passer un coup de disque à lamelles pour ébarber les trous que vous venez de p
 
 Personnellement je fais toujours mes ourlets avant de mettre la tôle en forme, c'est plus facile et mieux fini, par contre pour faire un ourlet sur une courbe il vaut mieux le faire une fois la pièce mise en forme.
 
-![](./images/0109007.jpg)
+![Outils pour l'ourlet numérotés : marteau de chaudronnier, maillet, enclume plate dans l'étau, haltère](./images/0109007.jpg)
 
 Pour faire mon ourlet voici le matériel que j'utilise :
 
@@ -107,27 +107,27 @@ Pour faire mon ourlet voici le matériel que j'utilise :
 
 Bon commençons notre ourlet, prenez votre pièce le tracé sur le dessus, prenez une pince et tordez légèrement le métal à l'endroit prévu pour l'ourlet, il faut partir d'un côté, avancer petit à petit pour rejoindre l'autre, vous devez poser votre pince pour que son "nez" arrive pile sur votre trait à chaque fois.
 
-![](./images/0109008.jpg)
+![Tracé de la coupure en pointe et bande de métal réservée à l'ourlet, photo floue](./images/0109008.jpg)
 
 Voilà pourquoi il est intéressant de tout tracer avant, je fais généralement une bande de 5mm de large que j'ajoute au segment sur lequel je veux faire un ourlet. Pour faire un ourlet sur une pièce qui finit en pointe vous serez obligé de faire une coupure au sommet de cette pointe. Et comme une photo vaut mieux qu'un discours regardez cette photo un peu trouble certes mais on voit bien le tracé pour la coupure et la bande de métal réservée pour l'ourlet...
 
-![](./images/0109009.jpg)
+![Bord de la tôle légèrement plié à la pince sur la ligne d'ourlet](./images/0109009.jpg)
 
 Si vous avez plutôt bien réussi à tordre le métal voilà ce que vous avez obtenu :
 
 Personnellement je ne me sers même plus de la pince je le fais directement au marteau sur l'enclume mais si vous débutez optez pour la pince c'est plus simple. D'autre part cette pince a été poncée au disque à lamelles pour enlever ses dents et empêcher de marquer le métal, vous pouvez aussi bien trouver une pince plate sans dents mais c'est plus rare.
 
-![](./images/0109010.jpg)
+![Tôle alignée sur le bord de l'enclume, languette martelée à 90°](./images/0109010.jpg)
 
 Maintenant placez votre tôle sur l'enclume tout en prenant garde d'aligner la limite de l'ourlet sur le bord de cette dernière puis martelez la partie tordue pour l'amener à 90°.
 
 Placez la tôle à plat sur l'enclume languette vers le haut, puis martelez cette dernière vers l'intérieur avec votre tête de marteau à 45° environ, pour cette opération vous devez tenir la pièce à la main donc n'oubliez pas les gants car finalement c'est la main qui va absorber les chocs.
 
-![](./images/0109011.jpg)
+![Languette de l'ourlet martelée vers l'intérieur, vue rapprochée du pli](./images/0109011.jpg)
 
 Pour finir posez la tôle à plat puis martelez progressivement d'un bout à l'autre pour replier le métal, une fois à plat martelez plus fort tout en gardant la tête du marteau bien à plat pour ne pas marquer le métal. Contrôlez bien l'épaisseur de l'ourlet sur toute sa longueur, en martelant fort on élargit l'ourlet, vous pouvez jouer là-dessus pour ajuster au cas où.
 
-![](./images/0109012.jpg)
+![Ourlet replié à plat au marteau sur l'enclume](./images/0109012.jpg)
 
 Pour les ourlets des petits côtés ils se replieront par-dessus les précédents donc vous aurez une surépaisseur à l'angle donc vous devrez marteler fort pour avoir une épaisseur équivalente au reste, ceci va déformer un peu l'angle et l'arrondir, ne vous inquiétez pas, un coup de disque à lamelles et l'affaire est dans le sac.
 
@@ -135,11 +135,11 @@ Pour finir l'ourlet vous pouvez faire une soudure à l'étain sur la coupure au 
 
 Voilà votre ourlet est fini, il ne reste plus qu'à répéter l'opération pour finir le boulot, entraînez-vous d'abord sur une chute ébarbée pour vous faire la main et comprendre comment le métal réagit...
 
-![](./images/0109013.jpg)
+![Lame de spalière plate avec ses ourlets terminés sur tout le pourtour](./images/0109013.jpg)
 
 ## LA MISE EN FORME
 
-![](./images/0109014.jpg)Voici le matériel dont vous avez besoin pour mettre en forme vos pièces bombées :
+![Billot creusé en demi-sphère, marteau à tête sphérique et pièce bombée en coupole](./images/0109014.jpg)Voici le matériel dont vous avez besoin pour mettre en forme vos pièces bombées :
 
 -   Un billot creusé en demi-sphère et chauffé au décapeur thermique pour durcir le bois, si vous voulez plus d'info allez voir le tutoriel de notre ami Tiksam sur la forge à froid...;)
 -   Un marteau à tête sphérique.
@@ -151,7 +151,7 @@ Entraînez-vous sur du métal moins épais pour vous faire la main on comprend t
 
 Une fois que notre pièce épouse parfaitement le creux partout et que l'on a une sorte de coupole on va refermer un peu la pièce vers l'intérieur sur toute la partie courbée du patron histoire que la pièce englobe bien l'épaule. Pour ce faire on pose la pièce verticalement au centre du creux puis on martèle un peu sur tout le pourtour de la courbe qu'on a décidé de refermer, et comme avant on fait en sorte que le métal épouse le bois régulièrement et en continuité.
 
-![](./images/0109015.jpg)
+![Pièce principale mise en forme, couverte de traces de coups de marteau](./images/0109015.jpg)
 
 Bon c'est pas facile à mettre sur le papier mais vous trouverez bien votre technique au bout d'un moment, il faut se lancer.
 
@@ -165,7 +165,7 @@ Faites attention de bien procéder par petites étapes sinon vous risquez de tro
 
 Matériel :
 
-1.  ![](./images/0109016.jpg)Des morceaux de mousses recouverts de matière abrasive, même usés ça fait des cales à poncer confortables de plus elles épousent les formes de votre pièce.
+1.  ![Matériel de ponçage et polissage numéroté : mousses abrasives, cale, papier de verre, disque de coton](./images/0109016.jpg)Des morceaux de mousses recouverts de matière abrasive, même usés ça fait des cales à poncer confortables de plus elles épousent les formes de votre pièce.
 2.  Une sorte de scotch britt industriel, pour la finition.
 3.  Une cale à poncer.
 4.  Du papier de verre pour métal.
@@ -183,18 +183,18 @@ Une fois le polissage fini on dégraisse à l'acétone puis on passe deux couche
 
 ## LA CROIX
 
-![](./images/0109017.jpg)![](./images/0109018.jpg)Petite parenthèse pour parler de la pièce décorative que j'ai ajoutée sur mes spalières, elle a été dégrossie à la meuleuse, finie à la lime triangulaire, colorée à la mini torche à butane et rivetée sur la spalière.
+![Mini torche à butane et trois pièces triangulaires en acier pour la croix décorative](./images/0109017.jpg)![Pièces en acier colorées à la mini torche, reflets bleus et bruns](./images/0109018.jpg)Petite parenthèse pour parler de la pièce décorative que j'ai ajoutée sur mes spalières, elle a été dégrossie à la meuleuse, finie à la lime triangulaire, colorée à la mini torche à butane et rivetée sur la spalière.
 
 Voici des exemples de colorations décoratives faites avec la mini torche, on peut obtenir tout un tas d'effets différents suivant que l'on chauffe dessus, dessous, uniformément ou non à vous de découvrir les possibilités offertes, par contre c'est une coloration de surface donc elle part au ponçage...
 
 ## SANGLERIES ET RIVETAGE
 
-![](./images/0109019.jpg)
+![Intérieur des deux spalières avec les sangles de cuir rivetées](./images/0109019.jpg)
 
 Pour faire tenir vos pièces ensemble et pour fixer le tout sur votre armure il vous faut du cuir et des rivets.
 Comme pour le reste on passe par les cases dessins, essais, études, etc., etc. Pour vos essais utilisez des attaches parisiennes en lieu et place des rivets ça vous permettra de tester la pièce d'armure avant de la riveter définitivement.
 
-![](./images/0109020.jpg)Matériel :
+![Matériel numéroté pour les sangles : cuir tracé, règle, stylo, poinçon, compas, ciseaux](./images/0109020.jpg)Matériel :
 
 1.  Du cuir pas trop épais 2 mm max.
 2.  Règle et stylo.
@@ -208,7 +208,7 @@ Une fois vos sangles terminées il faut les fixer sur l'armure, pour ce faire vo
 
 Matériel :
 
-1.  ![](./images/0109021.jpg)Lime ronde pour ajuster un trou au cas où.
+1.  ![Matériel de rivetage numéroté : limes, pointeaux, sangles, pince coupante, marteau, rivets, rondelles](./images/0109021.jpg)Lime ronde pour ajuster un trou au cas où.
 2.  Lime pour ébarber les rivets tubulaires.
 3.  Pointeaux pour redonner une forme ronde aux rivets tubulaires une fois coupés.
 4.  Les sangles.
@@ -223,6 +223,6 @@ Il faut faire des essais pour trouver la bonne taille suivant l'épaisseur à ri
 
 Dans le cas des spalières on rivète en partant de la pièce du bas pour remonter vers l'épaule, si vous faites l'inverse certains emplacements de rivets seront inaccessibles.
 
-![](./images/0109022.jpg)
+![Paire de spalières terminées, polies miroir avec croix décoratives](./images/0109022.jpg)
 
 Voilà vos spalières finies. Un petit coup d'huile ou de graisse pour les protéger et vous pourrez faire baver vos amis de GN...

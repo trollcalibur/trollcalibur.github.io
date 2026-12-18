@@ -13,7 +13,7 @@ legacy:
 
 Hop !
 
-![](./images/dents1.jpg)![](./images/dents2.jpg)
+![Personne portant les dents d'orc en plastique, crocs dépassant de la lèvre inférieure](./images/dents1.jpg)![Dents d'orc portées, vues de profil en gros plan](./images/dents2.jpg)
 
 J'avais déjà expérimenté avec succès la techique pour faire des dents de vampire expliquées ici : [http://www.aufildujeu.com/articles/08-2004/De\_lart\_de\_la\_fabrication\_simple\_de\_canines\_de\_vampire\_moul%C3%A9es\_sur\_vos\_dents](http://www.aufildujeu.com/articles/08-2004/De_lart_de_la_fabrication_simple_de_canines_de_vampire_moul%C3%A9es_sur_vos_dents)
 

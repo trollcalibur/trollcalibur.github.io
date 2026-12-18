@@ -8,7 +8,7 @@ pubDate: 2003-03-31
 ---
 Une recette en provenance des Monts de la Mortkahûrle, qui fit les beaux jours de l’Auberge de la Coulée Noire juste avant que le Troll Dedruc n’en prisse les commandes...
 
-![](./images/lapin_echalotes06.jpg)
+![Assiette de morceaux de lapin mijotés en sauce](./images/lapin_echalotes06.jpg)
 
 Pour 6 personnes :
 - 1 lapin

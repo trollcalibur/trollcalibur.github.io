@@ -33,18 +33,18 @@ Merci.
 
 Voici quelques photos complémentaires au projet casque.
 
-![](./images/casque-1.jpg)
+![Casque riveté à large bord](./images/casque-1.jpg)
 
-![](./images/casque-2.jpg)
+![Casque riveté à protège-visage et plastron d'acier sur un mannequin](./images/casque-2.jpg)
 
-![](./images/casque-3.jpg)
+![Quatre casques rivetés](./images/casque-3.jpg)
 
 ## Le gantelet
 
 Voici quelques photos complémentaires au projet gantelet.
 
-![](./images/gantelet-1.jpg)
+![Gantelet gothique porté, poing fermé, vue de profil](./images/gantelet-1.jpg)
 
-![](./images/gantelet-2.jpg)
+![Paire de gantelets vue de l'intérieur, sangles de cuir et lacets bleus](./images/gantelet-2.jpg)
 
-![](./images/gantelet-3.jpg)
+![Paire de gantelets gothiques à doigts articulés](./images/gantelet-3.jpg)

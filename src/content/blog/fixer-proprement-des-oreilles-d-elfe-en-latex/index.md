@@ -21,7 +21,7 @@ Cet article propose d'expliquer comment appliquer de manière réaliste **et rap
 
 La méthode présentée dans cette article consiste à pré-colorer vos prothèses en latex, de manière à ce que l'application elle-même ne réclame que quelques minutes. Vous seront aussi présentées quelques astuces pour rendre le tout plus réaliste.
 
-![](./images/01.jpg) ![](./images/02.jpg)
+![Personne souriante portant une oreille d'elfe en latex et une manchette d'oreille](./images/01.jpg) ![Autre personne portant une oreille d'elfe en latex à peine dépassant des cheveux](./images/02.jpg)
 
 ## Matériel
 
@@ -41,11 +41,11 @@ Vous pouvez vous en passer si vous achetez des oreilles déjà peintes, ou si vo
 -   Du démaquillant, et du [démaquillant à colle](/blog/maquillage-produits-de-base/)
 -   Une paire de manchettes d'oreilles. C'est une espèce de boucle d'oreille qui se "clip" autour du lobe de l'oreille, et ne nécessite pas de s'être fait percer cette dernière.
 
-![](./images/03.jpg) ![](./images/04.jpg)
+![Manchette d'oreille à chaînettes, perles bleues et feuille de verre verte](./images/03.jpg) ![Manchette d'oreille à chaînettes et pendentif en forme de dé portée sur une oreille](./images/04.jpg)
 
 Les manchettes d'oreilles pourraient presque figurer dans la liste du matériel indispensable, mais ça dépend un peu de vos goûts (et de la longueur de vos cheveux). Elles serviront à cacher la limite entre la prothèse et la courbe extérieure de votre oreille.
 
-![](./images/05.jpg) ![](./images/06.jpg)
+![Oreille d'elfe posée, jonction cachée par une manchette d'oreille argentée](./images/05.jpg) ![Gros plan d'une prothèse d'oreille pointue avec manchette d'oreille](./images/06.jpg)
 
 ## Peindre les oreilles
 
@@ -55,7 +55,7 @@ Le problème avec les méthodes utilisées habituellement pour appliquer ce type
 
 Ci-dessous figure un exemple d'oreilles peintes. De gauche à droite: prothèse non-peinte; peau claire; peau bronzée; peau foncée.
 
-![](./images/07b.jpg)
+![Quatre prothèses : non peinte, peau claire, peau bronzée, peau foncée](./images/07b.jpg)
 
 Les couleurs à utiliser dépendent de votre type de peau. Chez [Graftobian](http://www.aradanicostumes.com/make_up/RMG_single_make), l'auteur original conseille les références suivantes:
 
@@ -80,7 +80,7 @@ ou Ebony |
 
 Pour peindre une oreille d'elfe, le meilleur moyen est de la visualiser en trois sections: le corps de l'oreille (1), le rabat (2), et la courbe arrière (3). Les nombres sur le schéma suivant correpondent aux chartes de couleur ci-dessus:
 
-![](./images/08.jpg)
+![Schéma de peinture de l'oreille en trois zones : corps, rabat, courbe arrière](./images/08.jpg)
 
 Par exemple, pour une peau claire, commencez par peindre le "corps" de l'oreille couleur "peau claire". Peignez ensuite le rabat avec une couleur plus claire, et liez les deux couleurs par un dégradé. Enfin, utiliser un peu de rose pour la courbe arrière de l'oreille, et là encore effectuez un dégradé.
 
@@ -104,11 +104,11 @@ Pour fixer des oreilles proprement, il suffit la plupart du temps d'**un tout pe
 
 Commencez par appliquer un peu de colle sur le rabat de la prothèse, et la fin de sa "courbe" arrière (les zones en jaune ci-dessous).
 
-![](./images/09.jpg)
+![Dos d'une prothèse, zones à encoller en jaune sur le rabat et la courbe arrière](./images/09.jpg)
 
 En faisant attention à ne pas vous mettre de colle dans les cheveux, glissez gentillement la prothèse en position par-dessus votre oreille. Si vous n'avez pas l'habitude, commencez par vous entrainer en face d'un mirroir avec une prothèse sans colle.
 
-![](./images/10.jpg) ![](./images/11.jpg)
+![Personne approchant la prothèse de son oreille en écartant ses cheveux](./images/10.jpg) ![Prothèse glissée en position par-dessus l'oreille](./images/11.jpg)
 
 Pressez les deux parties encollées de la prothèse pendant une minute (ou un peu plus longtemps, si il fait froid). La photo ci-dessous illustre la méthode la plus simple pour tenir la prothèse en place:
 
@@ -116,7 +116,7 @@ Pressez les deux parties encollées de la prothèse pendant une minute (ou un pe
 -   L'index en face, de l'autre côté du love
 -   Le majeur qui appuie le rabat de la prothèse contre votre tempe
 
-![](./images/12.jpg)
+![Prothèse maintenue entre pouce, index et majeur pendant le séchage de la colle](./images/12.jpg)
 
 Note: d'autres conseils pour l'utilisation de la colle de maquillage sont disponible dans [l'article suivant](/blog/maquillage-produits-de-base/).
 
@@ -130,8 +130,8 @@ Pour cacher le rabat, il suffit de le couvrir avec vos cheveux. Ce ne devrait pa
 
 Avant | Après |
 
-[![](./images/13a.jpg)](/images/legacy/7481/13a.jpg) | [![](./images/13b.jpg)](/images/legacy/7481/13b.jpg) |
-[![](./images/14a.jpg)](/images/legacy/7481/14a.jpg) | [![](./images/14b.jpg)](/images/legacy/7481/14b.jpg) |
+[![Avant : rabat de la prothèse visible sur la tempe, gros plan](./images/13a.jpg)](/images/legacy/7481/13a.jpg) | [![Après : rabat de la prothèse couvert par les cheveux, vue de profil](./images/13b.jpg)](/images/legacy/7481/13b.jpg) |
+[![Avant : oreille d'elfe posée, cheveux derrière l'oreille, vue de profil](./images/14a.jpg)](/images/legacy/7481/14a.jpg) | [![Après : cheveux rabattus sur le rabat, seule la pointe dépasse](./images/14b.jpg)](/images/legacy/7481/14b.jpg) |
 
 ### Cacher la jonction à la courbe de l'oreille
 
@@ -141,11 +141,11 @@ Comme expliqué plus haut, les manchettes d'oreille sont une solution beaucoup p
 
 Avant | Après |
 
-[![](./images/15a.jpg)](/images/legacy/7481/15a.jpg) | [![](./images/15b.jpg)](/images/legacy/7481/15b.jpg) |
+[![Avant : jonction visible entre la prothèse et la courbe de l'oreille](./images/15a.jpg)](/images/legacy/7481/15a.jpg) | [![Après : jonction cachée par une manchette d'oreille argentée](./images/15b.jpg)](/images/legacy/7481/15b.jpg) |
 
 Notez que certains manchons d'oreille incluent une partie à insérer dans le lobe de votre oreille, si celle-ci est percée. Si elle n'est pas percée, il suffit de porter le manchon "à l'envers" et de percer directement dans la prothèse en latex.
 
-![](./images/16.jpg)
+![Personne portant la prothèse avec une manchette à perles vertes fixée dessus](./images/16.jpg)
 
 ## Décollage et stockage
 
@@ -155,4 +155,4 @@ La colle qui reste sur votre peau peut être retirée en frottant à l'eau et au
 
 Une fois les prothèses retirées, stockez les dans un petit sachet en plasique (p.ex. petit sachet à congélation). En les protégeant ainsi des agressions extérieures (frottements, poussière, etc) vous devriez pouvoir les remettre souvent sans avoir à les re-peindre entre chaque utilisation.
 
-![](./images/17.jpg)
+![Prothèse d'oreille d'elfe rangée dans un sachet plastique](./images/17.jpg)

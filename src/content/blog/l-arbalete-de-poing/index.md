@@ -20,7 +20,7 @@ Une arbalète de poing à très faible coût de revient. Peut-être pas aussi me
 -   barre d’acier de 50cm ¾ de 12 ga
 -   barrette de bois de départ de 30 cm d’environ 6mm d’épaisseur
 
-![](./images/01.jpg)
+![Barre de pin brute, corps d'arbalète mis en forme et barrette de bois](./images/01.jpg)
 
 ## La base
 
@@ -36,7 +36,7 @@ Une arbalète de poing à très faible coût de revient. Peut-être pas aussi me
 -   Avec une meule, polissez légèrement les deux côtés latéraux de la gâchette. Et ce pour que l’étape suivante soit possible
 -   Percez à 1 cm du premier coin le plus petit trou possible
 
-![](./images/02.jpg)
+![Gâchette en tige d'acier pliée et percée](./images/02.jpg)
 
 ## L’arc
 
@@ -52,7 +52,7 @@ Puis :
 -   Pliez le restant de la barre d’acier pour former le guide, le percer de deux trous consécutifs puis le visser/clouer à l’arrière de l’arbalète
 -   Posez un élastique reliant l’arc à la gâchette
 
-[![](./images/03.jpg)](/images/legacy/6787/03.jpg)
+[![Schéma de l'arbalète de poing : arc, guide, charnière, levier, vis et clous](./images/03.jpg)](/images/legacy/6787/03.jpg)
 
 ## La corde
 
@@ -61,9 +61,9 @@ Puis :
 -   Tirez
 -   Remerciez Mam
 
-![](./images/04.jpg)
+![Arbalète de poing terminée avec sa corde en élastiques, vue de trois quarts arrière](./images/04.jpg)
 
-![](./images/05.jpg)
+![Arbalète de poing terminée, vue de trois quarts avant](./images/05.jpg)
 
 ## Quelques sites de conversion de poids et mesures
 

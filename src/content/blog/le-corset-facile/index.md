@@ -12,7 +12,7 @@ vignette: "./images/rococo_0.jpg"
 ---
 Tutoriel réalisé selon mes humbles moyens où je vous explique comment réaliser un corset "ceinture". Ce n’est pas aussi difficile que l’on pourrait croire, c’est surtout long... Le corset ceinture est plus facile que le corset "over chest" (couvrant la poitrine) car il demande moins d'ajustements.
 
-![](./images/rococo_0.jpg)
+![Corset ceinture noir à motifs brodés et fermeture busc devant, porté](./images/rococo_0.jpg)
 
 Les photos illustrent la réalisation d’un corset over chest.
 
@@ -45,7 +45,7 @@ Ce sont des anneaux en métal dans lesquels passera le laçage. Il en faut pour 
 
 C’est une pièce de métal en 2 parties qui sert à la fermeture avant du corset. Ça ressemble à ça :
 
-![](./images/busc.jpg)
+![Busc de corset en deux parties, crochets d'un côté et ergots de l'autre](./images/busc.jpg)
 
 ### Autre
 
@@ -58,16 +58,16 @@ Celui que je fournis ici est une taille standard femme, c'est-à-dire 38. Les va
 
 Donc. Comme je le disais, ce patron est pour une taille 38, mais le document fourni est en A4. Il va donc falloir user d’une photocopieuse pour l’ajuster, jusqu’à ce que le carré de référence fasse bien 10 cm (cliquer sur les images pour les avoir en taille complète).
 
-![](./images/patron_20corset_20partie_201.jpg)![](./images/patron_20corset_20partie_202.jpg)![](./images/patron_20corset_20partie_203.jpg)![](./images/patron_20corset_20partie_204.jpg)
+![Patron du corset, pièce 1 avec droit fil et carré d'échelle de 10 cm](./images/patron_20corset_20partie_201.jpg)![Patron du corset, pièce 2 avec droit fil et carré d'échelle de 10 cm](./images/patron_20corset_20partie_202.jpg)![Patron du corset, pièce 3 avec droit fil et carré d'échelle de 10 cm](./images/patron_20corset_20partie_203.jpg)![Patron du corset, pièce 4 imprimée à l'envers, avec carré d'échelle](./images/patron_20corset_20partie_204.jpg)
 
 La partie 4 est à l’envers, ne vous inquiétez pas. Toujours sur cette partie 4, il manque un petit bout de patron, mais en scotchant un bout de papier à l’emplacement manquant et en continuant les traits jusqu’à ce qu’ils se croisent, ça résout le problème.
 
 Découpez les différentes parties du patron et épinglez-les sur le tissu, en veillant à ce que la double flèche soit bien dans le droit fil. Tracez le contour du patron à la craie bien au bord du patron (sauf le long du côté où il y aura le laçage, laissez 5 cm de toile et de tissu en plus) sur les 3 tissus différents (dessus, toile et doublure), deux fois, une fois recto, une fois verso, pour obtenir 3x8 donc 24 pièces de tissu.
-![](./images/IMG_0795_0.JPG)
+![Quatre pièces de patron épinglées sur la toile en jean avant découpe](./images/IMG_0795_0.JPG)
 Et allez hop ! Découpez-moi tout ça !
 
 Je vous conseille de numéroter vos bouts de tissu de 1 à 4 et D et G (pour droite et gauche^^’) pour ne pas les mélanger ensuite :
-![](./images/IMG_0799_0.JPG)
+![Étiquette en papier numérotée épinglée sur une pièce de tissu](./images/IMG_0799_0.JPG)
 
 (Pas de panique, sur la photo il s’agit d’un 5 car c’est un autre modèle de corset)
 
@@ -77,20 +77,20 @@ Il va falloir assembler d’une part la doublure, et d’autre part le tissu de 
 
 Épinglez les différentes parties dans l’ordre le long de la ligne de couture, à environ 1 cm du bord du tissu, face contre face. Pour la partie de dessus, placer les 2 bouts de tissu face contre face, puis rajouter de part et d’autre les pièces de toile correspondantes.
 
-![](./images/IMG_0801_0.JPG)
+![Pièces de tissu fleuri et de toile en jean épinglées le long des coutures](./images/IMG_0801_0.JPG)
 
 *J’ouvre ici une parenthèse, car c’est le moment crucial où il faut choisir le style de fermeture du corset.*
 
 -   *Soit il n’y a qu’un laçage derrière, et rien devant, comme ça :*
 
-*![](./images/manon_0.jpg)*
+*![Corset blanc sans fermeture devant, porté, laçage dans le dos](./images/manon_0.jpg)*
 
 *C’est le plus facile à faire, mais il faut faire et défaire le laçage à chaque fois que l’on met le corset. Dans ce cas on épingle les pièces dans l’ordre 4g-3g-2g-1g-1d-2d-3d-4d.*
 
 -   *Si on veut le laçage devant, on assemble les pièces 1d-2d-3d-4d-4g-3g-2g-1g. Mêmes problèmes et avantages que le laçage derrière.*
 -   *Avec un busc ou une fermeture éclair, qui donne ça :*
 
- *![](./images/rococo_0.jpg) ![](./images/corset_20lenat_20devant_202_0_0.JPG)*
+ *![Corset noir à fermeture busc devant, exemple de fermeture avant](./images/rococo_0.jpg) ![Corset vichy bleu bordé de dentelle avec nœud, sur un mannequin](./images/corset_20lenat_20devant_202_0_0.JPG)*
 
 *On assemble les pièces en deux parties gauche et droite. C’est pareil pour un corset avec un laçage devant et derrière.
 Dans le cas d’une fermeture sur le côté par zip, assemblez comme ça : 4g-3g-2g-1g-1d-2d, 3d-4d pour l’ouverture à droite et l’inverse pour une ouverture à gauche. Voilà, je referme ma parenthèse.*
@@ -102,13 +102,13 @@ Ensuite coudre les parties épinglées avec un point droit assez petit, sans oub
 Comme je l’ai dit dans la présentation du matériel, il y a plusieurs façons de procéder.
 Avant tout, bien ouvrir toutes les coutures au fer à repasser :
 
-![](./images/IMG_0809_0.JPG)
+![Coutures du corset ouvertes au fer à repasser](./images/IMG_0809_0.JPG)
 Pour des baleines en métal, il faut fixer des passants dans lesquels se glisseront les baleines. Ces passants sont une sorte de ruban nommé *sergé à corset*. On le coud de part et d’autre d’une couture, sur les bords rabattus au fer précédemment. On arrive à ça :
 
-![](./images/IMG_0810_0.JPG)  ![](./images/IMG_0811_0.JPG)
+![Sergé à corset noir épinglé de part et d'autre des coutures ouvertes](./images/IMG_0810_0.JPG)  ![Passants en sergé cousus sur les rabats des coutures, prêts pour les baleines](./images/IMG_0811_0.JPG)
 Comme je ne suis pas sûre d’être très claire et que c’est une étape très importante, voilà un petit dessin :
 
-![](./images/shema_20serg_0.jpg)
+![Schéma en coupe du sergé cousu sur les rabats de couture, deux variantes](./images/shema_20serg_0.jpg)
 
 En procédant ainsi, l’endroit du corset n’a pas de couture apparente, mais on peut aussi vouloir de fines coutures apparentes le long des coutures d’assemblage. Pour obtenir cet effet, le sergé est cousu non seulement sur les rabats, mais aussi sur les couches de tissu apparentes, donc faire attention à la couleur du fil de cannette.
 
@@ -124,9 +124,9 @@ Replier le bord du tissu vers l’intérieur, et faire une couture assez loin du
 
 Certains utilisent de la colle pour cette étape, mais moi j’ai pas spécialement confiance, mais vous faites comme vous voulez.
 Sur la partie droite se trouvent les crochets. Placez cette partie sur le tissu de dessus, partie droite, mais à l’intérieur, et tracez une ligne le long de la baleine de support. Bien évidemment, vous ne pouvez pas écrire à l’emplacement des crochets, et vous avez donc une ligne discontinue.
-![](./images/placer_20le_20busque_0.jpg)
+![Partie à crochets du busc placée sur le devant pour tracer la ligne au crayon](./images/placer_20le_20busque_0.jpg)
 Après avoir placé la doublure face contre face avec le tissu de dessus, vous pouvez coudre le long de cette ligne, mais sans coudre sur les espaces. Comme ça, les crochets pourront s’insérer dans les ouvertures.
-![](./images/inserer_20le_20busque_0.jpg)
+![Crochets du busc insérés dans les ouvertures laissées dans la couture](./images/inserer_20le_20busque_0.jpg)
 
 Rabattez la doublure dans la bonne position, puis vous pouvez faire une petite couture le long du busc pour le fixer.
 
@@ -134,7 +134,7 @@ Pour la partie mâle, celle avec les petits champignons (ergots pour être corre
 
 Ah ben non, pas encore, on doit encore en terminer avec la doublure…
 Alors, placez le bout de corset comme il sera bientôt, fini, donc avec le beau tissu à l’extérieur, et la doublure dans le bon sens aussi. Normalement, la doublure devrait passer par-dessus les œillets, il faut donc la rabattre jusqu'à ce qu’elle arrive un peu avant la rangée d’œillets, comme ça :
-![](./images/doublure_0.jpg)
+![Doublure rabattue juste avant la rangée d'œillets du laçage](./images/doublure_0.jpg)
 Ensuite, un petit coup de couture, mais juste avec l’épaisseur de tissu qui a été rabattue pour poser les œillets, donc la couture ne doit pas se voir sur l’extérieur du corset.
 
 Là. On va pouvoir passer aux finitions.

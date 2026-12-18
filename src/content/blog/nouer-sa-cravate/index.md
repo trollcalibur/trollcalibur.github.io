@@ -18,19 +18,19 @@ Tous ces noeuds commencent soit face au cou, soit derrière, selon son tour de c
 
 C’est typiquement le noeud des artistes, des intellectuels de gauche et des anarchistes. Par sa forme ondoyante, il exprime le désir d’un anticonformisme.
 
-![](./images/noeud_lavalliere.jpg)
+![Dessin de la lavallière nouée et schéma du nouage en cinq étapes](./images/noeud_lavalliere.jpg)
 
 ## Noeud Papillon Double
 
 Notez l’esthétique de ce noeud qui se développe en diagonale à partir du centre du papillon.
 
-![](./images/double_noeud_papillon.jpg)
+![Dessin du nœud papillon double et schéma du nouage en sept étapes](./images/double_noeud_papillon.jpg)
 
 ## Noeud "Empire"
 
 Particulièrement adapté à la chemise col "Empire".
 
-![](./images/noeud_empire.jpg)
+![Dessin du nœud Empire sur col Empire et schéma du nouage étape par étape](./images/noeud_empire.jpg)
 
 ## Quelques ressources en plus
 

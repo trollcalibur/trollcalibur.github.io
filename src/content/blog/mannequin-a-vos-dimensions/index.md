@@ -17,7 +17,7 @@ Sélectionnez la victime/ le modèle et faites le se déshabiller (au minimum en
 
 Evidemment la pudeur a un prix : le plastique coupe un peu la circulation et fait sauna : on a vite très chaud ! moi je préfère être à poil…
 
-[![](./images/01.jpg)](/images/legacy/6783/01.jpg)
+[![Personne entourée de film étirable, appuyée sur deux cannes, avant le moulage](./images/01.jpg)](/images/legacy/6783/01.jpg)
 
 Préparez des bandes plâtrées: environ 12 m sur une largeur de 30 cm. Coupez en morceaux de 30 cm de long environ. On peut aussi utiliser une largeur plus faible (20 cm) mais c'est un peu moins pratique. La bande plâtrée coûtent autour de 20 euros pour 4 rouleaux de 3m\*30cm, mais achetée en gros ça peut baisser le prix de moitié.
 
@@ -39,7 +39,7 @@ Rajoutez des morceaux de bande plâtrées aux endroits où le moule semble fragi
 
 Quand c’est bien dur, démoulez précautionneusement, pour éviter d’arracher des poils et pour ne pas casser le moule. Le modèle peut aller prendre une douche.
 
-[![](./images/02.jpg)](/images/legacy/6783/02.jpg)
+[![Deux moitiés du moule en bandes plâtrées, face avant et face arrière](./images/02.jpg)](/images/legacy/6783/02.jpg)
 
 Posez le moule au sol, ouvert : laissez sécher 24H dans une pièce sèche.
 
@@ -51,7 +51,7 @@ Prenez 4 bombes 750 ml de mousse polyuréthane expansive. Tapissez chaque moiti�
 
 Assemblez les 2 parties du moule. Les moules sont fixées bord à bord à l'aide de bandes de plâtre. Les bandes de plâtre durcissent plus rapidement que la mousse polyuréthane : ça permet à l'assemblage de résister à l'expansion de la mousse : le trop plein de mousse sort par les trous au niveau du cou et des jambes.
 
-[![](./images/03.jpg)](/images/legacy/6783/03.jpg)
+[![Moule refermé avec des bandes de plâtre, mousse polyuréthane débordant aux jambes](./images/03.jpg)](/images/legacy/6783/03.jpg)
 
 Attendez 12H à 24H que la mousse de polyuréthane durcisse totalement, puis démoulez. Avec la quantité de bande plâtrée que j’ai indiqué, il est probable que le moule en plâtre ne résistera pas au démoulage, car je ne l'ai pas fait très épais et solide pour qu'il ne me coûte pas trop cher en bandes plâtrées. : si par contre, le moule en plâtre est destiné à plusieurs tirages, doublez la quantité de bandes plâtrées utilisées pour la confection du moule.
 
@@ -61,7 +61,7 @@ En plus du papier mâché je recouvre le mannequin (en papier mâché) de film a
 
 ## Résultat
 
-![](./images/04.jpg)
+![Mannequin démoulé recouvert d'une couche de papier mâché en papier journal](./images/04.jpg)
 
 ## Temps de travail
 

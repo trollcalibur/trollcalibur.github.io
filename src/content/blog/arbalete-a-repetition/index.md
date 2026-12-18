@@ -17,7 +17,7 @@ J'ai déposé un brevet pour l'Europe. Toute copie à but lucratif de cette arba
 Tous droits réservés l'échoppe Hellvetic.
 Il va de soi (pour ceux qui n'auraient pas compris) que la reproduction pour usage personnel est tout à fait légale.
 
-![](./images/01.jpg)
+![Prototype de l'arbalète à répétition vu de trois quarts, magasin en contreplaqué et levier d'armement](./images/01.jpg)
 
 Les photos utilisées dans ce document sont celles d'un prototype et bien que celui-ci soit tout à fait fonctionnel, certains détails ont pu être améliorés par la suite, c'est pourquoi je vous demanderai de vous fier aux mesures des plans et aux prescriptions matérielles qui l'accompagnent (et d'excuser la finition à la va-vite ; ainsi que de ne plus avoir autocad).
 
@@ -69,7 +69,7 @@ Au cours de cette étude, afin de faciliter la compréhension des plans, je déc
 Utiliser la grosse latte de sapin pour réaliser le format suivant :
 (outils : scie, perceuse, ciseau à bois)
 
-[![](./images/02.jpg)](/images/legacy/7461/02.jpg)
+[![Plan coté de l'arbier dans la latte de sapin, avec perçages et entailles](./images/02.jpg)](/images/legacy/7461/02.jpg)
 
 ### Le magasin
 
@@ -77,14 +77,14 @@ Procéder comme indiqué sur les plans. Vous constaterez que sur les photos, la 
 
 Découper dans la planche de contreplaqué 2 fois le format "a" et 1 fois le format "b" en section de disque bien entendu, les lignes apparemment circulaires étant bien entendu circulaires ;) et ce en se conformant aux mesures de la figure 1
 
-![](./images/03.jpg)
+![Figure 1 : plan coté des pièces a et b du magasin à découper dans le contreplaqué](./images/03.jpg)
 Assembler b sur a1 puis a2 par-dessus conformément à la figure 2
 
-![](./images/04.jpg)
+![Figure 2 : assemblage de la pièce b sur la pièce a du magasin](./images/04.jpg)
 
 Puis visser comme indiqué sur la figure 3
 
-![](./images/05.jpg)
+![Figure 3 : emplacement des trois vis sur le magasin](./images/05.jpg)
 Précision !!
 
 Découper la lamelle de croûte en deux sur le sens de la longueur et les fixer conformément au point 1 de la figure 4 en laissant 15 mm de libre en bas du magasin et ce à l'aide de colle et de clous de tapissier.
@@ -93,53 +93,53 @@ Découper 40mm dans votre latte de sapin 30/6/1000 et la fixer conformément à 
 
 Utiliser une lamelle perforée et la fixer comme dans 2 en élargissant l'écart en haut de magasin d'1 mm.
 
-![](./images/06.jpg)
+![Gros plan sur le bas du magasin du prototype, deux bords garnis d'une lamelle](./images/06.jpg)
 
-![](./images/07.jpg)
+![Figure 4 : fixation de la lamelle de croûte (1), de la lamelle perforée (2) et de la cale en sapin (3)](./images/07.jpg)
 
 ### Assemblage arbier / magasin
 
 Il est recommandé de coller le magasin sur l'arbier avant de procéder à la suite. Découper dans votre latte de 6/30/1000 2 fois "a" et 2 fois "b" et assembler comme suit (a avec de la colle à bois)
 
-[![](./images/08.jpg)](/images/legacy/7461/08.jpg)
+[![Plan d'assemblage du magasin sur l'arbier, avec vis, clous de tapissier et équerre](./images/08.jpg)](/images/legacy/7461/08.jpg)
 
 ### Mécanisme d'armement / de détente
 
 Commencer par assembler le levier comme suit puis monter le système de détente puis le levier en dernier.
 
-[![](./images/09.jpg)](/images/legacy/7461/09.jpg)
+[![Plan du levier d'armement en hêtre, avec boulons, lamelles pliées, équerre et clou de charpentier](./images/09.jpg)](/images/legacy/7461/09.jpg)
 À noter que l'arc du système d'armement peut être remplacé par de la fibre de verre, des sandows, ou des ressorts. Il sert à empêcher que la ficelle ne déraille des poulies causant ainsi un enrayement du mécanisme.
 
-[![](./images/10.jpg)](/images/legacy/7461/10.jpg)
+[![Plan légendé du système de détente : poulies, rail coulissant, ficelle polyamide et arc d'armement](./images/10.jpg)](/images/legacy/7461/10.jpg)
 
-![](./images/11.jpg)
+![Gros plan flou du mécanisme du prototype, poulie et rail métallique](./images/11.jpg)
 
-[![](./images/12.jpg)](/images/legacy/7461/12.jpg)
+[![Plan d'ensemble du mécanisme avec le levier d'armement monté sur l'arbier](./images/12.jpg)](/images/legacy/7461/12.jpg)
 
 ### L'arc
 
 Pour ce qui est de la corde, utiliser plusieurs brins de lin que vous enroulerez au milieu sur 100 mm avec du fil de lin pour obtenir une épaisseur d'environ 8 mm rajouter de chaque côté de cette partie centrale un enrobage en chatterton pour protéger de l'abrasion.
 
-![](./images/13.jpg)
+![Arc du prototype vu de face, corde en lin et extrémités entourées de chatterton](./images/13.jpg)
 Fixation de l'arc :
 
-[![](./images/14.jpg)](/images/legacy/7461/14.jpg)
+[![Schémas de fixation de l'arc à l'arbier : fil de lin, ligature vernie et coin de hache facultatif](./images/14.jpg)](/images/legacy/7461/14.jpg)
 
 ### Les carreaux
 
 Procéder précisément comme sur les figures qui suivent.
 
-![](./images/15.jpg)
+![Fût de carreau en tourillon de sapin, extrémité amincie](./images/15.jpg)
 
-![](./images/16.jpg)
+![Carreau terminé avec son embout en mousse](./images/16.jpg)
 
-[![](./images/17b.jpg)](/images/legacy/7461/17b.jpg)
+[![Plan coté du carreau : fût, rondelle de cuir, cône en mousse d'isolation et plastazote](./images/17b.jpg)](/images/legacy/7461/17b.jpg)
 
 ## Finition
 
 Utiliser les restes de bois pour réaliser les pièces de la figure suivante. Vous obtiendrez une prise en main confortable ainsi qu'une crosse pour le cas où vous voudriez viser.
 
-[![](./images/18b.jpg)](/images/legacy/7461/18b.jpg)
+[![Plan des pièces de finition en chutes de bois : poignée et crosse](./images/18b.jpg)](/images/legacy/7461/18b.jpg)
 
 ## Évaluation de l'arme (efficacité pratique)
 
@@ -159,4 +159,4 @@ Les matériaux utilisés ne sont pas figés, j'ai simplement choisi les moins ch
 
 Pour les amateurs de "snipe" je recommande des arbalètes plus classiques avec des carreaux empennés.
 
-[![](./images/23.jpg)](/images/legacy/7461/23.jpg)
+[![Personne tenant l'arbalète à répétition terminée, vue de profil](./images/23.jpg)](/images/legacy/7461/23.jpg)

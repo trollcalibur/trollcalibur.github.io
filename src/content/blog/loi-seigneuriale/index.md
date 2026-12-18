@@ -14,7 +14,7 @@ Il arrive parfois que dans un scénario de GN, on veuille insérer une pointe de
 
 Des apparitions rapides mais impressionnantes d’un bourreau encagoulé peuvent aussi calmer les ardeurs de certains. Enfin, se débrouiller pour que durant le jeu, un tribunal se mette en place et vous aurez réussi votre pari !
 
-![](./images/bourreau_1b.jpg)
+![Joueur en costume de bourreau encagoulé, chemise blanche, tenant une arme d'hast](./images/bourreau_1b.jpg)
 un bon bourreau, une bonne geole...
 
 Chaque "hôte" de la région doit se plier à certaines règles. Celles-çi sont affichées dans plusieurs points visibles du village. Le Sénéchal peut appeler un tribunal, une fois par jour, où chaque noble présent dans la région possède une voix. Le sénéchal, le bourreau et le Seigneur local possède deux voix chacun. Extrait du règlement...
@@ -31,7 +31,7 @@ Chaque "hôte" de la région doit se plier à certaines règles. Celles-çi sont
 
 Au cas où une personne incriminée ne voudrait ou ne pourrait payer l’amende prévue, elle devra effectuer un séjour en prison d’une durée d’au moins un jour par - Les points énoncés ci-dessus sont valables sur toutes les terres du Seigneur. De même, les délits religieux sont reconnus comme passibles devant le tribunal du Clergé. La peine prononcée reste valable pendant un délai d’un an et un jour.
 
-![](./images/bourreau_2b.jpg)
+![Dessin d'un bourreau cagoulé tenant une hache, un corps étendu à ses pieds](./images/bourreau_2b.jpg)
 
 La loi doit etre appliquée...
 

@@ -11,7 +11,7 @@ legacy:
 ---
 Armure feuilletée comportant un plastron, deux épaulières et deux tassettes.
 
-[![](./images/02.jpg)](/images/legacy/7464/02.jpg)
+[![Plastron et épaulières en plaques de métal rivetées sur un mannequin, avec camail](./images/02.jpg)](/images/legacy/7464/02.jpg)
 
 ## Le plastron
 
@@ -25,11 +25,11 @@ Armure feuilletée comportant un plastron, deux épaulières et deux tassettes.
 -   50 plaques de 28cm par 9,5cm en métal (du 1mm minimum). Le plus simple étant de les faire réaliser à l'atelier de métallurgie du coin, ou de les faire vous-même grâce à la [fiche Trollcalibur sur la forge à froid](/blog/spalieres-forgees-a-froid/). **Quelle que soit la méthode choisie, n'oubliez surtout pas de recourber le rebord de vos plaques pour qu'elles ne soient pas tranchantes.**
 -   Des rivets à cuir et des œillets
 
-![](./images/03.jpg)
+![Schéma coté des pièces de cuir du plastron](./images/03.jpg)
 
-![](./images/04.jpg)
+![Schéma des 6 boucles de ceinture et 12 lanières de cuir de 15 x 1 cm](./images/04.jpg)
 
-![](./images/05.jpg)
+![Schéma coté des 50 plaques de métal, dont 2 à trous supplémentaires](./images/05.jpg)
 
 ## **Intermède sécuritaire**
 
@@ -47,19 +47,19 @@ Une épaisseur de 1mm, c'est le minimum. Si vous faites en plus fin : repliez le
 
 Commencez par coudre les pièces de cuir entre elles de façon à créer une sorte de gilet.
 
-[![](./images/06.jpg)](/images/legacy/7464/06.jpg)
+[![Schéma d'assemblage des pièces de cuir en gilet, coutures vues de l'intérieur](./images/06.jpg)](/images/legacy/7464/06.jpg)
 
 Puis cousez vos sangles sur les côtés et percez 10 rangées de trous de chaque côté, espacés de 3cm. Laissez 8cm en bas entre le premier trou et le bord de la pièce de cuir.
 
-![](./images/07.jpg)
+![Schéma des sangles cousues sur les côtés et des rangées de trous, 8 cm du bas](./images/07.jpg)
 
 Faites deux trous plus gros au bas de la pièce de cuir de chaque côté, au recto et au verso.
 
-![](./images/08.jpg)
+![Schéma des deux œillets percés au bas de la pièce de cuir](./images/08.jpg)
 
 Ensuite assemblez vos plaques à l'aide de rivets à cuir des deux côtés, les deux plaques ayant deux trous supplémentaires doivent être fixées en dernier et posséder un œillet dans chaque trou.
 
-![](./images/09.jpg)
+![Schéma du plastron avec plaques rivetées et œillets des dernières plaques](./images/09.jpg)
 
 ## Les épaulières
 
@@ -67,7 +67,7 @@ Ensuite assemblez vos plaques à l'aide de rivets à cuir des deux côtés, les 
 
 -   Il vous faut 8 plaques, dont 6 vont subir une petite modification. Une épaulière est constituée d'une plaque 1, de deux plaques 2 et d'une plaque 3.
 
-![](./images/10.jpg)
+![Schéma des trois types de plaques d'une épaulière : 2, 4 et 2 exemplaires](./images/10.jpg)
 
 -   Des rivets pour cuir, des lacets en cuir et des œillets
 
@@ -75,11 +75,11 @@ Ensuite assemblez vos plaques à l'aide de rivets à cuir des deux côtés, les 
 
 Assemblez vos plaques avec les rivets à cuir et faites passer un lacet qui va maintenir le tout bien serré, les plaques doivent être bien courbées pour s'ajuster au mieux.
 
-![](./images/11.jpg)
+![Schéma de l'épaulière rivetée, lacet de cuir passant sur et sous les plaques](./images/11.jpg)
 
 Fixez ensuite vos épaulières au moyen d'un lacet passant dans les trous des dernières plaques du plastron.
 
-![](./images/12.jpg)
+![Schéma de l'épaulière fixée au plastron par un lacet](./images/12.jpg)
 
 ## Les tassettes
 
@@ -89,18 +89,18 @@ Fixez ensuite vos épaulières au moyen d'un lacet passant dans les trous des de
 -   Toutes les plaques de métal restantes
 -   Des rivets et des œillets
 
-![](./images/14.jpg)
+![Schéma coté des deux pièces de cuir de 70 x 30 cm des tassettes](./images/14.jpg)
 
 ### Réalisation
 
 Vous percez des trous en fonction du nombre de plaques qu'il vous reste puis vous assemblez ces dernières avec les rivets à cuir. Pratiquez ensuite deux trous en haut où vous placez des œillets.
 
-![](./images/15.jpg)
+![Schéma d'une tassette percée puis garnie de plaques, deux œillets en haut](./images/15.jpg)
 
 Dans ces deux trous vous devez passer des lacets qui permettront d'assembler les tassettes au plastron.
 
-![](./images/16.jpg)
+![Schéma de la tassette lacée au bas du plastron](./images/16.jpg)
 
 ## Résultat
 
-![](./images/01.jpg)
+![Armure feuilletée complète sur mannequin : plastron, épaulières et tassette](./images/01.jpg)

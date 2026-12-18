@@ -29,7 +29,7 @@ Autre action à faire d'office quand on récupère une vieille mac : changer l'a
 
 Pour vous donner une idée voici une image montrant à quel point celles-ci s'usent vite :
 
-![](./images/01.png)
+![Pointes d'aiguille de machine agrandies : neuve, puis usée après une, deux et six utilisations](./images/01.png)
 
 Une aiguille usée coud mal, bref il faut penser à en changer régulièrement.
 
@@ -42,15 +42,15 @@ Pour finir sachez qu'il existe 2 types de mac : les mécaniques et les électron
 
 canette horizontale :
 
-![](./images/02.jpg)
+![Logement de canette horizontale ouvert sous le pied de biche d'une machine à coudre](./images/02.jpg)
 
 Machine mécanique :
 
-![](./images/03.jpg)
+![Machine à coudre mécanique avec molette de sélection des points](./images/03.jpg)
 
 Machine électronique :
 
-![](./images/04.jpg)
+![Machine à coudre électronique avec écran et clavier de sélection des points](./images/04.jpg)
 
 **Les aiguilles :** il en existe de toutes sortes car pour bien bosser il vaut mieux choisir une aiguille adaptée à son tissu.
 
@@ -64,7 +64,7 @@ Pour coudre les boutons je vous conseille fortement d'utiliser un fil plus épai
 
 Ca n'a l'air de rien mais cet outil est diablement utile quand on se plante et qu'on doit défaire une ligne de couture (ça arrive forcément, à tout le monde). Bref il faut toujours en avoir un sous la main, et en changer de temps en temps car la lame s'use à force.
 
-![](./images/05.jpg)
+![Deux découd'vite à manche rouge, un grand et un petit, avec leur boule de guidage](./images/05.jpg)
 
 **Les épingles :**
 
@@ -96,7 +96,7 @@ C'est un bout de plastique tout bête qui doit coûter dans les 2€, mais on pe
 
 En général on ajoute 1 ou 1.5 cm pour les marges de couture, et 3 ou 4 cm pour les ourlets.
 
-![](./images/06.jpg)
+![Mesure d'ourlet en plastique avec gabarits de 1 à 6 cm pour marges et ourlets](./images/06.jpg)
 
 **Une roulette à patron et du papier carbone spécial couture :**
 
@@ -106,28 +106,28 @@ Ces outils permettent de reporter facilement et proprement les patrons, je vous 
 
 très utiles pour couper des tissus très fluides, comme la soie par exemple. Celle-ci bouge et se soulève quand on utilise des ciseaux, couper à plat au cutter permet d'obtenir un résultat plus précis. Il faut bien penser à protéger sa table, d'où la planche de découpe.
 
-![](./images/07.jpg)
+![Main coupant un tissu vichy au cutter rotatif](./images/07.jpg)
 
 **Une surjeteuse :** il s'agit d'une machine qui coud de façon particulière. Son but premier est de faire un point de surjet sur les bords des tissus afin d'éviter que ceux-ci ne s'effilochent. On peut faire quelque chose d'approchant avec une mac normale mais la surjeteuse coud avec 3 ou 4 fils et donne un résultat impeccable, le tout en partie grâce à l'entrainement différentiel qui permet de travailler aussi bien les tissus normaux que les extensibles. Elle est particulièrement utile donc pour coudre tout ce qui est jersey ou maille.
 
 Un bord surjeté avec cette machine :
 
-![](./images/08.jpg)
+![Bord de tissu surjeté à la surjeteuse, fil violet](./images/08.jpg)
 
 On peut aussi surjeter et assembler en même temps quand on l'utilise avec 4 fils, ce qui peut représenter un sacré gain de temps mais à l'inconvénient de faire de très petites marges de couture. En effet cette machine est dotée d'un couteau qui permet d'avoir un bord parfaitement net, mais résultat on ne peut l'utilsier que sur les bordures justement.
 
 Avantages : des fintions superbes, même sur jerdey. Inconvénients : une machine difficile à prendre en main mine de rien (l'enfilage des 3 ou 4 fils doit absolument se faire dans les règles), et qui de plus coûte assez cher. Surtout n'achetez pas celles vendues à très bas prix sur Ebay ou encore chez Aldi/Lidl ! Ce serait jeter l'argent par les fenêtres, encore une fois mieux vaut attendre et économiser.
 
-![](./images/09.jpg)
+![Surjeteuse à quatre bobines de fil](./images/09.jpg)
 
 **La recouvreuse :** cousine de la surjeteuse, cette machine est essentiellement utilisée pour faire de belles finitions sur les vêtement en jersey. Contrairement à la surjeteuse elle ne possède pas de couteau, donc on peut l'utiliser pour faire les ourlets etc. Elle permet aussi de faire ce que l'on appelle un point de chaînette, point très résistant utilisé pour coudre l'entrejambe des jeans et toutes les coutures soumises à une forte tension.
 
 Franchement pour coudre pour du gn ça n'a pas grand intérêt, donc vu le prix on s'en passe très bien, ceci dit en tant que couturière j'adore la mienne, que j'utilise beaucoup mine de rien, j'ai donc jugé intéressant d'en parler ici.
 
-![](./images/10.jpg)
+![Recouvreuse, machine à coudre pour finitions sur jersey](./images/10.jpg)
 
 **Un mannequin :** on peut en acheter des réglables mais cela coûte très cher, donc je conseille la technique du mannequin en scotch, vue sur le blog [Thread & Needles](https://www.threadandneedles.fr/), pour obtenir à vil prix un mannequin sur mesure. Cela permet de faire des essayages réguliers seul et sans prise de tête.
 
-![](./images/11.jpg)
+![Mannequin de couture réglable légendé : cou réglable, molettes, pied à roulettes](./images/11.jpg)
 
 Voila, je pense avoir fait un tour assez exhaustif de la question, toutefois je mettrai cet article à jour si je trouve des choses à ajouter.

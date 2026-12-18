@@ -36,7 +36,7 @@ Lorsque le mélange a refroidi (le sucre devrait s'être dissout), ajouter l'eau
 
 Sur la photo ci-dessous, on peut voir une liqueur filtrée dans la bouteille de gauche, et des liqueures avant filtration dans les bocaux:
 
-[![](./images/01.jpg)](/images/legacy/7528/01.jpg)
+[![Liqueur filtrée en bouteille et liqueurs avant filtration dans des bocaux](./images/01.jpg)](/images/legacy/7528/01.jpg)
 
 ## Variantes
 

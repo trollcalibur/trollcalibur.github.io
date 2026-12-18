@@ -19,34 +19,34 @@ vous pouvez les imprimer et les utiliser a votre guise, la pluspart sont de styl
 
 amicalement, Flora
 
-.![](./images/s_copie.jpg)
+.![Page avec lettrine S rouge et ocre et fin cadre bleu aux coins ornés](./images/s_copie.jpg)
 
-![](./images/s2_copie.jpg)
+![Lettrine S jaune et rouge sur un filet rouge en équerre, losange fleuri au coin](./images/s2_copie.jpg)
 
-![](./images/R_majuscule_copie.jpg)
+![Lettrine R à entrelacs et têtes d'animaux, rouge et bleue sur fond ocre](./images/R_majuscule_copie.jpg)
 
-![](./images/p_copie.jpg)
+![Lettrine P à entrelacs bleus et ornement d'angle à têtes d'oiseaux](./images/p_copie.jpg)
 
-![](./images/O_copie.jpg)
+![Lettrine O rouge à rinceaux verts, bordure verticale de fleurs orange](./images/O_copie.jpg)
 
-![](./images/M_copie.jpg)
+![Lettrine M dans un cadre de bordure florale peinte, fleurs rouges et feuillages](./images/M_copie.jpg)
 
-![](./images/L_copie.jpg)
+![Lettrine L verte sur fond rouge et fin cadre orange aux coins crantés](./images/L_copie.jpg)
 
-![](./images/L3_copie.jpg)
+![Lettrine L à entrelacs et rinceaux bleus, filet rouge en équerre](./images/L3_copie.jpg)
 
-![](./images/L2_copie.jpg)
+![Lettrine L rouge à rinceaux verts, bordure verticale de vrilles et boutons](./images/L2_copie.jpg)
 
-![](./images/je_suis_montee..._copie.jpg)
+![Poème calligraphié « Je suis montée au paradis » avec lettrine J et paon bleu](./images/je_suis_montee..._copie.jpg)
 
-![](./images/i_copie.jpg)
+![Lettrine I bleue et ocre dans un cadre de bordure peinte, feuillages bleus et fruits](./images/i_copie.jpg)
 
-![](./images/herbier_copie.jpg)
+![Page d'herbier à deux cadres entourés d'une bordure florale peinte](./images/herbier_copie.jpg)
 
-![](./images/E_copie.jpg)
+![Lettrine E historiée avec petits personnages, bordure verticale de coquelicots](./images/E_copie.jpg)
 
-![](./images/E2_copie.jpg)
+![Lettrine E bleue dans un cadre de tresse verte](./images/E2_copie.jpg)
 
-![](./images/D_copie.jpg)
+![Lettrine D bleue à rinceaux, bordure verticale de volutes vertes et orange](./images/D_copie.jpg)
 
-![](./images/arabesques_coin.jpg)
+![Deux ornements d'angle en arabesques vertes et orange](./images/arabesques_coin.jpg)

@@ -47,7 +47,7 @@ Tout d’abord on commence par avoir l’idée. On la dessine rapidement sur une
 -   si vous faites un dessin, mettez la mesure dans une couleur voyante comme le rouge ou le vert pour bien la repérer.
 -   Ne pas oublier l’arrière !
 
-[![](./images/01.jpg)](/images/legacy/6562/01.jpg)
+[![Schéma de l'armure dessiné sur papier, avec les mesures notées en couleur](./images/01.jpg)](/images/legacy/6562/01.jpg)
 
 ## II - Le patron
 
@@ -58,11 +58,11 @@ En suivant le schéma et les mesures faites nous allons tracer sur le carton  le
 Voici la pièce du bas du plastron à l’avant :
 Dessiner sur le carton puis découper.
 
-![](./images/02.jpg) ![](./images/03.jpg)
+![Pièce du bas du plastron tracée au crayon sur le carton](./images/02.jpg) ![Pièce du bas du plastron découpée dans le carton](./images/03.jpg)
 
 Voici maintenant la pièce juste au-dessus
 
-![](./images/04.jpg)
+![Pièce de carton juste au-dessus, rectangle avec repères tracés](./images/04.jpg)
 
 Il faut laisser en bas de la pièce de la longueur  supplémentaire pour que les pièces ne s’accrochent pas entre elles, par exemple lorsque l’on s’étire ou que l’on doit s’asseoir.
 
@@ -72,7 +72,7 @@ Ici je n’ai pas laissé assez de marge, il faut bien 5 cm de plus pour la piè
 
 Après qu’on a découpé toutes les pièces de devant on peut les assembler avec des attaches parisiennes. Ces attaches représentent les rivets que nous mettrons sur l’armure en cuir
 
-![](./images/05.jpg)
+![Pièces avant du patron en carton assemblées par des attaches parisiennes](./images/05.jpg)
 
 ### Conseil
 
@@ -86,7 +86,7 @@ Maintenant nous pouvons découper la partie dos.
 
 Pour cela nous utilisons les mêmes mesures que pour la partie avant sauf qu’au niveau de la poitrine il n’y a pas d’emplacement pour les seins et qu’au niveau du bassin, il n’y aura pas ce petit triangle. Mais il faut que les pièces aient la même hauteur chacune
 
-![](./images/06.jpg)
+![Partie dos du patron en carton, pièces de même hauteur assemblées](./images/06.jpg)
 
 Bien entendu on met des attaches parisiennes sur les côtés.
 On remarque bien sur la photo que les deux bouts d’armure ont la même hauteur.
@@ -95,30 +95,30 @@ Passons maintenant aux parties sur les jambes.
 
 On découpe deux grands rectangles avec les mesures prises cela donne ceci :
 
-![](./images/07.jpg)
+![Deux grands rectangles de carton découpés pour les jambes avant](./images/07.jpg)
 
 Il faudra ensuite faire les tracés pour les découpes comme ce qu’il y a sur le schéma.
 
 À l’arrière on fait la même chose, on découpe deux grands rectangles.
 
-![](./images/08.jpg)
+![Deux grands rectangles de carton découpés pour les jambes arrière](./images/08.jpg)
 
 Il faut faire la partie du soutien-gorge. C’est la partie la plus compliquée, je vous fais un schéma de ce que j’ai utilisé, mais pour les dimensions cela dépend bien évidemment de chacune d’entre nous. Il faut bien entendu que la base des triangles fasse le périmètre du trou que vous avez fait dans l’armure, pour que tout soit bien ajusté. Il faut aussi que la partie arrondie de chaque triangle fasse la même longueur que la partie arrondie du triangle avec laquelle elle sera cousue.
 Voici le schéma.
 
-![](./images/09.jpg)
+![Schéma des trois triangles du soutien-gorge avec leurs lignes de couture](./images/09.jpg)
 
 Et voici maintenant ce que cela donne sur l’armure :
 
 Ici j’ai fait une erreur et je n’ai pas mis les parties arrondies, c’est donc trop petit pour moi. C’est juste pour montrer ce que cela donne.
 
-![](./images/10.jpg)
+![Essai du bonnet en carton scotché sur le patron du plastron](./images/10.jpg)
 
 Maintenant il faut associer les rectangles avec l’armure principale en utilisant du scotch, ce qui va représenter les coutures faites sur le cuir.
 
 Je suis désolée j’ai oublié de faire une photo de l’armure en carton en entier, je fais donc un schéma pour vous montrer comment on met les bouts ensemble.
 
-![](./images/11.jpg)
+![Schéma de l'assemblage du patron complet, avant et dos avec jambes](./images/11.jpg)
 
 Le patron de l’armure est en gros fini, il reste à faire les bretelles mais il est plus facile de les ajuster directement lorsqu’il y aura déjà les attaches de l’armure sur le côté. Il faudra simplement faire une longue bande de cuir d’au moins 70 cm de long et 5 cm de large qui servira de bretelle et qui sera ajustée directement sur vous.
 
@@ -130,18 +130,18 @@ Bien entendu vous avez pensé à acheter une peau naturelle non teinte car c’e
 Donc dans cette partie on doit découper toutes les pièces de notre armure. Pour moi il ne m’a fallu qu’une seule peau.
 Vous commencez d’abord par jouer au tétris pour placer les pièces en carton sur votre peau de telle manière à ce que tout rentre dedans.
 
-![](./images/12.jpg)
+![Pièces du patron en carton disposées sur la peau de cuir](./images/12.jpg)
 
 Vous pouvez marquer leur emplacement histoire de tout reconstituer comme il faut après.
 Pour les parties du plastron, comme je l’ai dit avant, vous allez avoir des attaches sur les côtés qui seront assez longues, il est donc préférable que l’armure soit trop petite au départ. Donc n’oubliez pas de la faire moins large que votre taille réelle.
 
 Ensuite vous marquez les pièces au crayon 4B minimum sinon ça marque pas.
 
-![](./images/13.jpg) ![](./images/14.jpg)
+![Contours des pièces tracés au crayon sur le cuir](./images/13.jpg) ![Gros plan sur les traits de crayon à peine visibles sur le cuir](./images/14.jpg)
 
 Et vous pouvez maintenant les découper avec l’outil fait pour ça.
 
-![](./images/15.jpg)
+![Couteau à cuir posé sur la peau tracée](./images/15.jpg)
 
 ### Remarque
 
@@ -152,11 +152,11 @@ Vous n’êtes pas obligé de laisser de l’espace entre chaque bout d’armure
 Pour la découpe placer le couteau bien droit devant vous pour découper bien à la verticale et non pas en diagonale.
 Comme un dessin est plus facile à comprendre je vais en faire un.
 
-![](./images/16.jpg)
+![Dessin comparant la découpe verticale correcte (OK) et la découpe en biais (NON)](./images/16.jpg)
 
 Maintenant on découpe toutes les parties et comme il faut faire tous les trous avant de teindre, nous devons placer les bouts du plastron pour noter où sont les trous pour les rivets.
 
-![](./images/17.jpg)
+![Pièces du plastron en cuir découpées et placées pour repérer les rivets](./images/17.jpg)
 
 Comme on a été intelligent, lors du traçage sur le cuir nous avons bien tracé les parties qui sont cachées des parties que l’on voit. Sur l’image on peut voir les traits et les points là où il y aura les rivets. Ici l’armure est à l’envers, on voit donc l’intérieur.
 
@@ -164,13 +164,13 @@ Faites attention à bien choisir le diamètre du trou que vous allez faire pour 
 
 Pour faire les trous on utilise ceci :
 
-![](./images/18.jpg) ![](./images/19.jpg)
+![Pince emporte-pièce rotative utilisée pour percer les trous](./images/18.jpg) ![Pièce du dos en cuir découpée, avec les repères des rivets](./images/19.jpg)
 
 Ça c’est pour l’arrière.
 
 Nous avons maintenant les bretelles :
 
-![](./images/20.jpg)
+![Deux longues bandes de cuir découpées pour les bretelles](./images/20.jpg)
 
 Et les parties du soutien-gorge.
 
@@ -178,11 +178,11 @@ Et les parties du soutien-gorge.
 
 Notez bien quelles parties vont à gauche et quelles parties vont à droite pour ne pas vous tromper. Les deux peuvent être identiques mais vous devez faire attention aux triangles qui ont un sens. Ici c’est la droite. Pour la gauche les triangles doivent être inversés pour que le plus petit que l’on voit ici à droite soit toujours celui qui sera au milieu. Mais normalement si vous avez fait votre patron correctement il n’y a pas de problème ^^
 
-![](./images/21.jpg)
+![Trois triangles de cuir découpés pour le bonnet droit du soutien-gorge](./images/21.jpg)
 
 Il faut maintenant faire les tranchées pour faire passer le fil de la couture du cuir. Pour cela on utilise une rainette :
 
-![](./images/22.jpg)
+![Rainette réglable](./images/22.jpg)
 
 Que l’on peut régler pour savoir où faire la tranchée par rapport au bord du cuir.
 
@@ -191,11 +191,11 @@ Il faut avoir découpé les parties des jambes de la même manière que sur le s
 
 Voici un schéma :
 
-![](./images/23.jpg)
+![Schéma des tranchées à faire sur les pièces des jambes avant et arrière](./images/23.jpg)
 
 Il reste maintenant qu’à faire les attaches. La partie de la boucle et l’autre partie.
 
-![](./images/24.jpg) ![](./images/25.jpg)
+![Six attaches en cuir percées, côté ardillon, et une boucle](./images/24.jpg) ![Six attaches en cuir fendues, côté boucle, et une boucle métallique](./images/25.jpg)
 
 On met une attache par bout de plastron.
 
@@ -209,32 +209,32 @@ Si vous n’avez jamais fait de teinture et que vous ne savez pas trop la quanti
 
 Pour faire la teinture vous avez besoin de teinture pour cuir, j’ai choisi marron et caramel (jaune)
 
-![](./images/26.jpg)
+![Flacon de colorant aniline caramel pour cuir](./images/26.jpg)
 
 Vous avez ensuite besoin de faire une boule avec du tissu 100 % coton. On le trouve dans les t-shirts.
 
-![](./images/27.jpg) ![](./images/28.jpg)
+![Boule de tissu de coton nouée pour appliquer la teinture](./images/27.jpg) ![Étiquette 100 % coton du t-shirt utilisé pour la boule de tissu](./images/28.jpg)
 
 Ensuite comme la teinture est toxique pour nous on doit utiliser des gants :
 
-![](./images/29.jpg)
+![Paire de gants de protection](./images/29.jpg)
 
 Prenez ensuite un gobelet en plastique et remplissez-le d’eau.
 Ajoutez 10 cuillères à café de marron et 2 cuillères à café de jaune (vraiment toute petite la cuillère).
 Mélanger bien car l’eau n’absorbe pas immédiatement le colorant.
 On commence avec ce bout de cuir (c’est un bout test)
 
-![](./images/30.jpg)
+![Chute de cuir naturel servant de pièce test avant teinture](./images/30.jpg)
 
 On va utiliser la boule de chiffon pour étaler la teinture en faisant des ronds, comme pour dessiner des nuages. Pour que la teinture soit bien uniforme il faut essuyer la boule avant de l’appliquer pour ne pas faire effet étoile filante.
 Après un passage on obtient ça :
 
-![](./images/31.jpg)
+![Pièce test après un premier passage de teinture](./images/31.jpg)
 
 On continue les passages tant qu’on obtient pas la couleur souhaitée. Par contre au bout d’un moment il faut s’attendre à ce que le cuir ne veuille plus absorber la teinture, c’est pour cela qu’il faut bien tester le dosage de colorant.
 Après plusieurs passages en essayant d’être le plus uniforme possible j’obtiens ceci :
 
-![](./images/32.jpg)
+![Pièce test après plusieurs passages, couleur brune obtenue](./images/32.jpg)
 
 C’est la couleur que l’on va obtenir pour toutes les pièces de l’armure. Il faut essayer d’avoir la même couleur pour chaque pièce d’armure pour qu’il n’y ait pas de trop grande différence.
 
@@ -245,7 +245,7 @@ Quand vous avez trouvé la bonne combinaison de couleur vous pouvez vous mettre 
 Voici quelques pièces d’armure teintes :
 Des bouts au niveau des jambes :
 
-![](./images/33.jpg) ![](./images/34.jpg)
+![Pièce de jambe teinte, la tranchée de couture restée claire](./images/33.jpg) ![Pièce de jambe teinte avec ses découpes décoratives en losange](./images/34.jpg)
 
 On voit bien la tranchée en blanc qui permettra de coudre.
 Pour les décorations faciles j’en parlerai à la fin.
@@ -264,7 +264,7 @@ Prenez les parties d’armure et disposez-les comme il faut. Prenez l’alène p
 
 L’alène :
 
-![](./images/35.jpg) ![](./images/36.jpg)
+![Alène à manche en bois](./images/35.jpg) ![Schéma de la position des trous sur les trois triangles du bonnet](./images/36.jpg)
 
 À la fin les trous doivent être comme ci-dessus.
 
@@ -273,7 +273,7 @@ Pour faire les trous, n’oubliez pas de bien enfoncer l’alène jusqu’au bou
 Il vous suffit maintenant de prendre votre fil de lin et de coudre un point que j’ai appelé « en croix » parce que ça forme des croix … logique !
 Enfin j’ai fait un petit schéma pour que tout soit compréhensible.
 
-![](./images/37.jpg)
+![Schéma pas à pas du point en croix](./images/37.jpg)
 
 Si vous ne comprenez pas, n’hésitez pas à me demander.
 Pour faire ce type de couture il vous faut entre 8 et 9 fois la longueur de la couture. 8 c’est juste et 9 c’est pour avoir un peu de marge.
@@ -282,9 +282,9 @@ Pour la partie poitrine il faut toujours commencer à coudre la base des triangl
 
 Voilà ce que ça donne en cours de couture puis quand tout est fini :
 
-![](./images/38.jpg) ![](./images/39.jpg)
+![Bonnet en cours de couture sur le plastron teint](./images/38.jpg) ![Les deux bonnets cousus au point en croix, vue de face](./images/39.jpg)
 
-![](./images/40.jpg)
+![Les deux bonnets terminés vus de dessus, coutures en croix](./images/40.jpg)
 
 Bon là je suis sûre que vous vous dites que ça fait un peu cliché… en effet ça fait un assez grand décolleté :P
 Remarque : Ici on peut voir que j’ai déjà riveté l’armure, ce n’est pas une bonne idée car ça a été plus difficile de faire la couture. Je vous conseille donc vivement de faire la poitrine avant de riveter quoi que ce soit.
@@ -299,18 +299,18 @@ Sur le dos ceux qui sont le plus vers l’intérieur c’est les rivets pour les
 Pour l’avant les rivets qui correspondent aux boucles sont au même niveau que lesdites boucles.
 Évidemment sur ces photos j’ai toute l’armure de faite, mais nous on a juste fait le torse et le dos.
 
-![](./images/41.jpg) ![](./images/42.jpg)
+![Intérieur du dos montrant les rivets des pièces et des boucles](./images/41.jpg) ![Intérieur du devant montrant les rivets et les attaches sur les côtés](./images/42.jpg)
 
 Conseil : Pour mettre le rivet, je conseille fortement d’utiliser un marteau à tête ronde (ou au moins sans angle) et taper sur une surface en métal. Si vous tapez sur une surface en bois vous allez tordre vos rivets car la surface en bois est trop tendre (même du gros chêne).
 Moi j’ai utilisé : rivets pour un trou de 2,5 mm
 
-![](./images/43.jpg) ![](./images/44.jpg)
+![Rivets avant la pose](./images/43.jpg) ![Marteau à tête ronde près des rivets](./images/44.jpg)
 
 ### Résultats
 
-![](./images/45.jpg) ![](./images/46.jpg)
+![Gros plan sur les pièces de cuir rivetées entre elles](./images/45.jpg) ![Pièce d'armure teinte et rivetée](./images/46.jpg)
 
-![](./images/47.jpg)
+![Plastron teint et riveté](./images/47.jpg)
 
 ### Conseil
 
@@ -321,26 +321,26 @@ Ce n’est pas très compliqué, nous allons utiliser le point sellier. Nous com
 
 Voici un schéma pour le point sellier : Il faut utiliser 4 longueurs de fil pour faire cette couture.
 
-![](./images/48.jpg)
+![Schéma du point sellier en trois étapes](./images/48.jpg)
 
 Vous allez utiliser ce point pour accrocher chaque partie avec la précédente.
 Voici quelques photos :
 
-![](./images/49.jpg)
+![Couture au point sellier dans les tranchées, deux aiguilles en place](./images/49.jpg)
 
 On fait les coutures dans les rayures.
 
 Maintenant vous pouvez mettre les attaches au niveau du dos et du torse comme sur les photos :
 
-![](./images/50.jpg) ![](./images/51.jpg)
+![Boucle rivetée sur le bord du dos de l'armure](./images/50.jpg) ![Attaches côté ardillon rivetées sur les pièces du torse](./images/51.jpg)
 
 Voilà quand vous avez fait ça, il vous reste plus qu’à assembler toutes les parties jambes avec le torse et le dos.
 Pour cela vous allez encore utiliser le point en « croix »
 Cela donne ceci à la fin
 
-![](./images/52.jpg)
+![Gros plan sur la couture en croix reliant les jambes au torse](./images/52.jpg)
 
-![](./images/53.jpg) ![](./images/54.jpg)
+![Dos de l'armure assemblé avec jambes et boucles](./images/53.jpg) ![Devant de l'armure assemblé avec bonnets, jambes et attaches](./images/54.jpg)
 
 Il reste maintenant plus qu’à mettre les bretelles.
 
@@ -351,11 +351,11 @@ Quand vous avez vos traits vous pouvez faire deux trous 1 à 2 cm en dessous, il
 Vous pouvez ensuite riveter puis faire la même chose avec la deuxième bretelle.
 Voici comment riveter au niveau des seins :
 
-![](./images/55.jpg) ![](./images/56.jpg)
+![Bretelle rivetée au niveau du bonnet, vue de dessous](./images/55.jpg) ![Gros plan sur le rivet fixant la bretelle au-dessus du bonnet](./images/56.jpg)
 
 Vous aurez maintenant une armure comme ça : Un détail pour accrocher les bretelles :
 
-![](./images/57.jpg) ![](./images/58.jpg)
+![Armure assemblée avec bretelles, vue de dos](./images/57.jpg) ![Intérieur de l'armure montrant les bretelles reliant le dos au devant](./images/58.jpg)
 
 Voilà l’armure est terminée d’être assemblée … ouf !
 Il ne reste plus que le cirage ! Eh oui encore un truc :)
@@ -367,13 +367,13 @@ On prend la cire spéciale cuir, on y verse un peu de colorant, 2 cuillères à 
 
 Voici maintenant les images du cirage.
 
-![](./images/59.jpg) ![](./images/60.jpg)
+![Pot de cire à patiner pour le cuir](./images/59.jpg) ![Bol de cire mélangée au colorant](./images/60.jpg)
 
-![](./images/61.jpg) ![](./images/62.jpg)
+![Pot de cire et boule de tissu prête pour le cirage](./images/61.jpg) ![Cire appliquée à la boule de tissu sous les bonnets](./images/62.jpg)
 
 Voici le rendu final complètement ciré :
 
-![](./images/63.jpg)
+![Armure terminée et cirée](./images/63.jpg)
 
 Voilà votre armure est complètement terminée.
 
@@ -386,7 +386,7 @@ Vous voyez toujours plein de gens avec des armures superbement décorées mais v
 Comme vous avez pu le voir, au bas de mon armure, j’ai fait des trous, c’est facile à faire car il suffit de prendre le couteau à cuir et de découper, je conseille les formes droites et non courbes pour des raisons évidentes que c’est plus facile à découper.
 Voilà un petit zoom :
 
-![](./images/64.jpg) ![](./images/65.jpg)
+![Zoom sur les découpes décoratives au bas des jambes de l'armure](./images/64.jpg) ![Découpes décoratives en losange sur les pièces des jambes](./images/65.jpg)
 
 ### Les décorations à la rainette
 

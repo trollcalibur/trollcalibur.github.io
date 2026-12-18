@@ -20,21 +20,21 @@ Il vous faudra :
 
 À plat
 
-![](./images/0118001.jpg)
+![Ras-de-cou en mailles à plat, avec triangle central et mini-triangles pendants](./images/0118001.jpg)
 
 Sur modèle
 
-![](./images/0118002.jpg)
+![Ras-de-cou en mailles porté autour du cou](./images/0118002.jpg)
 
 À savoir
 
-![](./images/0118003.jpg)
+![Schéma d'un « unit » de maille 4 en 1 : quatre anneaux reliés par un cinquième](./images/0118003.jpg)
 
 Assemblés, ils peuvent autant former des ceintures, des colliers que des cottes de mailles. C’est la maille de base à connaître absolument.
 
 Pour le collier ci-haut, il faut que le sens des mailles soit comme ceci :
 
-![](./images/0118004.jpg)
+![Petit schéma du sens des mailles en rangs superposés](./images/0118004.jpg)
 
 Tout d’abord il faut commencer par le rectangle qui encerclera votre cou. Pas moins de 68 unités vous seront nécessaires (taille standard).
 
@@ -46,7 +46,7 @@ Puis pour les attacher ensemble, il vous faudra 197 mailles. Les attacher en ran
 
 Placez le sens de vos mailles comme dans le dessin ci-dessous.
 
-![](./images/0118005.jpg)
+![Schéma du gros triangle central de 25 mailles et de son pendant](./images/0118005.jpg)
 
 Maintenant, trouvez le milieu de votre bande de mailles et mettez-y un anneau (en mauve sur le dessin) qui sera le commencement de votre gros triangle du centre.
 
@@ -56,7 +56,7 @@ Comptez le nombre d’anneaux de largeur (et non pas d’unités) et divisez par
 
 Soit vous les faites à la grosseur que vous souhaitez, soit vous faites comme dans l’exemple de ce collier qui possède 5 mini-triangles de chaque côté.
 
-![](./images/0118006.jpg)
+![Schéma d'un mini-triangle latéral de 10 mailles et de son pendant](./images/0118006.jpg)
 
 Puis pour fermer le collier, utilisez un simple morceau de ruban ou de préférence un lacet de cuir qui aura beaucoup moins tendance à glisser et qui fera beaucoup plus « vieux ».
 

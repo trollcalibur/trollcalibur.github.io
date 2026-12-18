@@ -17,7 +17,7 @@ J'ai cherché plutôt à réduire l'épaisseur de la porte au lieu de réduire s
 
 il y a 3 grands types de portes des étoiles : la porte de la série stargate SGC, celle de stargate atlantis et celle de stargate univers (SGU):
 
-![](./images/les3stargateschema.gif)
+![Schéma comparant les trois portes des étoiles : SG1, SGA et SGU](./images/les3stargateschema.gif)
 
 j'ai abandonné l'idée de faire la porte SG1 : elle est complexe, très épaisse, avec des chevrons volumineux (et qui sont censé être mobiles)... en plus c'est la porte la plus populaire mais aussi celle qu'on trouve le plus en convention.
 
@@ -25,11 +25,11 @@ reste la SGA et la SGU. la SGA a presque les m^me chevron que la SG1, même si l
 
 je suis parti chercher des images de références de la SGU de bonne réslution sur google image.
 
-![](./images/1600.jpg)
+![Image de référence de la porte des étoiles de Stargate Universe](./images/1600.jpg)
 
-![](./images/Stargate_Universe_WIP1_by_Stefan1502.jpg)
+![Modèle 3D en gris de l'anneau complet de la porte SGU, vue de face](./images/Stargate_Universe_WIP1_by_Stefan1502.jpg)
 
-![](./images/dsc02163x1.jpg)
+![Détail d'une section de la porte SGU : chevron central et cartouches](./images/dsc02163x1.jpg)
 
 ceci fait je me suis apperçu qu'une stargate ne faisit pas réaliste en dessous de 3 m de diamètre... le probléme étant qu'un objet en résine stratifié nécessite de fabriquer auparavant un moule... et même avec la SGU, le design a trop de contre dépouille pour fabriquer un moule rigide... il faut fabrique un moule souple en silicone... qui coute horiblement cher !!!  Même si je voulais investir dans un moule géant se poserait la question de l'endroit où fabriquer (et stocker) une sculpture et un moule géants de 3 m de diamètre : trop encombrant.
 
@@ -39,33 +39,33 @@ la première étape est d'imprimer (quitte à imprimer sur plusieurs A4) la sect
 
 ce dessin taille réel servira à tailler des gabaris pour les divers éléments de l'anneau : pour sculpter j'utilise de la plastiline, une pâte à modeler thermofusible, et divers outils dont laminoire à pâtes, couteau de peintre à l'huile, scalpel, mirette coupante...
 
-![](./images/laminoir-pate-fimo-laminoir-pate-fimo-3471052619118_0.jpg)![](./images/couteau-a-peindre-4.jpg)
+![Laminoir à pâtes à manivelle et pains de pâte Fimo](./images/laminoir-pate-fimo-laminoir-pate-fimo-3471052619118_0.jpg)![Assortiment de couteaux de peintre à lames de formes variées](./images/couteau-a-peindre-4.jpg)
 
-![](./images/modelage_moulage_1.jpg)
+![Six mirettes de modelage numérotées, à boucles de fil coupantes](./images/modelage_moulage_1.jpg)
 
 je travaille sur une grande planche... ce qui permet de ranger à l'abri sa sculpture entre 2 séances.
 
-![](./images/sculpture_porte1.jpg)
+![Section de porte imprimée à l'échelle 1 et son contour tracé sur la planche](./images/sculpture_porte1.jpg)
 
 la lamineuse sert à extruder des plaques de plastiline d'épaisseur constante mais ce sont des bandes qui ne dépasse pas 10cm de large : il faut ébarder et justaposer un grand nombre de plaques pour couvrir toute la surface défini par le gabari.
 
-![](./images/sculpture_porte2.jpg)
+![Plaques de plastiline juxtaposées sur la planche pour couvrir le gabarit](./images/sculpture_porte2.jpg)
 
 on dépoupe ensuite chaque plaque avec un petit couteau à peintre (une spatule losangique très fine) en se servant du gabari.
 
-![](./images/sculpture_porte3.jpg)
+![Couche de plastiline découpée au couteau de peintre selon le gabarit](./images/sculpture_porte3.jpg)
 
 on continue en s'élevant en rajoutant des épaisseurs et des détails : on peut si nécessaire utiliser un feutre pour faire des repères ou dessinner les motif avant des les appliquer.
 
-![](./images/sculpture_porte4.jpg)
+![Base en plastiline avec repère au feutre et bande imprimée du motif à reporter](./images/sculpture_porte4.jpg)
 
-![](./images/sculpture_porte5.jpg)
+![Section en plastiline montée en épaisseurs : arches et chevron ébauchés](./images/sculpture_porte5.jpg)
 
-![](./images/sculpture_porte6.jpg)
+![Section de porte en plastiline avec détails ajoutés sur l'anneau intérieur](./images/sculpture_porte6.jpg)
 
 une fois les grands volumes en place, on rajoute des détails, on creuse les motifs... j'utilise de l'essence f pour faire fondre en surface la plastiline et nettoyer les creux , à l'aide d'un pinceau.
 
-![](./images/sculpture_porte7.jpg)
+![Sculpture de la section de porte terminée, motifs creusés et cartouches vides](./images/sculpture_porte7.jpg)
 faire cette section de porte nécessite autour de 5 kg de plastiline : un kilo de plastiline sera également utile pendant la fabrication du moule.
 
 Notez que les cartouches de l'anneau ne comportent pas de symboles : ces derniers devront être taillés dans le tirage en résine final.

@@ -36,13 +36,13 @@ Il existe plusieurs types de bandits des mers :
 -   Le pirate agit pour son propre compte, c’est un hors-la-loi qui pille, viole et bien souvent tue sans distinction de nationalité. S’il est pris, on le pend haut et court. Haut pour que tout le monde le voit, et court pour économiser de la corde !
 -   Le corsaire agit sur lettre de marque délivrée au nom du roi. Ce papier est un document par lequel un pays le reconnaît comme force militaire auxiliaire. Les corsaires agissent au service de leur pays. S’il est capturé, il exhibe ses lettres de marques, ce qui lui évite la corde. Mais les corsaires profitaient de ce papier officiel pour piller et tuer les marchands comme les pirates !
 
-![](./images/lettre-2.jpg)
+![Fac-similé d'une lettre de marque au nom de Louis XIV pour le corsaire Jean Bart](./images/lettre-2.jpg)
 Lettre de marque
 
 -   Le flibustier est un corsaire des Antilles qui combat les Espagnols.
 -   Le boucanier est à l’origine un chasseur d’animaux sauvages. Il traite la viande par un procédé appris des Indiens appelé boucanage. La raréfaction du gibier dans les îles lui fait rejoindre la flibuste.
 
-![](./images/req_003.jpg)
+![Trois joueurs en costume de pirate autour du feu de camp](./images/req_003.jpg)
 
 C’est autour du feu, que les pirates sèchent...
 (Clan du Requin ; Anachrone)
@@ -58,7 +58,7 @@ Il peut avoir comme occupation :
 -   esclavagiste : le mateur de rébellion, le bras droit du capitaine. Celui qui donne le fouet, mène la torture et qui revend les sauvages capturés sur les îles.
 -   maître coq... le cuisinier du bord, maître de la cambuse, capable de jongler avec des couteaux alors que le bâteau roule et tangue dans une tempête effroyable, il possède la confiance de l’équipage (il le "nourrit" !), peut parler à tous, du capitaine au moussaillon, et est souvent le chef de la mutinerie à venir. Souvenez-vous de Long John Silver...
 
-![](./images/req_011f.jpg)
+![Joueur en pirate, chemise blanche et tricorne, accoudé au comptoir de la taverne](./images/req_011f.jpg)
 
 Accoudé au comptoir, il attend son rhum...
 (Clan du Requin ; Anachrone)
@@ -70,7 +70,7 @@ Accoudé au comptoir, il attend son rhum...
 -   Ho ho ho, une bouteille de rhum !
 -   Un homme à la mer !
 
-​![](./images/bdtetpirate250.gif)
+​![Dessin d'une tête de pirate grimaçant sous un grand chapeau, en médaillon](./images/bdtetpirate250.gif)
 
 ## Les accessoires indispensables
 

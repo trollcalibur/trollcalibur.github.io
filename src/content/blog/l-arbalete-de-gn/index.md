@@ -8,7 +8,7 @@ pubDate: 2003-03-28
 ---
 Je vous propose ici de fabriquer une arbalète légère à un coup propulsant des carreaux de 40 cm de long. La propulsion s’effectue au moyen d’élastique, on peut atteindre une portée de 20m en tire tendu. Au final, vous obtiendrez une arme de jet peu encombrante et fiable.
 
-![](./images/arbaleg2s.jpg)
+![Arbalète de GN terminée en bois teinté, vue de profil](./images/arbaleg2s.jpg)
 
 **LE MATÉRIEL :**
 - Une scie sauteuse avec des lames fines pour le bois
@@ -43,15 +43,15 @@ La corde est un élément essentiel de l’arbaléte puisqu’il permet la propu
 - Des élastiques larges d’environ 40mm de diamètre.
 - Un bout de ruban adhésif solide.
 
-![](./images/corde2.jpg)
+![Fig. 1 : paquet d'élastiques et boucle de cordeau nouée](./images/corde2.jpg)
 
 Couper deux bouts de cordeau suffisamment long pour qu’ils puissent faire le tour de l’arc + 4 cm d’"aisance" pour le noeud. Faites 2 paquets de 4 ou 5 élastiques (Fig 1), passez vos bouts de cordeau dans les élastiques puis dans leurs propre boucles (Fig 2).
 
-![](./images/corde3.jpg)
+![Fig. 2 : cordeau passé dans les élastiques puis dans sa propre boucle](./images/corde3.jpg)
 
 Disposez vos deux paquets d’élastiques sur l’arc de l’arbalète par leurs boucles de cordeau. Avec un autre bout de cordeau passez dans un premier paquet d’élastique, puis l’autre, serrez légèrement de manière à ce que la corde ne "flotte" pas, coupez le cordeau. Enlevez le cordeau des élastiques et faites un noeud. Vous lierez cette partie aux élastiques de la même manière que les deux premières boucles. Ceci permet un démontage rapide de la corde, il est ainsi facile de changer les élastiques en cas de rupture. Maintenant il faut tester longuement votre arbalète pour ajuster le nombre d’élastique au type de propulsion désiré. Torsadez la partie centrale de votre corde et ajoutez un bout d’adhésif pour éviter les frottements sur l’arbaléte (Fig 3). Sachez que d’une manière générale au delà de 6 élastiques par paquet votre arbalète devient dangereuse sur les distances inférieures à 3 m.
 
-![](./images/corde1.jpg)
+![Fig. 3 : corde terminée, deux paquets d'élastiques reliés par le cordeau torsadé](./images/corde1.jpg)
 
 **LA DETENTE :** La détente, se compose de trois piéces, une charniére, une piéce de bois et un bout de tourrillon. La détente est "soutenue" par un ensemble vis/ecrou à son extrémité, pour éviter que la détente ne "s’ouvre" lorsqu’elle n’est pas tenue par l’utilisateur.
 
@@ -59,7 +59,7 @@ Disposez vos deux paquets d’élastiques sur l’arc de l’arbalète par leurs
 
 1\. Je voulais un système de détente bien fonctionnel. Automatisé quoi :O) Alors pour assurer le retour du gougeon de bois vers le bas dans son trou j’ai percé la détente et fixé le gougeon sur un pivot à l’aide d’une goupille. Elle fonctionne maintenant comme un actionneur, lorsqu’on relache la détente, le gougeon de bois est forcé de redescendre en son lieu parce qu’il est attaché à la manette.
 
-![](./images/dessin_1.jpg)
+![Schéma vu du dessus : gorge, encoche en V, goujon et emplacement du guide](./images/dessin_1.jpg)
 
 2\. Pour ajouter au réalisme et au plaisir, j’ai placé un ressort à compression entre la manette de la détente et le corps de l’arbalète. Du fait, la tension est agréable lors du tir et la détente revient en place forcée par le ressort.
 
@@ -67,11 +67,11 @@ Disposez vos deux paquets d’élastiques sur l’arc de l’arbalète par leurs
 
 3\. Cette modification va avec la avec la #2. Au lieu de mettre un boulon et un écrou pour verrouiller la détente. J’ai mis une sangle de cuir ajustée. Du coup, je la place par-dessus le ressort et ça permet de le dissimuler.
 
-![](./images/img_0007.jpg)
+![Détente maintenue par une sangle en cuir, goupille et encoche en V légendées](./images/img_0007.jpg)
 
 4\. J’ai scié l’encoche en "V". Cela empêche les tirs manqués quand la corde s’aggrippe à un coin de l,arbalète. (moi j’avais systématiquement ce problème au début). Ensuite, j’ai remarqué que la corde s’use moins facilement puisqu’elle frotte contre une plus petite surface...
 
-![](./images/img_0010.jpg)
+![Détente avec sangle en cuir, ressort visible entre manette et corps](./images/img_0010.jpg)
 
 (explications et photos tirés du site [GN Tech](http://www.gntech.fr.st/) avec l’autorisation de leur auteur)
 

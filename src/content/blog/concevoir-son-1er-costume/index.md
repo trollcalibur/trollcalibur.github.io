@@ -9,7 +9,7 @@ pubDate: 2003-03-01
 Pour faciliter la tâche des moins expérimentés, ce petit chapitre va vous expliquer comment préparer son costume, afin de vous voir arriver sur les sites de jeu correctement équipés pour affronter les ignobles épreuves que les orgas vous auront concoctées.
 
 Pour commencer il faut prendre ses mensurations à l’aide d’un mètre souple, sur la peau, mais il ne faut pas serrer. (prévoir entre 2 et 3 cm en plus pour les coutures) Evitez de prendre les mesures vous même, demandez à une personne de le faire.\
-![](./images/costume2.gif)
+![Dessin d'un guerrier avec les points de mesure numérotés de 1 à 12](./images/costume2.gif)
 - 1\. Tour de tête
 - 2\. Dessus d’épaule (à tracer en pente sur le tissus)
 - 3\. Carrure d’une épaule à l’autre, au dos
@@ -33,7 +33,7 @@ Tout de suite un premier conseil : essayez de choisir des tissus qui ne s’effi
 *les Couleurs*\
 Tout peut être utilisé sauf les tissus à fleurs, les écossais, les pois et les motifs géométriques. Eviter de mélanger plus de trois couleurs pour obtenir une belle harmonie. Evitez également les associations malheureuses (marron et bleu roi, par exemple). Il est à noter que le bleu-roi, le jaune et le rouge sont les couleurs représentant souvent la noblesse.
 
-![](./images/roue_chromatique2.gif)
+![Roue chromatique à six couleurs : bleu, vert, jaune, orange, rouge, violet](./images/roue_chromatique2.gif)
 
 *Utilisation de la roue chromatique : choisissez une couleur, puis pour voir avec laquelle ne pas l’associer, regardez les couleurs qui l’entoure. Ex : Orange peut s’associer très bien avec Vert, Bleu ou Violet, mais pas avec du Rouge ou du Jaune.*
 
@@ -75,4 +75,4 @@ En magasin, pour les plus fortunés. Pour les autres, fréquentez les marchés, 
 Enveloppante ou non, elle peut être remplacée chez les personnages nobles par le manteau sans manche ou le manteau avec manches droites et fendues. Choisissez pour la cape un tissu assez lourd. Surtout ne pas prendre de satinette dont l’effet sera peut-être superbe, mais qui s’envolera au moindre coup de vent.
 
 **Les Accessoires**\
-![](./images/chaperon.gif)La coiffe finit un costume, tant pour un homme que pour une femme. Même si le costume est simple, la coiffe donne une touche finale plus élaborée. Les chaussures sont un point très important car les GN se déroulent souvent dans des endroits accidentés et crapahuter avec des chaussures inconfortables devient rapidement insupportable. Il vaut donc mieux investir dans quelque chose de correct qui vous resservira dans les autres Grandeur Nature. Pensez à choisir quelque chose d’étanche. Les bijoux passent aussi bien pour les hommes que pour les femmes. Tachez quand même de respecter le rang social de votre personnage. Les ceintures sont des éléments esthétiques mais aussi fonctionnels. Elles doivent pouvoir accueillir le passant du fourreau de l’épée, ainsi qu’une ou plusieurs bourses. Prévoyez un sac un peu plus grand pour y placer le matériel. Prévoir des sous-pulls à mettre sous les tuniques. C’est fin et ça tient chaud la nuit.
+![Dessin d'un personnage coiffé d'un chaperon rouge à bord découpé](./images/chaperon.gif)La coiffe finit un costume, tant pour un homme que pour une femme. Même si le costume est simple, la coiffe donne une touche finale plus élaborée. Les chaussures sont un point très important car les GN se déroulent souvent dans des endroits accidentés et crapahuter avec des chaussures inconfortables devient rapidement insupportable. Il vaut donc mieux investir dans quelque chose de correct qui vous resservira dans les autres Grandeur Nature. Pensez à choisir quelque chose d’étanche. Les bijoux passent aussi bien pour les hommes que pour les femmes. Tachez quand même de respecter le rang social de votre personnage. Les ceintures sont des éléments esthétiques mais aussi fonctionnels. Elles doivent pouvoir accueillir le passant du fourreau de l’épée, ainsi qu’une ou plusieurs bourses. Prévoyez un sac un peu plus grand pour y placer le matériel. Prévoir des sous-pulls à mettre sous les tuniques. C’est fin et ça tient chaud la nuit.

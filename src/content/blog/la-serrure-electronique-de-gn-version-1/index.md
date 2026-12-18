@@ -45,7 +45,7 @@ On procéde par étapes !
 
 1/ connectez le keypad à l'arduino, ainsi que les 2 leds avec leur résistances et le buzzer, en suivant le schéma :
 
-![](./images/schema2.png)
+![Schéma de câblage : clavier 4x4, deux LED, buzzer et pile 9 V reliés à l'Arduino Nano](./images/schema2.png)
 
 led verte + resistance -> pin D11
 
@@ -87,10 +87,10 @@ pile - -> pin GND
 
 voila ce que ca donne sur mon test :
 
-![](./images/breadboard.png)
+![Montage de test sur breadboard avec Arduino Nano, clavier, LED, buzzer et pile 9 V](./images/breadboard.png)
 
 un exemple complet, avec un boitier de dérivation et un autre type de clavier, qui me sert dans un huis-clos Fallout :
-![](./images/exemple1.png)
+![Serrure intégrée dans un boîtier de dérivation patiné, avec clavier et LED verte allumée](./images/exemple1.png)
 
 Avec une pile 9 volts alcaline jetable, annoncée à 565 mAh, et une consommation de 29 mA, celà donne une autonomie de 19 heures (théorique, sans doute moins en réalité). Le montage n'est pas très optimisé en terme de consommation ! j'ai axé le truc sur la simplicité.
 

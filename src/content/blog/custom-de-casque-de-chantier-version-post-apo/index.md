@@ -11,17 +11,17 @@ legacy:
 ---
 Voila la presentation d'un travail de Diane, d'[Hybrid Artwork](https://www.facebook.com/hybridartworksfactory): la costumisation d'un casque de chantier pour le GN fallout par la mesnie des délices / moryah de cet été
 
-[![](./images/11329759_10206289103882981_4080362765701430626_n.jpg)](/images/legacy/8016/11329759_10206289103882981_4080362765701430626_n.jpg)
+[![Montage avant-après : casque de chantier blanc et casque customisé façon Fallout](./images/11329759_10206289103882981_4080362765701430626_n.jpg)](/images/legacy/8016/11329759_10206289103882981_4080362765701430626_n.jpg)
 
-[![](./images/01.jpg)](/images/legacy/8016/01.jpg)
+[![Casque de chantier blanc d'origine avec une feuille de papier à poncer](./images/01.jpg)](/images/legacy/8016/01.jpg)
 
-[![](./images/02.jpg)](/images/legacy/8016/02.jpg)
+[![Surface du casque rayée par le ponçage au papier gros grain](./images/02.jpg)](/images/legacy/8016/02.jpg)
 
 Prévoir un endroit en extérieur ou bien couvrir votre support de travail. Utiliser du papier à poncer gros grain et poncer tout le casque (+ l’intérieur si vous voulez peindre dedans). Les sciures de plastiques sont volatiles et s’infiltrent partout : portez un tablier de travail ou des vêtements qui ne craignent pas. Essuyez bien le casque pour retirer toutes les particules volatiles.
 
-[![](./images/03.jpg)](/images/legacy/8016/03.jpg)
+[![Casque après la peinture noire, rayures du ponçage encore visibles](./images/03.jpg)](/images/legacy/8016/03.jpg)
 
-[![](./images/04.jpg)](/images/legacy/8016/04.jpg)
+[![Casque à l'effet moiré cuivré après peinture et patine blanche des reliefs](./images/04.jpg)](/images/legacy/8016/04.jpg)
 
 Appliquer successivement des couches de peinture noire à 30cm du casque en attendant bien que ce soit sec au toucher entre chaque couche. Insister sur les rigoles et les trous.
 
@@ -31,9 +31,9 @@ Attendre 24h le temps que toutes les couches soient stables, puis prendre un chi
 
 Pour accentuer les reliefs, frotter à sec de la peinture noire dans les creux pour faire ressortir encore plus les tons clairs (effet clair-obscur)
 
-[![](./images/06.jpg)](/images/legacy/8016/06.jpg)
+[![Dreadlocks rouges et élastique de lampe frontale teints à l'encre de Chine](./images/06.jpg)](/images/legacy/8016/06.jpg)
 
-![](./images/07.jpg)
+![Tête de lampe frontale peinte en noir à côté d'une bombe de peinture](./images/07.jpg)
 
 pour enrichir l’accessoirisation, j’ai joint une lampe frontale, une paire de lunettes de
 
@@ -51,11 +51,11 @@ chine, il faut essuyer tout de suite avec de l’eau et une éponge. Ajouter un 
 
 nécessaire.
 
-[![](./images/05.jpg)](/images/legacy/8016/05.jpg)
+[![Casque patiné et accessoires : ruban, lunettes, liens en cuir](./images/05.jpg)](/images/legacy/8016/05.jpg)
 
-![](./images/08.jpg)
+![Ruban orné d'insignes militaires et d'engrenages fixé sur le casque](./images/08.jpg)
 
-![](./images/09.jpg)
+![Gros plan sur les insignes militaires et engrenages cousus sur le ruban](./images/09.jpg)
 
 en parallèle, j’ai récupéré des insignes militaires et des engrenages steampunk (il
 
@@ -65,7 +65,7 @@ ruban. J’ai ensuite accroché le ruban au casque en veillant à laisser de la 
 
 lampe frontale.
 
-![](./images/10.jpg)[![](./images/11.jpg)](/images/legacy/8016/11.jpg)
+![Casque vu de dessus avec lampe frontale, ruban à engrenages et dreadlocks](./images/10.jpg)[![Lampe frontale ligotée de liens en cuir et dreadlocks fixées au casque](./images/11.jpg)](/images/legacy/8016/11.jpg)
 
 Je porterai les dreads en queue de cheval par la suite pour aller avec le personnage
 
@@ -75,9 +75,9 @@ de ceinture à outils en cuir ! Comme ça vous aurez les tutos complets du costu
 
 personnage.
 
-![](./images/12.jpg)
+![Lunettes de piscine aux verres orange et lampe frontale montées sur le casque](./images/12.jpg)
 
-[![](./images/13.jpg)](/images/legacy/8016/13.jpg)
+[![Gros plan sur les lunettes patinées et la lampe ficelée de lin poissé](./images/13.jpg)](/images/legacy/8016/13.jpg)
 
 pour les lunettes de piscine : j’ai colorié en orange les verres des lunettes (un simple
 
@@ -93,13 +93,13 @@ j’ai ajouté des liens en cuir et des ficelles en lin poissé sur la tête de 
 
 élastiques des accessoires pour leur donner un effet usé identique à celui du casque.
 
-[![](./images/14.jpg)](/images/legacy/8016/14.jpg)
+[![Autocollant Fallout Nuka Cola collé à la néoprène sur le casque](./images/14.jpg)](/images/legacy/8016/14.jpg)
 
-[![](./images/17.jpg)](/images/legacy/8016/17.jpg)
+[![Arrière du casque avec l'autocollant Nuka Cola et le ruban à engrenages](./images/17.jpg)](/images/legacy/8016/17.jpg)
 
-[![](./images/15.jpg)](/images/legacy/8016/15.jpg)
+[![Profil du casque avec autocollant Vault Boy, lunettes et lampe frontale](./images/15.jpg)](/images/legacy/8016/15.jpg)
 
-[![](./images/16.jpg)](/images/legacy/8016/16.jpg)
+[![Côté du casque : autocollant Vault Boy et insignes sur le ruban](./images/16.jpg)](/images/legacy/8016/16.jpg)
 
 pour les « autocollants Fallout » j’ai imprimé les visuels avec mon imprimante
 
@@ -109,10 +109,10 @@ le papier pour recouvrir entièrement les étiquettes. J’ai séché au sèche-
 
 talc dessus en essuyant bien, afin de supprimer l’effet collant.
 
-![](./images/18.jpg)
+![Casque terminé vu de face : lampe frontale, lunettes et visière transparente](./images/18.jpg)
 
-![](./images/19.jpg)
+![Casque terminé vu de dessus, sangle de la lampe et engrenages](./images/19.jpg)
 
-[![](./images/20.jpg)](/images/legacy/8016/20.jpg)
+[![Casque terminé vu de trois quarts arrière, patine usée et Nuka Cola](./images/20.jpg)](/images/legacy/8016/20.jpg)
 
 et voilà le final : ne pas hésiter à faires quelques retouches peinture si nécessaire pour les finitions.

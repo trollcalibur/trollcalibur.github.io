@@ -12,7 +12,7 @@ legacy:
 ---
 Petite règle de killer écrite en 1995. Lors d’une convention, de temps en temps, sera effectué un lacher de Gob’. C’est à dire qu’un joueur volontaire pour relever le défi, se déguisera en gobelin (déguisement + masque latex) et devra chercher dans les locaux de la convention les 4 bouts de parchemins/ingrédients nécessaires à la fabrication de l’élixir de beauté. D’autre part, une troupe d’aventuriers (comprenant un guerrier, un voleur, un mage et un clerc) seront lâchés à ses trousses et auront pour but de le capturer avant que le gobelin n’arrive à boire l’élixir de beauté.
 
-![](./images/gob1.gif)
+![Case de BD : un gobelin en fuite, poursuivi par un personnage affolé](./images/gob1.gif)
 Chéri, ne te fatigues pas...
 
 ## Background du Gobelin
@@ -31,7 +31,7 @@ Tu dois récupérer au plus vite la formule et venir la réciter sur le stand.
 Si tu te fais toucher une fois par une arme, tu es mort ! (Touche à la tete interdite).
 le Stand \_\_\_\_\_\_\_\_\_\_\_ constitue une zone neutre où tu peux te réfugier.
 
-![](./images/gob5.jpg)
+![Case de BD : un chef hurle « Les gobs sont sous les ordres ! » au porte-voix](./images/gob5.jpg)
 Ah voilà le départ...
 
 ## Feuille des aventuriers
@@ -46,7 +46,7 @@ Tu dois retrouver et tuer au plus vite Sharog.
 Si tu te fais toucher une fois par une arme, tu es mort ! (Touche à la tête interdite).
 le Stand \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ constitue une zone neutre autour de laquelle tu ne peux t’approcher à plus de 10 pas
 
-![](./images/gob3.gif)
+![Case de BD : une troupe armée poursuit un gobelin au cri de « Sus au monstre ! »](./images/gob3.gif)
 Sus au Gob !
 
 ## Quelques précisions pour les orgas
@@ -55,7 +55,7 @@ Sus au Gob !
 -   Un chrono est nécéssaire pour déterminer le classement de la journée du meilleur gob.
 -   Vous pouvez pour rigoler injecter des monstres "errants" pour compliquer la vie des chasseurs de gob.
 
-![](./images/gob2.jpg)
+![Dessin d'un monstre errant tenant une torche, boulet au pied](./images/gob2.jpg)
 Le Monstre Errant
 
 Il est conseillé de s’inspirer de la Bande dessinée Kroc le Bô pour réaliser de superbes affiches et tout de suite donner le ton de l’animation-killer

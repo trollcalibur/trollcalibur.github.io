@@ -17,30 +17,30 @@ Avant toute chose voici les bonnes adresses incontournables en région lyonnaise
 
 **L’équipement spécifique** (vous devriez trouver tout ce matériel dans les établissements cités ci-dessus) :
 
-![](./images/alene_ronde.jpg)
+![Alêne ronde emmanchée tenue en main](./images/alene_ronde.jpg)
 - une alêne emmanchée : l’alêne est une grosse aiguille très affûtée enfoncée dans un manche qui facilite sa préhension. Elle permet de percer le cuir avec force là où passera le fil à coudre. Il existe des alênes de section losange, triangulaire ou ronde et de différentes tailles. Pour commencer, une alêne ronde suffira. (Ronzon, Cheval Center) voir photo ci-jointe
 
-![](./images/griffe.jpg)
+![Griffe à marquer à molette dentée et manche en bois](./images/griffe.jpg)
 - une griffe à marquer : cet outil permet de marquer les points où le cuir sera percé avec l’alêne avant couture. Cela permet d’obtenir une couture régulière. On peut s’en passer évidemment et la remplacer par une bonne règle graduée, mais c’est un outil tellement pratique ! (Archer, Rougier et Plé) voir photo ci-jointe
 
-![](./images/abat-carre.jpg)
+![Abat-carres à manche en bois tenu en main](./images/abat-carre.jpg)
 - un abat-carres : une fois les pièces de cuir coupées au cutter, l’utilisation de l’abat-carres permet de casser les angles du cuir, ce qui le rend moins coupant sur les bords. (Archer ou Rougier et Plé) voir photo ci-jointe
 
-![](./images/aiguilles_rondes.jpg)
+![Deux aiguilles de sellier à bout rond enfilées](./images/aiguilles_rondes.jpg)
 - 2 aiguilles de sellier/bourrelier : à bout rond : ces aiguilles ont un bout rond, le chat est très grand permettant le passage d’un fil de gros diamètre. (Archer, Ronzon) voir photo ci-jointe
 
-![](./images/fil_a_coudre.jpg)
+![Bobine de fil poissé en polyester noir](./images/fil_a_coudre.jpg)
 - du fil polyester poissé pour couture manuelle : de préférence poissé, 1 ou 1.2 mm de diamètre) en bobine de différentes longueurs. (Archer, Rougier et Plé) voir photo ci-jointe
 
-![](./images/pince.jpg)
+![Pince de sellier en bois](./images/pince.jpg)
 - une pince de sellier : elle permet de coincer deux morceaux de cuir qui seront cousus entre eux. Cette pince se cale entre les jambes libérant ainsi les deux mains pour la couture. On peut la remplacer par un étau mais ce dernier est moins pratique et risque de marquer le cuir si vous ne protégez pas ses mords. (Rougier et Plé) voir photo ci-jointe
 
-![](./images/compas.jpg)
+![Compas à report en métal tenu en main](./images/compas.jpg)
 - un compas à report : il permet de marquer le cuir sur les tranches afin d’avoir une couture rectiligne. (magasin d’outillage) voir photo ci-jointe
 - diverses teintures liquides, en différents conditionnements (chez « Archer » ou « Rougier et Plé » pour de petites quantités)
 - de la graisse, marque « Le Phoque » en cordonnerie, qui nourrira le cuir et le protégera des intempéries.
 
-![](./images/emporte_pieces.jpg)
+![Jeu d'emporte-pièces, tas en plomb et marteau](./images/emporte_pieces.jpg)
 - Un jeu d’emporte-pièces à frapper et un tas en plomb : ces outils peu chers permettent de faire des trous et sont plus efficaces que les pinces emporte-pièces. Le tas évitera l’usure et la casse des outils. (magasins d’outillage - Rougier et Plé) voir photo ci-jointe
 
 **L’équipement standard du bricoleur indispensable pour bricoler le cuir :**

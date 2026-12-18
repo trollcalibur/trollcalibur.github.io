@@ -30,7 +30,7 @@ Premièrement, reproduisez sur le skaï les patrons de vos pochettes :
 
 | Face | Dos |
 | :-: | :-: |
-| ![](./images/01.png) | ![](./images/02.jpg) |
+| ![Patron coté de la face avant, 7 cm sur 7 cm, bas arrondi](./images/01.png) | ![Patron coté du dos de la pochette, 12 cm sur 7 cm](./images/02.jpg) |
 
 Encore une fois, je répète que ces mesures correspondent à celles de mon projet. Vous pouvez les adapter. Effectuez un autre patron pour une pochette large.
 
@@ -38,11 +38,11 @@ Dans les pièces qui constitueront le dos des pochettes, découpez deux rectangl
 
 Ensuite découpez dans vos chutes de tissu un rectangle d’une longueur égale au côté plus le bas de la pochette (grosso modo, la longueur de la ligne verte) et d’une largeur égale à la largeur que vous désirez donner à votre pochette plus entre 1 et 2 cm pour la couture.
 
-![](./images/03.png)
+![Patron de la face avant, ligne verte indiquant la longueur de la bande de tissu](./images/03.png)
 
 Cousez les bandes de tissu aux deux parties de votre pochette, la face avant et la face dos. Éventuellement, pour empêcher la pochette de bâiller, faites un point de couture sur les côtés de l’ouverture (comme sur la photo).
 
-![](./images/04.jpg)
+![Soufflet en tissu cousu, point de couture entouré sur le côté de l'ouverture](./images/04.jpg)
 
 Avec une pince emporte-pièce et le matériel nécessaire, placez le système de fermeture des pochettes (bouton pression, bouton ou boucle de ceinture pour les plus motivés).
 
@@ -50,6 +50,6 @@ Terminez le travail en enfilant les pochettes sur votre ceinture avec la bourse,
 
 Et voilà le travail !
 
-![](./images/05.jpg)
+![Pochettes en skaï fermées par boutons pression, enfilées sur la ceinture](./images/05.jpg)
 
-![](./images/06.png)
+![Ceinture garnie d'une rangée de pochettes en skaï à soufflet](./images/06.png)

@@ -9,7 +9,7 @@ legacy:
   type: article
   title: "Housse d'arc en tissu"
 ---
-![](./images/11.jpg)
+![Personne de dos portant la housse d'arc en bandoulière](./images/11.jpg)
 
 \[Note du modo\] Fiche technique réalisée par Desdemone, en avril 2008. Merci à elle !
 
@@ -21,7 +21,7 @@ Cette housse permet de porter un arc, débandé, en bandoulière sur le dos.
     -   Longueur : taille de l’arc + 15 cm pour fermer le sac + 55 cm pour le retour + 2 x 2 cm pour les ourlets. Exemple : pour un arc de 150 cm, compter 224 cm de longueur de tissu.
     -   Largeur : largeur max de l’arc + 6 cm de marge + 2 x 2 cm d’ourlets. Exemple : pour arc de 10 cm de large, compter 20 cm de largeur de tissu.
 
-[![](./images/01.jpg)](/images/legacy/7457/01.jpg)
+[![Arc dans la housse ouverte avec les mesures : largeur, marge, longueur, 15 cm et retour](./images/01.jpg)](/images/legacy/7457/01.jpg)
 
 -   Une bande de tissu de même couleur, environ 40 x 6 cm.
 -   Une ceinture en cuir (la longueur n’est pas importante, si elle est trop courte on va compenser avec la chaine).
@@ -44,7 +44,7 @@ Cette housse permet de porter un arc, débandé, en bandoulière sur le dos.
     -   mètre de couturière (mètre souple)
 -   Pince à œillets
 
-[![](./images/02.jpg)](/images/legacy/7457/02.jpg)
+[![Outils de couture légendés : pince à œillets, épingles, fils, crochet, ciseaux, boules en os](./images/02.jpg)](/images/legacy/7457/02.jpg)
 
 ## Réalisation
 
@@ -52,7 +52,7 @@ Cette housse permet de porter un arc, débandé, en bandoulière sur le dos.
 
 Pour ne pas voir les coutures, il faut coudre le tissu depuis l’envers, c’est-à-dire l’intérieur de la housse. Plier la housse en deux dans le sens de la longueur, puis coudre le bas et le côté de la housse comme sur le schéma, à 2 cm du bord. Il faut arrêter la couture à longueur de l’arc + environ 10 cm.
 
-![](./images/03.jpg)
+![Schéma du tissu plié en deux puis cousu sur l'envers jusqu'au repère d'arrêt](./images/03.jpg)
 
 Après, il suffit de retourner la housse et hop, les coutures sont dedans. Ici, un fil de même couleur que la housse a été utilisé, mais on peut jouer sur le contraste de couleur en prenant un fil plus voyant. Il faudra dans ce cas faire une couture droite et régulière (la machine, ça aide…).
 
@@ -62,7 +62,7 @@ Avant de former la housse, j’ai cousu un ourlet tout le long du tissu, mais ce
 
 À l’endroit où la couture se termine, en haut de l’arc, il faut ajouter un renfort pour ne pas que le tissu se déchire ou que la couture se découse.
 
-![](./images/04.jpg)
+![Renforts de l'ouverture cousus, pièce extérieure et pièce intérieure](./images/04.jpg)
 
 On va rajouter deux pièces de tissu, une à l’extérieur de 6 x 6 cm et une à l’intérieur de 4 x 4 cm. Pour celle de qui sera à l’extérieur, il faut faire des ourlets tout le tour pour que le tissu ne s’effiloche pas. À l’intérieur, ce n’est pas nécessaire. Autre solution, remplacer la pièce extérieure par une pièce en cuir.
 
@@ -72,7 +72,7 @@ Il faut coudre les pièces comme sur la photo.
 
 À 7 cm sous l’arrêt de la couture, en haut du sac, on va placer un passant pour le cordon de serrage. Prendre une bande de tissu de 4 cm + 2 cm de large et de longueur = largeur du sac x 2 + 2 cm. La distance de 1 cm de chaque côté sert à faire un ourlet tout le tour. On coud d’abord le haut du passant à 7 cm du haut du renfort, tout le tour du sac, avec l’ouverture sur la couture du sac, puis le bas. Les côtés restent ouverts.
 
-[![](./images/05.jpg)](/images/legacy/7457/05.jpg)
+[![Passant du cordon cousu sous le renfort, cordon et boules en os aux extrémités](./images/05.jpg)](/images/legacy/7457/05.jpg)
 
 Attention, si le cordon est plus épais que celui utilisé ici, il faut tenir compte de son épaisseur lorsqu’on coud le bas du passant, il ne faut pas coudre à plat. La longueur du cordon permet éventuellement de faire un tour supplémentaire pour bien fermer le sac.
 
@@ -82,13 +82,13 @@ Ensuite, on ajoute les boules en os aux extrémités du cordon, avec un nœud de
 
 ### Décoration du retour
 
-![](./images/06.jpg)
+![Retour de la housse plié en pointe, décoré d'une croix, avec la petite poche](./images/06.jpg)
 
 Le retour de tissu est décoré, par une croix gothique qui vient du collier qui a été démonté pour prendre la chaine, par des coutures pour faire la pointe et par une petite poche dans la pointe. La croix est fixée sur le tissu par un point de couture en haut (sur la boucle) et un autour de la base de la branche du bas (sinon elle va ballotter).
 
 Les coutures et la poche sont cousues selon le schéma ci-dessous.
 
-![](./images/07.jpg)
+![Schéma en cinq étapes : doubles ourlets, première pointe, couture, seconde pointe, couture](./images/07.jpg)
 
 1.  Faire des doubles ourlets depuis le renfort et sur le bout du tissu – on plie une première fois le tissu vers l’intérieur, puis une deuxième fois, et on coud le bord au tissu, ça fait un ourlet propre.
 2.  Plier le bout du tissu en pointe ; les bords intérieurs se touchent sur le centre du tissu. Faire tenir avec des épingles.
@@ -104,7 +104,7 @@ Il est temps de passer à la dernière étape, la bandoulière ! Pour la hauteur
 
 Le principe : une vieille ceinture en cuir, cousue en haut au sac par la pointe, assemblée à une chaine par une pièce de cuir au niveau de la boucle. La chaine est cousue au sac en bas.
 
-![](./images/08.jpg)
+![Pointe de la ceinture en cuir cousue en haut de la housse au fil épais](./images/08.jpg)
 
 En haut : la pointe de la ceinture (la partie avec les trous) est cousue au tissu à l’aide d’un fil de coton épais (fil de broderie).
 
@@ -112,10 +112,10 @@ En bas : la chaine, doublée, est cousue au tissu avec le même fil épais. Cett
 
 Au milieu : entre la chaine et la ceinture, il y a une pièce de cuir rectangulaire dans laquelle on a percé trois trous, renforcés par des œillets (utiliser la pince spéciale). Deux trous servent à tenir la chaine grâce à deux anneaux, et le troisième permet de fermer la boucle. Comme la pièce de cuir est plus large que la boucle de ceinture, il a fallu couper le cuir à la bonne largeur ; ce système rend l’utilisation de la boucle peu aisée, mais la bandoulière est assez large pour mettre le sac sans l’ouvrir. Une forme en T conviendrait mieux, avec plus de longueur au niveau de la boucle. On peut également prévoir plusieurs trous pour une bandoulière réglable.
 
-[![](./images/09.jpg)](/images/legacy/7457/09.jpg)
+[![Pièce de cuir à œillets reliant la boucle de la ceinture à la chaîne](./images/09.jpg)](/images/legacy/7457/09.jpg)
 
 ## Résultat
 
 Et voilà !
 
-[![](./images/10.jpg)](/images/legacy/7457/10.jpg) [![](./images/11.jpg)](/images/legacy/7457/11.jpg)
+[![Personne de face portant la housse terminée en bandoulière](./images/10.jpg)](/images/legacy/7457/10.jpg) [![Housse terminée vue de dos, arc porté en travers du dos](./images/11.jpg)](/images/legacy/7457/11.jpg)

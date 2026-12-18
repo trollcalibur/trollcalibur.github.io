@@ -30,7 +30,7 @@ Outils 1 et 2
 
 Pour faire un bombé dans la tôle, il faut un creux arrondi. Soit, vous prenez un bout de bois dur (chêne ou autre) (outil 1) que vous creusez puis que vous fixez sur votre établi (pour qu’il ne s’enfuit pas n’importe ou quand vous allez frapper la tôle dedans), soit vous creusez un rondin de bois (outil 2). Moi, j’ai creusé l’arrondi au ciseau à bois, à la mèche de perceuse et à la meuleuse (le disque, c’est rond !) puis j’ai brûlé le bois pour le durcir. Le rondin (outil 2) a 2 trous de dimensions différentes : un de chaque coté.
 
-![](./images/01.jpg) ![](./images/07.jpg)
+![Outil 1 : bloc de bois dur creusé fixé sur l'établi](./images/01.jpg) ![Outil 2 : rondin de bois creusé d'un trou arrondi](./images/07.jpg)
 
 On peut aussi, si on est débrouillard, trouver un culot de bouteille d’oxygène: c’est un grand creux en métal bien solide. On remplit le cul de bouteille de ciment pour alourdir et atténuer les vibrations et voilà, on a une super enclume ! Mais ce n’est pas évident, il faut trouver une société de récupération des bouteilles usagées, car c’est très réglementé la destruction de bouteille de gaz sous pression (normal, c’est dangereux de les couper et les détruire s’il y a encore du gaz sous pression ou si ce dernier est inflammable).
 
@@ -38,14 +38,14 @@ On peut aussi, si on est débrouillard, trouver un culot de bouteille d’oxygè
 
 C’est l’enclume de cordonnier. Quand vous avez un casque et qu’il faut une enclume qui rentre dans le casque, vous verrez que c’est bien plus pratique d’avoir une enclume courbée qu’un plat d’étau.
 
-![](./images/13.jpg) ![](./images/19.jpg)
+![Outil 3 : enclume de cordonnier courbée plantée dans un rondin](./images/13.jpg) ![Schéma d'une tôle courbe martelée sur l'enclume de cordonnier](./images/19.jpg)
 
 ### Outil 4
 
 C’est un morceau de rail de chemin de fer. Il suffit d’aller à une gare marchande, un atelier SNCF... et de demander gentiment. Celui-ci, c’est un morceau coupé en biseau (on obtient un joli coin en biseau parfois utile) et soudé sur
 2 morceau de ferraille pour le fixer sur un rondin. Sinon, un morceau classique est suffisamment stable au sol, s’il n’est pas trop court (préférez un morceau d’au moins 20cm de long, le poids amortira les vibrations des coups de marteau et évitera qu’il bouge tout seul partout).
 
-![](./images/20.jpg)
+![Outil 4 : morceau de rail coupé en biseau soudé sur deux plaques de fixation](./images/20.jpg)
 
 ### Outil 5
 
@@ -56,23 +56,23 @@ Des mors d’étau en plomb, en bois... C’est pratique pour éviter que les mo
 Un tas de plombQuand on veut marteler un gantelet, on se retrouve avec des toutes petites pièces qu’on ne peut pas
 tenir en même temps que l’on donne des coups de marteau (sinon ouille les doigts !). Le tas de plomb, c’est bien : il se creuse de lui-même, empêchant la pièce de voler n’importe ou dans la pièce, comme c’est mou, on ne verra pas de marque sur le métal, comme il se creuse, inutile de faire une enclume avec un petit trou pour bomber une petite pièce. Pour un rivet avec une tête ronde, c’est pareil, ça évite d’abîmer/écraser la tête ronde.
 
-![](./images/40.jpg)
+![Outils 5 et 6 : étau muni de mors de protection et tas de plomb](./images/40.jpg)
 
 ### Outil 7
 
 à gauche, c’est le boulon de droite (boulon de rail de chemin de fer) que j’ai meulé pour avoir un arrondi en champignon. Pour enlever les bosses du bombé, c’est très pratique. Si vous trouver une boule au diamètre adéquat (poteau de trottoir, boule d’attache remorque, boule de pétanque, boulet de canon) et que vous la soudez sur un morceau de métal pour le mettre dans
 l’étau par exemple, vous aurez toutes les enclumes que vous aurez besoin pour pas cher.
 
-![](./images/48.jpg)
+![Outil 7 : boulon de rail meulé en champignon serré dans l'étau, à côté d'un boulon brut](./images/48.jpg)
 
 J’utilise aussi une forme à chapeau en bois, ce qui sert normalement à mettre en forme un chapeau de feutre ou à simplement le poser pour ne pas qu’il se déforme. On peut aussi prendre un rondin de bois et le tailler en demi sphère aussi. Mais prenez un bois dur pour qu’il ne se déforme pas avec les coups de marteau.
 
-### ![](./images/49.jpg)
+### ![Forme à chapeau en bois utilisée comme enclume arrondie](./images/49.jpg)
 Outil 8
 
 pour faire une ligne de métal repoussée sur une plaque de métal, j’utilise un morceau de ferraille dont j’ai creusé à la meuleuse une gouttière/rainure. Je pose la plaque de métal dessus, je frappe avec le burin arrondi sur le métal et il prend la forme de la rainure. On obtient un relief décoratif qui rigidifie aussi comme pour une nervure.
 
-![](./images/50.jpg)  ![](./images/51.jpg)  ![](./images/52.jpg)
+![Outil 8 : ferraille creusée d'une gouttière, burin arrondi et marteau](./images/50.jpg)  ![Schéma du burin frappé sur la tôle au-dessus de la gouttière pour former une nervure](./images/51.jpg)  ![Pièce d'armure en acier ornée de lignes repoussées le long des bords](./images/52.jpg)
 
 ###
 Outil 9 à 14 - Les marteaux
@@ -83,13 +83,13 @@ En faisant les vides greniers... on trouve toute sorte de marteau.
 -   Le 10, je crois que c’est un marteau de cordonnier.
 -   Les 12, 13 et 14 sont des marteaux classiques à têtes de section ronde et avec un plat ou un léger bombé pour frapper les clous... Pour le 13 et le 14, j’ai accentué le bombé de frappe du marteau à la meuleuse (ils sont donc bien plus à forme de boule qu’avant). C’est le 14 que j’utilise pour faire des spallières, avec l’équivalent d’une boule de 4-5cm de diamètre et un bon poids dans la main, ça va très vite et il n’y a pas trop de bosses sur la tôle bombée (bref moins de travail de finition que si j’utilisais le 9 ou le 11). Si vous récupérez une boule d’attache remorque, que vous le souder sur un marteau 9 ou 11, vous obtiendrez un marteau quasi-parfait à mon goût. En effet plus vous bomberez le métal, plus il faudra de longueur entre la boule de frappe et le manche pour éviter de toucher la tôle courbée avec ses doigts ou le manche.
 
-![](./images/53.jpg)
+![Outils 9 à 14 : six marteaux de dinanderie, de cordonnier et classiques numérotés](./images/53.jpg)
 
 ### Le maillet de bois
 
 Un maillet de bois, de plastique... permet d’éviter de faire des marques sur le métal. Pour enlever les bosses, j’utilise un maillet de bois.
 
-![](./images/02.jpg)
+![Deux maillets en bois pour enlever les bosses sans marquer le métal](./images/02.jpg)
 
 ### Outil 15
 
@@ -101,13 +101,13 @@ Le papier de verre : pour un polissage grossier. Il y a le « couleur sable » e
 
 Il existe aussi du papier de verre "scratchable" sur un manchon de mousse, c’est plus pratique pour poncer/sabler vu qu’on a une bonne prise en main.
 
-![](./images/03.jpg) ![](./images/04.jpg)
+![Outils 15 à 17 : laine d'acier, papier de verre et lime](./images/03.jpg) ![Outil 16 bis : papier de verre fixé sur un bloc de mousse](./images/04.jpg)
 
 ### Outil 17
 
 Les limes. Dans les vides greniers, on en trouve des biens avec des dents encore potable de dimensions diverses. Les grosses de gauches sont très pratiques pour les grandes plaques à limer/ébarber. Ronde, demi-ronde, plate, elles ont toutes les fonctions selon la forme de votre plaque à limer/ébarber.
 
-![](./images/05.jpg)
+![Outil 17 : quatre limes de formes et de tailles différentes](./images/05.jpg)
 
 ### Outil 18
 
@@ -117,7 +117,7 @@ Une pointe/poinçon, c’est ce qui servira de crayon parfois quand le crayon de
 
 Les brosses de fer ça sert à ébarber, à poncer, à décaper... bref c’est très utile aussi.
 
-![](./images/06.jpg)
+![Outils 18 et 19 : pointe à tracer et brosses métalliques](./images/06.jpg)
 
 ### Outil 20
 
@@ -139,7 +139,7 @@ Une simple pince, ça sert à faire des ourlets au métal (recourber les bords).
 
 Une pince à couper la tôle. Ca évite d’utiliser la scie sauteuse, la meuleuse quand c’est de l’acier de moins d’1mm d’épaisseur.Il existe des pinces à coupe droite/ gauche avec un démultiplicateur de force, des grignoteuse aussi. Mais dans tous les cas, ces pinces ne sont pas suffisantes pour de l’acier mm et plus.
 
-![](./images/08.jpg)
+![Outils 20 à 24 : pierres à polir, disques de polissage, pince et pince à tôle](./images/08.jpg)
 
 ### Outil 25
 
@@ -153,23 +153,23 @@ La scie sauteuse, l’outil le plus pratique que j’ai trouvé pour couper la t
 
 Une ponceuse triangulaire, c’est super efficace pour poncer dans les coins, car des coins pas très accessibles, ou simplement sur un bombé, c’est pas toujours évident avec d’autres outils.
 
-![](./images/09.jpg)
+![Outils 25 à 27 : perceuse, scie sauteuse et ponceuse triangulaire](./images/09.jpg)
 
 Ca, c’est idéal pour percer des trous en séries ! On fixe la perceuse dessus et hop !
 
-![](./images/10.jpg)
+![Support de perceuse à colonne avec petit étau pour percer en série](./images/10.jpg)
 
 ### Outil 28
 
 Une meule. Manuelle ou électrique, ça permet de limer, ébarber, faire des formes dans la tôle mal coupée.
 
-![](./images/11.jpg)
+![Outil 28 : touret à meuler électrique et meule manuelle à manivelle](./images/11.jpg)
 
 ### Outil 29
 
 La meuleuse électrique. Encore un outil très pratique. Ca permet de limer/ébarber, faire des coupes de formes divers et varier dans la tôle et ça sert aussi à couper/scier quand la scie sauteuse n’y arrive pas.
 
-![](./images/12.jpg)
+![Outil 29 : meuleuse électrique équipée d'un disque](./images/12.jpg)
 
 ## **La sécurité**
 
@@ -187,7 +187,7 @@ Les lunettes de protection : vous avez le masque de soudeur/ élagueur, qui prot
 
 Quand vous coupez la tôle, vous verrez que vos chutes sont des trucs très pointus, très tranchants : les gants, les chaussures, des vêtements en tissus épais et non synthétiques protégeront votre corps des étincelles, des copeaux tranchants et brûlants...
 
-![](./images/14.jpg)
+![Outils 30 à 33 : gants, visière, lunettes, masque en papier et masque à filtre](./images/14.jpg)
 
 ### Bouchons Anti Bruit
 
@@ -292,11 +292,11 @@ Il m’est arrivé une fois de devoir le mettre en sandwich entre 2 planches et 
 
 Pour une coupe droite, faite un guide : une règle coincé avec 2 serre-joints et la scie sauteuse appuyée contre. Ici c’est une planche de bois. A gauche, le serre-joint supplémentaire sert à éviter que la plaque ne vibre lors de la découpe.
 
-![](./images/18.jpg)
+![Tôle bloquée par des serre-joints et planche servant de guide à la scie sauteuse](./images/18.jpg)
 
 Une chaise avec un dossier fait de lattes de bois, c’est bien comme atelier de découpe de petites plaques.
 
-![](./images/15.jpg)
+![Chaise à lattes de bois servant d'atelier de découpe, scie sauteuse dessus](./images/15.jpg)
 
 N’oubliez pas de refroidir la lame très régulièrement, vous allez voir, ça fume dans l’eau très souvent.
 
@@ -308,7 +308,7 @@ C’est pareil : même si ce n’est pas évident parfois (comme pour un casque)
 
 N’oubliez pas de donner un coup avec une pointe/poinçon au marteau avant. Ce "pré-perçage" fera une marque ou un trou (selon le métal/ l’épaisseur) qui guidera la mèche de la perceuse et lui évitera de riper sur le coté (ça évite donc de se blesser, de casser la mèche ou de rayer le métal).
 
-![](./images/17.jpg) ![](./images/16.jpg)
+![Schéma : tôle bombée percée sans appui qui se déforme, marqué NON](./images/17.jpg) ![Schéma : pièce bombée percée en appui sur un piquet de bois, marqué OUI](./images/16.jpg)
 
 Comme pour la scie sauteuse, gardez un verre d’eau à proximité pour refroidir régulièrement la mèche. Pour le métal épais, il est conseillé donner un coup d’huile sur la mèche ou à l’endroit du perçage pour lubrifier la mèche quand elle percera (du dégrippant, du lustrant mécanique...) Bref un mélange eau/huile sera parfait car il fera les 2 à la fois : lustrage et refroidissant.
 
@@ -326,17 +326,17 @@ Pour le rendre plus solide. Il y a plusieurs "méthodes" artificielles pour pall
 
 Quand des plaques de métal se chevauchent, là ou elles se chevauchent, il y a 2 épaisseurs de métal au moins, c’est donc « 2 fois plus épais ». C’est bête, mais c’est vrai, beaucoup de pièces d’armure se chevauchent, ça rend la protection plus efficace en certains points du coup sans pour autant nécessiter du métal plus épais.
 
-![](./images/22.jpg)
+![Croquis de plaques de métal qui se chevauchent, principe de l'armure lamellaire](./images/22.jpg)
 
 #### Faites des nervures
 
 La nervure rigidifie la pièce, ce n’est pas uniquement décoratif !
 
-![](./images/23.jpg)
+![Spallière en acier à lames, flèches montrant une nervure et un ourlet](./images/23.jpg)
 
 Pour nervurer, j’ai coupé un bout de métal à section carré, j’ai arrondi 2 bords de la section pour éviter de marquer le métal : sinon on voit des "coups" apparaître des fois. Je le met sur l’étau et je martèle de biais sur le coin (ce n’est pas évident vu que le métal n’est pas transparent !). Une fois dans un sens, une fois dans l’autre et voilà. Pour le marteau, arrondissez les coins aussi, car sinon, le marteau marque aussi beaucoup le métal.
 
-![](./images/25.jpg)
+![Schéma du martelage d'une nervure sur une barre carrée serrée dans l'étau](./images/25.jpg)
 
 #### Faites des "ourlets"
 
@@ -346,29 +346,29 @@ Avant de faire l’ourlet, j’ai limé puis poncé au papier de verre pour fair
 
 Ensuite, avec la pince, cm par cm, j’ai courbé à 45° le bord, puis une deuxième fois à 90° et ensuite j’ai finit de le courber au marteau.
 
-![](./images/24.jpg)
+![Étapes de l'ourlet : bord plié à la pince puis rabattu au marteau, plat ou arrondi](./images/24.jpg)
 
 Notez que en le faisant en 2 ou 3 étapes au marteau, et selon comment vous tenez ce dernier, soit on aplati l’ourlet, soit on lui donne une forme arrondie. La forme arrondi (fig5B) peut se faire aussi en mettant un fil de fer à l’intérieur ou en faisant une courbure en utilisant un burin et une gouttière (cf. les outils n°8) ou en combinant les 2 méthodes:
 
-![](./images/26.jpg)
+![Schéma de l'ourlet arrondi formé au burin dans une gouttière puis au marteau](./images/26.jpg)
 
 Sur cet ourlet, on peut utiliser la pince coupante ou un burin tranchant et faire des encoches espacées régulièrement, ça fait jolie et on retrouve ça facilement sur les armures d’époques. Si vous n’aimez pas les ourlets voyants, vous pouvez très bien les mettre vers l’intérieur pour qu’ils ne soient pas visibles !
 
 Pour faire cet ourlet, le plus simplement possible, j’utilise la gouttière/rainure sur l’étau.
 
-![](./images/21_0.jpg)
+![Bande de métal serrée dans l'étau, flèche montrant la gouttière pour l'ourlet](./images/21_0.jpg)
 
 #### Doubler le métal avec du cuir
 
 Ou du lino, du caoutchouc, du PVC... bref ajouter une épaisseur de quelque chose. Ca rend l’armure plus imposante, on sent la protection plus épaisse, plus importante et du coup, cela fait moins toc.
 
-![](./images/27.jpg)
+![Schéma d'une plaque de métal rivetée sur une pièce de cuir plus grande](./images/27.jpg)
 
 En plus, si le cuir dépasse de la plaque de métal, c’est à mon goût la meilleure manière d’avoir une armure au look agressif avec des pointes et tout sans que cela soit dangereux, vu que les pointes sont en cuir souple.
 
 Vous pouvez aussi pousser plus loin le coté cuir autour du métal (là, il n’est plus du tout dangereux le métal !)
 
-![](./images/28.jpg)
+![Paire de brassards en cuir à entrelacs ajourés laissant voir le métal](./images/28.jpg)
 
 ### Durcir le métal
 
@@ -388,17 +388,17 @@ Sinon, une pièce d’armure finie peut théoriquement être durcie en la martel
 
 Un dessin vaut mieux qu’un discours, vous comprenez pourquoi il faut que la boule du marteau soit éloignée du manche maintenant !
 
-![](./images/29.jpg)
+![Schéma comparant un marteau droit et un marteau à tête déportée dans un bombé](./images/29.jpg)
 
 Remarquez qu’il faut que le marteau est une tête bien polie, si elle a des coups, si elle est rouillée, le métal martelé aura des coups et la rouille s’incrustera dessus. Il faut donc un marteau et une "enclume" propre et lisse.
 
 Pour l’enclume en creux, j’utilise un rondin de bois dans lequel j’ai creusé un trou. Plusieurs trous de plusieurs dimensions sont utiles quand on veut faire absolument toutes sortes de pièces d’armure, mais un seul trou d’environ 1cm de profondeur avec environ 10cm de diamètre me suffit comme base.
 
-![](./images/30.jpg)
+![Plaque bombée et marteau à tête arrondie sur l'enclume creusée dans un rondin](./images/30.jpg)
 
 Le principe consiste à marteler avec un marteau à surface arrondi (et pas plate) de l’extérieur vers l’intérieur, de manière régulière et rapprochée.
 
-![](./images/31.jpg)
+![Schéma du chemin de martelage d'une spallière et des lignes concentriques tracées](./images/31.jpg)
 
 Sur la figure du haut, je vous montre un exemple de chemin à suivre sur une pièce de spallière. Sur la figure du bas, ce que je dessins au marqueur sur la plaque de métal : des lignes concentriques. J’ai fait un point pour montrer ou doit se situer l’endroit le plus bombé, donc plusieurs courbes du haut se rejoignent sur une seule ligne horizontale du bas, c’est normal sinon le point serait centré bien plus haut, mais cela ne donnerait pas la forme que je désire.
 
@@ -412,11 +412,11 @@ Mais à donner des coups de marteau, le bombé n’est pas lisse, on y voit des 
 
 **Attention:** le dessin est très exagéré pour bien faire comprendre, mais si votre bombé ressemble à celui en haut à gauche, continuez à le former au mieux avant d'enlever les bosses !
 
-![](./images/32.jpg)
+![Schéma du débosselage au maillet d'un bombé sur une enclume en champignon](./images/32.jpg)
 
 Ici, j’ai utilisé la forme à chapeau plutôt que le boulon SNCF.
 
-![](./images/33.jpg)
+![Plaque bombée sur la forme à chapeau en bois, avec un maillet](./images/33.jpg)
 
 Enfin sachez qu’à force de marteler, l’acier devient mou, il faut alors lui rendre sa dureté originelle. Pour le GN, ce n’est pas utile (sauf si vous jugez le contraire), surtout que ça ne concerne que les pièces très fortement martelées (donc bombée, comme un casque, une coudière/genouillère et encore, si vous le faites en plusieurs pièces, ce n’est pas dit).
 
@@ -430,7 +430,7 @@ Marteler la tôle comme ça, ça déforme le gabarit dessiné à la base sur la 
 
 Et pour faire 2 pièces symétriques, et bien, ce n’est pas évident. Je regarde à l’œil nu, ou je fais un gabarit papier de la courbe, que j’applique sur la tôle, ou je les pose sur une table et je les compare en les tournant l’une à coté de l’autre:
 
-![](./images/34.jpg) ![](./images/35.jpg)
+![Deux pièces bombées côte à côte, vues de dessus pour comparer leur symétrie](./images/34.jpg) ![Les deux mêmes pièces bombées vues de profil pour comparer leur courbure](./images/35.jpg)
 
 ### Polir le métal
 
@@ -452,17 +452,17 @@ Après polissage, l’acier rouille très vite (sur l’après midi, il rouille,
 
 Pour une genouillère, une coudière, un casque, comme le bombé est très important, faites-le en plusieurs pièces que vous souderez ensuite.
 
-![](./images/36.jpg)
+![Croquis d'une coudière et d'une calotte réalisées en plusieurs pièces assemblées](./images/36.jpg)
 
 Souder les pièces, après ponçage ne se voit plus. La quasi-totalité des casques forgés actuels ne sont pas fait en une seule pièce. Regardez de l’intérieur et vous verrez, car un bombé d’une seule pièce est extrêmement long et complexe à faire avec plusieurs passages à la forge pour redurcir le métal...
 
 Si vous n’avez pas de poste à souder comme moi, on peut tricher: une plaque de métal, des rivets pour assembler les différents éléments et ni vu ni connu:
 
-![](./images/37.jpg)
+![Croquis de casques faits de segments assemblés par des bandes rivetées](./images/37.jpg)
 
 ### A propos des rivets
 
-![](./images/38.jpg)
+![Croquis des trois types de rivets : tubulaire, champignon et tête plate](./images/38.jpg)
 
 1.  le rivet tubulaire en aluminium ou en laiton
 2.  le rivet à marteler en forme de champignon en aluminium, laiton ou cuivre
@@ -482,17 +482,17 @@ Enfin, pour les rivets à marteler n°2, ou n°3, soit vous ajoutez une rondelle
 
 Que vous utilisiez un marteau à tête plate ou arrondie, l’essentiel et de commencer par former un champignon en écrasant le pied en tenant le marteau incliné. Ce champignon, une fois assez grand (plus large que le trou par lequel ce pied est passé), est écrasé contre la tôle. Tout simplement.
 
-![](./images/39.jpg)
+![Étapes de la pose d'un rivet à marteler, du champignon à l'écrasement](./images/39.jpg)
 
 ### A propos des articulations
 
 Quand vous avez fait un trou pour une articulation qui pivote (tourne) sur elle-même comme pour une coudière ou une genouillère grossièrement. Un simple trou et un rivet à marteler suffisent. Ajoutez entre les 2 tôles à riveter une plaque de métal autour des trous. Ainsi en écrasant le rivet, après avoir retirer ce bout de métal, l’épaisseur qu’il représenté donne jeu entre les 2 plaques, elles peuvent donc coulisser sans effort.
 
-![](./images/41.jpg)
+![Schéma d'une articulation pivotante avec cale entre les plaques avant rivetage](./images/41.jpg)
 
 Pour des plaques qui coulissent simplement l’une sur l’autre, comme sur les spallières. Vous pouvez percez non un trou mais un rectangle, le rivet glissera tout le long de ce rectangle. Pensez comme au dessus à insérer un bout de métal avant de marteler le rivet pour qu’il y ait du jeu entre les plaques.
 
-![](./images/42.jpg)
+![Schéma de plaques de spallière coulissantes, rivets dans des trous oblongs](./images/42.jpg)
 
 **Pour ces 2 types d’articulations:** sachez qu’il faut généralement ajouter des rondelles autour du rivet car il faut, pour que le jeu soit suffisant pour que l’articulation soit agréable, faire des trous très grands.
 
@@ -500,7 +500,7 @@ Avant de riveter définitivement, mettez un clou à la place dans les plaques et
 
 Sinon, n’oubliez pas la facilité : plutôt que de faire des choses compliquées, fixez simplement une bande de cuir rivetée sur chaque plaque : les plaques seront bien plus mobiles et ne nécessiteront pas de maîtriser les points de placement des rivets et des trous pour une bonne articulation.
 
-![](./images/43.jpg)
+![Plaques d'acier reliées par des bandes de cuir rivetées, avec sangle à boucle](./images/43.jpg)
 
 ### A propos des casques
 
@@ -519,11 +519,11 @@ Bref, soit vous mettez un cale rembourré (un bonnet épais), soit vous rembourr
 
 On colle le bas de la bande dans le bas du casque, on aligne les languettes tous dans le même sens et voilà !
 
-![](./images/44.jpg) ![](./images/45.jpg)
+![Schéma de la bande à languettes découpée et collée en couronne dans le casque](./images/44.jpg) ![Intérieur d'un casque rembourré de languettes de mousse collées](./images/45.jpg)
 
 Plus technique encore:
 
-![](./images/46.jpg)
+![Schéma du rembourrage ajustable à triangles et fils de serrage, suspendu au casque](./images/46.jpg)
 
 Une languette avec 4 triangles en gros. Le fil rouge se lie sur lui-même pour regrouper les 4 triangles. Les fils verts se lient entre eux pour fermer la languette, comme un bandana. Enfin, soit le bandana est directement collé/riveté sur le casque, soit il est suspendu par des fils (bleus ici) au casque : il y a donc un jour entre le bandana et le casque.
 
@@ -534,7 +534,7 @@ C’est donc un casque ajustable en tour de tête.
 
 Un casque, ça peut tomber de la tête : un mouvement brusque de votre tête, un coup d’épée... Pour éviter cela, pensez à installer une jugulaire. Un simple collier pour chien ou une ficelle suffiront, pour les plus pauvres, à éviter qu’il ne tombe au sol (mais il restera mobile). Sinon, un système en cuir plus élaboré, rendant le casque beaucoup plus stable sur la tête : un point de fixation devant l’oreille et un deuxième derrière (méthode du haut) ou, plus moderne : carrément un point de fixation à l’arrière du casque (là, on peut monter une mentonnière à cette jugulaire) :
 
-![](./images/47.jpg)
+![Schémas de deux jugulaires : fixations devant et derrière l'oreille, ou à l'arrière](./images/47.jpg)
 
 Enfin en ce qui concerne le nasal ou les couvres joues. Pensez à les recouvrir à l’intérieur de mousse ou de cuir : ce sera plus sécuritaire si un mauvais vous les claquent contre votre visage.
 

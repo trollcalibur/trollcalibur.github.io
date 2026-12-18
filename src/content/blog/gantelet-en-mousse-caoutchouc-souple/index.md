@@ -13,7 +13,7 @@ Ce projet est la (tentative de) reproduction d’un objet qui apparaît dans le 
 
 ## Images de référence
 
-![](./images/02.jpg) ![](./images/03.jpg)
+![Prothèse de bras du lieutenant Rasczak dans Starship Troopers, main métallique de profil](./images/02.jpg) ![Dos de la main métallique de la prothèse de Rasczak, image extraite du film](./images/03.jpg)
 
 Comme vous pouvez le voir sur la première photo, on distingue au niveau du poignet (entre la jonction des pièces métalliques de la main et de l’avant-bras) du tissu noir pour camoufler la « vraie » peau de l’acteur.
 
@@ -25,7 +25,7 @@ L’idée m’est donc venue de fabriquer cette prothèse à partir d’un gant 
 
 ## Matériel et outillage
 
-![](./images/04.jpg)
+![Matériel : gant noir long, feuilles de caoutchouc souple, colle néoprène et peintures](./images/04.jpg)
 
 Voici une liste, plus ou moins exhaustive, du matériel utilisé :
 
@@ -42,7 +42,7 @@ Voici une liste, plus ou moins exhaustive, du matériel utilisé :
 
 « Nul besoin de réinventer l’eau chaude à chaque fois », disait l'un de mes amis. Il existe un très bon tutorial [sur ce site-ci](http://amethyst-angel.com/armormaking_automail2.html), où on retrouve un patron pour les doigts d’armure.
 
-![](./images/05.jpg)
+![Patron des pièces de doigts d'armure, pièces 1 et 2 réutilisées](./images/05.jpg)
 
 J’ai réutilisé les patrons marqués 1 et 2 sur la photo. Ils m’ont servi à fabriquer les pièces pour toutes les phalanges des cinq doigts, exception faite de celle située au bout des doigts (j’y reviendrai plus tard). J’ai fait une légère modification en supprimant le décoché qui apparaît, le jugeant peu esthétique.
 
@@ -61,7 +61,7 @@ La dernière étape est un peu plus délicate :
 
 Voilà le résultat en image :
 
-![](./images/06.jpg)
+![Pièces de mousse collées sur toutes les phalanges du gant noir](./images/06.jpg)
 
 ## Troisième étape : réalisation des pièces situées au bout des doigts
 
@@ -71,7 +71,7 @@ J’ai donc repris le patron 2 dont j’ai accentué la partie arrondie. La piè
 
 C’est ce qu’on peut voir sur le détail (a) de la photo ci-dessous. Pour avoir ce résultat, la pièce doit être correctement encollée sur les bords, il ne faut pas hésiter si besoin est, à faire des retouches de colle.
 
-![](./images/07.jpg)
+![Bouts de doigts avant (a) et après (b) le collage de la goutte de mousse](./images/07.jpg)
 
 La forme non couverte a alors la forme d’une goutte.
 
@@ -98,9 +98,9 @@ Pour la paume, j’ai juste collé un morceau en m’assurant de ne pas couvrir 
 
 Voilà le résultat en image :
 
-![](./images/08.jpg) ![](./images/09.jpg)
+![Gantelet côté paume, pièce de paume et première forme de l'avant-bras collées](./images/08.jpg) ![Gantelet côté paume, bord de la pièce amovible de l'avant-bras visible sur le côté](./images/09.jpg)
 
-![](./images/10.jpg) ![](./images/11.jpg)
+![Gantelet côté dos, pièce de main et pièce amovible de l'avant-bras en place](./images/10.jpg) ![Dos du gantelet avec la pièce amovible de l'avant-bras, vue rapprochée](./images/11.jpg)
 
 ## Dernière étape : décoration et latexage
 
@@ -112,7 +112,7 @@ Pour l’avant-bras, n’ayant pas de modèle, j’ai fait au « feeling ». J�
 
 Voilà le résultat avant latexage :
 
-![](./images/12.jpg)
+![Gantelet décoré avant latexage : trapèzes sur la main, aigle et vis sur l'avant-bras](./images/12.jpg)
 
 Il ne reste plus qu’à latexer le tout. Je ne décrirai pas la méthode de latexage, déjà amplement détaillée sur Trollcalibur. Je me suis contenté de mon côté d’une sous-couche de peinture noire, et de 2 couches de latex coloré à la peinture acrylique argent. J’ai terminé par une couche de vernis acrylique en bombe, utilisé pour plastifier les documents d’identité.
 
@@ -126,9 +126,9 @@ De même, lorsque vous passez le vernis, évitez de déborder sur le tissu (le v
 
 Voilà le résultat final !
 
-![](./images/13.jpg)
+![Gantelet terminé, latexé argent, main ouverte côté dos](./images/13.jpg)
 
-![](./images/14.jpg)
+![Gantelet terminé, poing fermé, dessous de l'avant-bras et velcros visibles](./images/14.jpg)
 
 ## Coût du projet
 

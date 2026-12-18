@@ -63,13 +63,13 @@ La quantité d'hydromel à fabriquer doit être en adéquation avec le récipien
 
 Petit dispositif permettant aux gaz de fermentations de sortir du récipient sans que de l'air extérieur ne vienne polluer le mélange. Il faut mettre un peu d'eau dans le tube pour qu'il soit efficace.
 
-![](./images/01.jpg)
+![Deux bondes de fermentation en plastique transparent à capuchon rouge](./images/01.jpg)
 
 ### Le densimètre
 
 Permet de mesurer le taux de sucre dans un liquide et ainsi d'en déduire le taux d'alcool formé (une notice est fournie avec).
 
-![](./images/02.jpg)
+![Densimètre gradué plongé dans une éprouvette de liquide](./images/02.jpg)
 
 ## Le stabivit
 

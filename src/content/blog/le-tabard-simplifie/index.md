@@ -22,7 +22,7 @@ A. Largeur : le long du torse, d'aisselle à aisselle, + 5 cm.
 
 B. Longueur : de l'épaule jusque dessous le genou +10 cm pour les femmes, ou de l'épaule à mi-cuisse +10cm pour les hommes.
 
-![](./images/0009001.gif)
+![Schéma du tabard : rectangle avec trou de col, largeur A et longueur B](./images/0009001.gif)
 
 Vous allez avoir besoin d'une longueur de tissu deux fois égale à (B) et aussi large que (A).
 

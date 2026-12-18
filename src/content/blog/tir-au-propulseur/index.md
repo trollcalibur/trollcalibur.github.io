@@ -31,32 +31,32 @@ Normalement, le javelot sur le propulseur se tient plutot ainsi :
 
 *\[image manquante : prise en main propul àcrochet1.jpg\]*
 
-![](./images/tirpropulseurmale1.jpg)
+![Enfant lançant un javelot au propulseur, bras tendu vers l'avant](./images/tirpropulseurmale1.jpg)
 
 ## Le propulseur femelle
 
 Il a fondamentalement la même forme, mais un trou au lieu d'une pointe pour bloquer l'encoche du javelot. le modèle  (ceux avec un anneau en guise de poignée) que j'ai pris en photo ci dessousest rustre et probablement pas historiquement exact, mais il est super facile à faire avec une planche, une scie sauteuse et une perceuse :
 
-![](./images/exemple_de_propulseurs1.jpg)
+![Deux propulseurs femelles en planche à poignée en anneau, tenus en main](./images/exemple_de_propulseurs1.jpg)
 
 Les enfants aiment bien ce modèle parce qu'il y a un creux sur le haut de la poignée, qui permet de mettre en place et de maintenir le javelot sans avoir à le tenir avec un doigt lors du lancé : c'est plus facile pour les petites mains.
 
-![](./images/enfant_propulseur2.jpg)
+![Enfant armant un tir avec un propulseur à poignée en anneau](./images/enfant_propulseur2.jpg)
 
 Ceci dit ça marche aussi pour les adultes :
 
-![](./images/adultepropulseur.jpg)
+![Adulte lançant un javelot au propulseur, javelot en vol](./images/adultepropulseur.jpg)
 
 ## Démonstration avec propulseur mâle
 
 [Vidéo YouTube : demopropulseur](https://www.youtube.com/watch?v=0Ilox4KBeG4)
 
-![](./images/bottepaille1.jpg)
+![Javelot planté dans une cible en bottes de paille, tireur tenant son propulseur](./images/bottepaille1.jpg)
 
 Pour la fabrication du javelot (sagaie), je vous renvoi sur [http://paleosite.free.fr/propulseur/fabrication/fabragai.htm](http://paleosite.free.fr/propulseur/fabrication/fabragai.htm "http://paleosite.free.fr/propulseur/fabrication/fabragai.htm") qui explique ça très bien.
 
 Je vous mets néanmoins une vue de l'empenage :
 
-![](./images/detailjavelot1.jpg)
+![Empennage en plumes à l'arrière d'un javelot](./images/detailjavelot1.jpg)
 
 *Note : j'ai bien envie de faire la compétition de tir au propulseur 2012 en mai prochain : s'il y a des troll intéressés, hésitez pas à vous manifester.*

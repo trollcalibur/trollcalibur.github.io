@@ -48,7 +48,7 @@ Pour du cuir vraiment pas cher : faites les vides greniers, brocantes, braderies
 
 Tout dépend toujours de ce que l’on veut en faire.
 
-![](./images/cuirtiksam01.jpg)C’est essentiellement du bovidé en France : de la vache ou du bœuf. Tout au moins dans mon coin. Quand on parle de cuir, on parle essentiellement de fleur : la peau avec l’épiderme (la partie extérieur de la peau, ou il y a les poils, c’est la partie plus dur et solide du cuir, le coté lisse et brillant) et le derme (la partie interne de la peau, celle qu’on ne peut voir sans se couper, c’est la partie pelucheuse).
+![Tranche de cuir montrant l'épiderme lisse et la croûte](./images/cuirtiksam01.jpg)C’est essentiellement du bovidé en France : de la vache ou du bœuf. Tout au moins dans mon coin. Quand on parle de cuir, on parle essentiellement de fleur : la peau avec l’épiderme (la partie extérieur de la peau, ou il y a les poils, c’est la partie plus dur et solide du cuir, le coté lisse et brillant) et le derme (la partie interne de la peau, celle qu’on ne peut voir sans se couper, c’est la partie pelucheuse).
 
 On dit souvent fleur pour l’épiderme et chair pour le derme.
 
@@ -75,12 +75,12 @@ Communément trouvé sur de vieux canapés de salon, il est fin et souple, c’e
 
 ### Différents outils utiles
 
-![](./images/cuirtiksam02.jpg)A : pince à œillets, pour faire de beaux grands trous pour les œillets, les rivets ou pour faire une ceinture, ou carrément des trous décoratifs. Indispensable pour faire des trous réguliers pour passer un lacet, pour une ceinture.
+![Pince à œillets (A) et scie à lame fine (B)](./images/cuirtiksam02.jpg)A : pince à œillets, pour faire de beaux grands trous pour les œillets, les rivets ou pour faire une ceinture, ou carrément des trous décoratifs. Indispensable pour faire des trous réguliers pour passer un lacet, pour une ceinture.
 Défaut : on ne peut pas faire de trous à grande distance du bord, pour cela, il faut un Emporte-pièce (en gros, un tuyau aiguisé que l’on frappe avec un marteau).
 
 B : une scie, c’est une scie de menuiserie utilisant une lame très fine, presqu’en forme de ficelle. Pour faire des découpes complexes sur les cuirs rigides. Différentes lames : pour métal, bois, pvc…
 
-![](./images/cuirtiksam03.jpg)C : un « truc pour corset », ça sert à resserrer les lacets de corsage, je m’en sert pour resserrer la couture. C’est plutôt gadget quand on a pas de longs laçages ou de longues coutures accessibles à resserrer.
+![Outils du cuir repérés de C à K : pince, alênes, roulettes, fil, aiguilles, ciseaux](./images/cuirtiksam03.jpg)C : un « truc pour corset », ça sert à resserrer les lacets de corsage, je m’en sert pour resserrer la couture. C’est plutôt gadget quand on a pas de longs laçages ou de longues coutures accessibles à resserrer.
 
 D : une pince, quand vous n’arrivez pas à retirer l’aiguille, la pince évite les efforts inutiles et les accidents (on force pour passer la ficelle, l’aiguille sort tout à coup et on se la plante dans un doigt, la jambe…). Attention à ne pas l’utiliser sur le chat de l’aiguille.
 
@@ -109,12 +109,12 @@ J : des ciseaux pour couper le fil.
 
 K : rainette, pour faire des rainures le long du cuir. Un simple bâton de crème glacé est suffisant, sinon n’importe quel bout de bois taillé aussi, c’est pourquoi ça ne ressemble à rien sur la photo (cf. plus loin les décos). Donc vraiment pas indispensable.
 
-#### ![](./images/cuirtiksam04.jpg)La mini-perceuse de maquetiste
+#### ![Mini-perceuse de maquettiste avec son flexible et ses embouts](./images/cuirtiksam04.jpg)La mini-perceuse de maquetiste
 
 Avec un flexible pour éviter de devoir tenir la perceuse et se rapprocher d’un simple crayon dans la main. Mon modèle, une top-craft, vendu avec sa mallette et ses accessoires pour 15euros en vente limité à Aldi il y a quelques années. C’est du coup bien moins cher que la Dremel !
 Pour creuser le cuir (retirer la fleur) pour faire des motifs décoratifs clairs (à l’inverse de la pyrogravure).
 
-#### ![](./images/cuirtiksam06.jpg)
+#### ![Croquis d'un swivel knife avec sa lame pivotante](./images/cuirtiksam06.jpg)
 
 #### Un swivel knife
 

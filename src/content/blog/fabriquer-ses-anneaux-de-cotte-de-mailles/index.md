@@ -131,7 +131,7 @@ Cette étape va encore une fois dépendre du fil et des anneaux choisis. Deux m�
 
 Même si cette méthode est dite « manuelle », elle n’exclu pas la construction d’une « machine » simple. Une bonne planche de contreplaqué ou des tasseaux de récupération, une tige métallique percée pour enficher le fil, quelques équerres et quelques clous pour consolider, suffiront à réaliser cet instrument. Il est représenté en détail par le schéma suivant.
 
-![](./images/0040001.gif)
+![Schéma du cadre en bois avec mandrin à manivelle percé d'un trou pour le fil](./images/0040001.gif)
 
 La tige est tordue manuellement à l’aide d’un étau. Si vous n’avez pas d’étau, sortez dans la rue, trouvez une grille d’égouts et vous aurez ainsi un bon substitut à l’étau. Ensuite, elle est simplement posée dans le cadre en bois. Elle en est retirée à chaque fois qu’un ressort est achevé.
 
@@ -143,7 +143,7 @@ Cette méthode très rustique est indiquée pour les projets de faible envergure
 
 Cette fois, nous allons avoir recours à l’aide d’une perceuse pour réaliser les ressorts qui serviront à la fabrication des anneaux. Si vous avez un étau robuste fixé à un établi solidaire du sol, vous pourrez vous permettre de simplement bloquer la perceuse dans l’étau pour enrouler votre fil. Toutefois, il est conseillé de fabriquer ici aussi un cadre en bois pour soutenir cet appareillage.
 
-![](./images/0040002.gif)
+![Schéma du cadre en bois soutenant l'axe entraîné par une perceuse](./images/0040002.gif)
 
 Si votre axe n’est pas soutenu à son extrémité par un support quelconque, il risque de vriller. Dans ce cas, réduisez sa longueur jusqu’à obtenir une rotation selon un seul axe. Pour un axe de 8mm de diamètre tournant sans support, 70 cm est un maximum. Mieux vaut faire des boudins quasi parfaits sur de petites longueurs que d’en faire des longs pleins d’irrégularités. Souvenez vous que les irrégularités génèrent des pertes.
 
@@ -197,7 +197,7 @@ Ne cédez pas non plus à la tentation de la surenchère. Si vous n’êtes pas 
 
 ##### La tenaille russe
 
-![](./images/0040003.jpg)
+![Tenaille russe à manches longs](./images/0040003.jpg)
 
 C’est l’outil de base, le meilleur marché, le plus couramment disponible dans une boite à outils. La coupe se fait avec les cotés des mâchoires, perpendiculairement au ressort. La coupe est tout à fait acceptable sur des fils recuits et galvanisés jusqu’à 1,5 mm de diamètre. De 1,5 à 2 mm, la coupe sera réalisable, mais inconfortable et d’une netteté passable. La tenaille russe est donc à réserver à des projets de petite ampleur.
 

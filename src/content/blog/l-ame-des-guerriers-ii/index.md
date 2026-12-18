@@ -34,13 +34,13 @@ Ensuite, **la distance de combat**. Il est inepte de penser que vous êtes à di
 ![Prime - 8.3 ko](./images/prime.jpg "Prime - 8.3 ko")
 - la prime : la main au niveau du nombril, pointe vers le sol, mouvement pour repousser de droite à gauche de manière à protéger votre jambe gauche, la main toujours sur le même plan
 
-![](./images/seconde.jpg)
+![Dessin de la parade en seconde, pointe vers le sol, bras opposé vers la droite](./images/seconde.jpg)
 - la seconde : main au niveau du nombril, pointe vers le sol, opposition de votre bras vers la droite de manière à protéger votre jambe droite.
 
-![](./images/tierce.jpg)
+![Dessin de la parade en tierce, lame verticale pointe en haut, bras vers la droite](./images/tierce.jpg)
 - La tierce : main au nombril, pointe vers le haut, lame verticale, opposition de votre bras droit sur la droite pour protéger votre buste.
 
-![](./images/quarte.jpg)
+![Dessin de la parade en quarte, lame verticale protégeant le buste à gauche](./images/quarte.jpg)
 - La quarte : main au nombril, pointe vers le haut, lame verticale, opposition forte vers la gauche pour protéger votre buste à gauche.
 
 La tête étant interdite, vous de devriez pas avoir besoin des parades hautes. Toutefois, si un adversaire vous fonce dessus pour vous asséner un gros coup de masse ou vous couper en deux, faites-lui l’équivalent du coup de Jarnac : esquivez-vous d’un bond à droite ou à gauche en fonction de votre pied avant du moment, simultanément protégez-vous en tenant votre lame au-dessus de votre tête. Normalement entre votre bond et son élan, l’adversaire se retrouve vous avoir dépasser, et là, dans la même dynamique, vous continuez votre mouvement en passant votre lame au-dessus de votre tête pour le trancher en deux sauvagement. En général, ça ne marche qu’une fois !
@@ -53,7 +53,7 @@ Pour terminer quelques conseils :
 - En cas de **combat contre deux ou trois personnes** (plus, ça devient difficile), quittez le cliché film « combat dos à dos ». Rester statique, c’est devenir une cible et mourir vite. Donc, il faut toujours bouger, traverser le groupe d’adversaires de manière à ce qu’ils ne puissent pas former un front (ligne ou demi-cercle vous entourant). A chaque passage, vous pouvez les attaquer, les obligeant à la parade, voire même en les blessant. N’oubliez pas de vous acharner systématiquement sur le même, chaque adversaire tombé étant un adversaire de moins.
 - **Contre les boucliers** : désolé, impossible d’appliquer quelque technique que ce soit, elles relèvent toutes du corps à corps le plus sauvage, du football américain ou du crochetage à l’aide d’armes en acier. Impossible avec du latex ! Si le bouclier n’est pas une immense planche , concentrez-vous sur la jambe qui dépasse immanquablement dessous et sur le bras armé qui sera bien obligé de sortir parfois.
 
-![](./images/zoneboucl.jpg)
+![Dessin d'un combattant derrière un grand bouclier, jambe et bras armé dépassant en gris](./images/zoneboucl.jpg)
 - **Contre les bâtons et les lances** : cassez la distance le plus possible à l’aide d’une parade, ne laissez jamais le bâton reprendre sa distance de combat. Pas besoin de faire du corps à corps non plus ! - mais plus votre arme sera courte, et plus ça sera efficace (à condition que ça reste une épée !).
 
 Bien sûr, un jeu de rôles restera toujours un jeu de rôles, et le meilleur moyen d’être un bon guerrier sera toujours un perso boosté, des PV supplémentaires et quelques pouvoirs spéciaux. Mais si vous pensez à essayer de faire des beaux combats et à appliquez parfois ces petites techniques d’escrime, c’est le plaisir de tous qui s’en trouvera augmenté. Du rôleplay, du fair-play, du pain et des jeux !

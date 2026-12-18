@@ -16,7 +16,7 @@ Fabrication d'une chope de bière en bois.
 
 La réalisation de ce projet exige une certaine quantité de matériel, de précision, et un minimum d'expérience.
 
-![](./images/01.jpg)
+![Chope en bois terminée, à douelles, cerclages métalliques et anse découpée](./images/01.jpg)
 
 ## Matériel
 
@@ -93,7 +93,7 @@ Voici une image qui démontre clairement ce que j’entends par "douelles"
 
 Note : quand vous verrez des nombres entre parenthèses (1) (2) (3) (4), ils reportent aux nombres en bleu de cette image.
 
-[![](./images/02.jpg)](/images/legacy/7470/02.jpg)
+[![Schéma coté d'une douelle vue de côté et de face, encavures numérotées](./images/02.jpg)](/images/legacy/7470/02.jpg)
 
 ## Tailler la forme de base des douelles
 
@@ -107,7 +107,7 @@ Appliquez l’angle de base sur la scie, le mien étant de 88 degrés. Mesurez l
 
 Je vous recommande fortement de vous faire une ou deux douelles supplémentaires en cas de problème l'une d'entre elles.
 
-[![](./images/03.jpg)](/images/legacy/7470/03.jpg)
+[![Schéma de découpe des douelles dans la planche, retournée à chaque coupe](./images/03.jpg)](/images/legacy/7470/03.jpg)
 
 ## Incliner les douelles
 
@@ -118,11 +118,11 @@ Maintenant que vous avez vos formes de base, il faut incliner les côtés pour q
 -   Douelles précédemment coupées
 -   Vis
 
-[![](./images/04.jpg)](/images/legacy/7470/04.jpg)
+[![Schéma d'une douelle avant et après la coupe inclinée au banc de scie](./images/04.jpg)](/images/legacy/7470/04.jpg)
 
 Pour ce faire, vous aurez besoin d’un support qui maintiendra vos pièces ensemble sans que vous ayez à vous approcher les mains de la lame, ce qui peut être très dangereux. De plus, avec ce support, vous serez assuré que vos pièces seront toutes symétriques.
 
-[![](./images/05.jpg)](/images/legacy/7470/05.jpg)
+[![Schéma vu de dessus du support de coupe pour incliner les douelles au banc de scie](./images/05.jpg)](/images/legacy/7470/05.jpg)
 
 Une fois toutes vos pièces sciées d’un côté, il vous faut changer votre support. Vous n’avez qu’à retourner vos pièces. La face touchant à la pièce de base doit se retrouver sur le dessus. Une fois cela fait, vous pouvez scier de l’autre côté des pièces.
 
@@ -144,13 +144,13 @@ Note : les trois étapes suivantes peuvent être inversées sans problème.
 -   vis
 -   couteau à toupilleuse droit (qui fait un angle de + ou – 45°)
 
-![](./images/06.jpg)
+![Fraise de toupie à chanfrein à environ 45 degrés](./images/06.jpg)
 
 -   douelles précédemment coupées
 
 Servira à rendre l’extrémité inférieure des douelles plus mince pour un meilleur esthétisme (3). Si vous possédez une toupilleuse avec le meuble de toupilleuse, installez un guide de bois avec des pinces ou des serres, et fabriquez-vous un support comme sur l’image. Assurez-vous toutefois que les vis soient assez loin de la toupie car vous utiliserez le même support pour la prochaine étape (2), mais la coupe se fera plus loin.
 
-[![](./images/07.jpg)](/images/legacy/7470/07.jpg)
+[![Schéma du meuble de toupilleuse avec guide de refente et support de douelle](./images/07.jpg)](/images/legacy/7470/07.jpg)
 
 Le support fonctionne comme suit : on insère la douelle par le bout grand ouvert, et on la maintient en place en exerçant une pression avec nos doigts sur la douelle entre les deux morceaux de bois vissés (en noir). On passe ensuite le morceau sur la toupilleuse en s’appuyant sur le guide de renfente.
 
@@ -163,7 +163,7 @@ Le support fonctionne comme suit : on insère la douelle par le bout grand ouver
 -   douelles précédemment coupées
 -   couteau à toupilleuse
 
-![](./images/08.jpg)
+![Fraise de toupie droite](./images/08.jpg)
 
 -   le support précédent. Si vous l’avez lancé au bout de vos bras par inadvertance, reconstruisez-en un autre.
 
@@ -177,11 +177,11 @@ Pour cette étape, vous n’aurez qu’à reculer le guide de renfente et à rep
 -   un frère qui allume et éteint le moteur de la toupilleuse
 -   Toupilleuse avec couteau rond
 
-![](./images/09.jpg)
+![Fraise de toupie ronde, vue de près](./images/09.jpg)
 
 Vous pouvez maintenant lancer l’ancien support le plus loin possible par inadvertance, vous n’en aurez plus besoin. Voici le nouveau :
 
-![](./images/10.jpg)
+![Schéma du nouveau support de douelle, à grande et petite ouverture](./images/10.jpg)
 
 On insère les pièces par la grande ouverture mais la coupe s’effectue dans la petite ouverture. Vous pourrez difficilement utiliser l’ancien support, il vous faudra le modifier et les pièces deviendront instables. Même scénario, on passe les 11 pièces et on s’ennuie.
 
@@ -198,7 +198,7 @@ Utilisez la mesure du diamètre extérieur inférieur et soustrayez-y 12 mm. Cel
 
 Si vous êtes mal à l’aise avec les maths, assemblez les douelles avec un élastique pour que vous sachiez à quoi ressemblera l’extérieur. Tracez le contour extérieur et intérieur sur une feuille, puis tracez un cercle qui passe le plus exactement possible entre les deux lignes. Gardez la mesure avec le compas et retracez-la sur le bois.
 
-[![](./images/11.jpg)](/images/legacy/7470/11.jpg)
+[![Planche explicative du fond circulaire et du découpage des cerclages en arc de cercle](./images/11.jpg)](/images/legacy/7470/11.jpg)
 
 La section sur les cerclages n’a pas tellement rapport pour l’instant, vous y serez référé plus loin.
 
@@ -213,7 +213,7 @@ Vous voyez le travail progresser et vous êtes heureux. Mais arrêtez immédiate
 -   Colliers de serrage en fer (de la bonne taille)
 -   Guenille humide pour enlever les surplus de colle
 
-[![](./images/12.jpg)](/images/legacy/7470/12.jpg)
+[![Planche explicative du collage des douelles serrées par des colliers de serrage](./images/12.jpg)](/images/legacy/7470/12.jpg)
 
 Une fois vos pièces mises en place, attendez 24 heures que la colle sèche et relâchez les colliers. L’ébauche de la chope commence à se dessiner.
 
@@ -230,10 +230,10 @@ Une fois vos pièces mises en place, attendez 24 heures que la colle sèche et r
 -   Enclume (ou n’importe quel morceau de fer solide)
 -   Bois
 
-[![](./images/11.jpg)](/images/legacy/7470/11.jpg)
+[![Planche explicative du fond et des cerclages, rappelée pour la découpe de la tôle](./images/11.jpg)](/images/legacy/7470/11.jpg)
 N’hésitez pas à faire le cerclage plus long que nécessaire. Il sera plus facile de le rapetisser que de l’étirer. Une fois vos cerclages découpés dans la tôle, placez-les sur la chope et enroulez-les un peu plus haut que leur position finale, puis marquez l’emplacement où les extrémités se chevauchent.
 
-[![](./images/13.jpg)](/images/legacy/7470/13.jpg)
+[![Planche explicative de la pose et du rivetage des cerclages au marteau](./images/13.jpg)](/images/legacy/7470/13.jpg)
 
 Les cerclages sont posés, il ne reste plus que deux étapes.
 
@@ -249,7 +249,7 @@ Entièrement personnalisable, l’anse sera en quelque sorte votre signature. Il
 -   Colle à bois, vous pouvez utiliser la même que pour les douelles
 -   Crayon et papier (facultatif, ils servent à faire le "design" de l’anse)
 
-[![](./images/14.jpg)](/images/legacy/7470/14.jpg)
+[![Planche explicative du modèle d'anse et de sa fixation par clous](./images/14.jpg)](/images/legacy/7470/14.jpg)
 
 Dessinez votre modèle d’anse, puis dessinez-le sur le bois. Taillez-le ensuite. Si vous utilisez un couteau ou une scie sauteuse, faites l’anse plus épaisse pour que les vibrations ne l’endommagent pas.
 

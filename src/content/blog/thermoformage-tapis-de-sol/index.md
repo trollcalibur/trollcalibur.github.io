@@ -14,18 +14,18 @@ legacy:
 thermoformage en image :
 protection de la plaque par du papier alu (ou du papier sulfurisé) :
 
-![](./images/four.jpg)
+![Plaque du four protégée par du papier aluminium](./images/four.jpg)
 
 poser un morceau de mousse sur la plaque
-![](./images/plaquefour.jpg)
+![Morceau de tapis de sol rouge sur la plaque recouverte d'aluminium](./images/plaquefour.jpg)
 enfourner la mousse dans le four à mi-hauteur (remarquez que la plaque de mousse est arqué).
-![](./images/dansfour.jpg)
+![Mousse encore arquée enfournée à mi-hauteur](./images/dansfour.jpg)
 la mousse s'est aplanie en chauffant et commence à devenir collante sur l'alu ( c'est moins le cas sur du papier sulfurisé) : il faut vite l'enlever du four
-![](./images/ouverturefour.jpg)
+![Mousse aplanie par la chaleur, prête à sortir du four](./images/ouverturefour.jpg)
 
 appliquer immédiatement la mousse sur une forme dure : appuyer fortement et tenir 20 s.
-![](./images/formage.jpg)
+![Mousse chaude pressée sur une forme dure avec un gant de cuisine](./images/formage.jpg)
 fini.
-![](./images/mousserefroidie.jpg)
+![Pièce de mousse rouge refroidie gardant sa forme bombée](./images/mousserefroidie.jpg)
 
 la surveillance du four doit être constante, ça crame très vite : un four avec un thermostat précis est préfèrable : ne dépassez pas 110 °C !

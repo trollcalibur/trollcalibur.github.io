@@ -33,7 +33,7 @@ Ajouter les feuilles d'estragon par-dessus et bien mélanger.
 
 Laisser mariner pendant une nuit, puis filtrer plusieurs fois avant de mettre en fiole.
 
-![](./images/01.jpg)
+![Saladier de liqueur de Sangdragon en macération avec l'estragon haché](./images/01.jpg)
 
 ## Variantes
 
@@ -43,4 +43,4 @@ Si vous n’avez pas d’estragon frais, vous pouvez remplacer par 10g d’estra
 
 **A consommer avec modération, l’abus d’alcool est dangereux pour la santé.**
 
-![](./images/02.jpg)
+![Trois fioles à bouchon mécanique remplies de liqueur de Sangdragon](./images/02.jpg)

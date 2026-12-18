@@ -48,7 +48,7 @@ Faites des essais devant une glace pour trouver le compromis entre la couleur du
 Une fois fait, cousez-le à l’intérieur de votre burka avec des petits points TRÈS SERRÉS à la main.
 Si vous faites de trop gros points ou carrément à la machine, cela va se voir de l’extérieur.
 
-![](./images/Ringwraith-0002.jpg)
+![Burka en tissu noir, fentes des yeux cousues au voile](./images/Ringwraith-0002.jpg)
 
 ***\-Réalisation du « auvent »***
 
@@ -60,7 +60,7 @@ Pour cela, il faut prendre une casquette, découper le dessus de façon à avoir
 
 Mettez votre casquette à l’envers de façon à avoir le bas de la casquette au-dessus du front, et le dessus en tissu sur le front.
 
-![](./images/Ringwraith-0008a.jpg)
+![Casquette retournée sous l'auvent en plastique noir, bande Velcro sur le front](./images/Ringwraith-0008a.jpg)
 
 Prenez un morceau de plastique souple (à défaut, du carton) et faites en sorte que ce morceau aille du bord de votre casquette retournée au sommet de votre crâne.
 Il doit se rabattre sur les côtés en demi-cercle juste au-dessus de vos oreilles.
@@ -74,10 +74,10 @@ Surtout, n’utilisez pas de lacet, qui serre le crâne en plus de l’auvent (m
 Placez une large bande de « Velcro » sur le rebord tissu de la casquette qui recouvre votre front. Placez deux gros boutons pression sur chaque côté de l’auvent.
 Idem pour la « burka », mettez le scratch frontal à l’intérieur, idem pour les boutons pression.
 
-![](./images/Ringwraith-0001.jpg)
-![](./images/Ringwraith-0001d.jpg)
-![](./images/Ringwraith-0001e.jpg)
-![](./images/Ringwraith-0001a.jpg)
+![Auvent en plastique noir vu de dessus, deux pastilles Velcro rouges et un bouton pression](./images/Ringwraith-0001.jpg)
+![Auvent monté sur la casquette retournée, vue de face avec bande Velcro frontale](./images/Ringwraith-0001d.jpg)
+![Dessous de l'auvent fixé sur la casquette, Velcro cousu sur le rebord en tissu](./images/Ringwraith-0001e.jpg)
+![Côté de l'auvent avec pastille Velcro rouge et bouton pression sur la bande de casquette](./images/Ringwraith-0001a.jpg)
 
 ***\-Mise en place de la traîne sur l’auvent***
 
@@ -95,48 +95,48 @@ Perso, j’ai placé un bouton pression à l’avant au centre, et deux Velcro s
 Démonstration, pas à pas, de la mise en place de l’auvent :
 
 \-le cobaye :
-![](./images/Ringwraith-0006.jpg)
+![Personne de profil en pull noir à col roulé, avant l'essayage](./images/Ringwraith-0006.jpg)
 \-vue de profil :
-![](./images/Ringwraith-0007.jpg)
+![Auvent sur casquette retournée porté sur la tête, vue de profil droit](./images/Ringwraith-0007.jpg)
 \-vue de face :
-![](./images/Ringwraith-0008.jpg)
+![Auvent sur casquette retournée porté sur la tête, vue de face](./images/Ringwraith-0008.jpg)
 \-gros plan sur le front :
-![](./images/Ringwraith-0008aa.jpg)
+![Gros plan sur le front : bande Velcro de la casquette sous l'auvent](./images/Ringwraith-0008aa.jpg)
 \-vue profil gauche :
-![](./images/Ringwraith-0009.jpg)
+![Auvent porté sur la tête, vue de profil gauche avec bouton pression latéral](./images/Ringwraith-0009.jpg)
 \-mise en place de la « burka » :
-![](./images/Ringwraith-0010.jpg)
+![Bouton pression sur la bande de casquette, côté de l'auvent, avant la pose de la burka](./images/Ringwraith-0010.jpg)
 \-phase 2 :
-![](./images/Ringwraith-0011.jpg)
+![Burka noire accrochée au côté de l'auvent, vue de profil](./images/Ringwraith-0011.jpg)
 \-phase 3 :
-![](./images/Ringwraith-0012.jpg)
+![Burka plaquée sur le visage sous l'auvent, fentes des yeux visibles, vue de face](./images/Ringwraith-0012.jpg)
 \-phase 4, le bouton pression :
-![](./images/Ringwraith-0013.jpg)
+![Main fermant le bouton pression de la burka sur le côté de l'auvent](./images/Ringwraith-0013.jpg)
 \-le tout doit tenir tout seul, bien serrer sur le front :
-![](./images/Ringwraith-0014.jpg)
+![Burka fixée à l'auvent qui tient seule, vue de profil](./images/Ringwraith-0014.jpg)
 \-vue de face :
-![](./images/Ringwraith-0015.jpg)
+![Burka et auvent en place, vue de face, visage entièrement masqué](./images/Ringwraith-0015.jpg)
 
 ***Mise en place de la « traîne »***
 
 \-dimensions de la traîne, en mains :
-![](./images/Ringwraith-0018.jpg)
+![Personne en robe noire tenant la traîne déployée devant elle](./images/Ringwraith-0018.jpg)
 \-traîne à bout de bras :
-![](./images/Ringwraith-0019.jpg)
+![Traîne noire tenue à bout de bras au-dessus de la tête, vue de face](./images/Ringwraith-0019.jpg)
 \-traîne à bout de bras, de profil :
-![](./images/Ringwraith-0020.jpg)
+![Traîne noire tenue à bout de bras, vue de profil](./images/Ringwraith-0020.jpg)
 \-costume + auvent :
-![](./images/Ringwraith-0021.jpg)
+![Personne en robe noire portant l'auvent sur la tête, vue de face](./images/Ringwraith-0021.jpg)
 \-costume + auvent + burka :
-![](./images/Ringwraith-0022.jpg)
+![Robe noire, auvent et burka portés ensemble, visage masqué](./images/Ringwraith-0022.jpg)
 \-mise en place de la traîne par bouton pression sur l’auvent :
-![](./images/Ringwraith-0023.jpg)
+![Doigts montrant les boutons pression fixant la traîne sur l'auvent](./images/Ringwraith-0023.jpg)
 \-montage terminé, de dos :
-![](./images/Ringwraith-0024.jpg)
+![Montage terminé vu de dos, traîne drapée sur l'auvent et les épaules](./images/Ringwraith-0024.jpg)
 \-montage terminé, de profil :
-![](./images/Ringwraith-0025.jpg)
+![Montage terminé vu de profil, traîne tombant devant l'ouverture faciale](./images/Ringwraith-0025.jpg)
 \-montage terminé, vue de face :
-![](./images/Ringwraith-0027.jpg)
+![Costume de spectre terminé vu de face, capuche noire sans visage visible](./images/Ringwraith-0027.jpg)
 
 Vous aurez beau bouger la tête dans tous les sens, vous aurez toujours la même ouverture avec les mêmes plis sur le devant de votre ouverture faciale.
 

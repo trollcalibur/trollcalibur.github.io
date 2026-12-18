@@ -23,13 +23,13 @@ Nous autres amateurs, sommes limités par la place disponible, les outils et éq
 
 -   Pour que le costume soit à motre taille, il convient de mesurer un de votre bras et de réaliser une réplique grossière de ce dernier avec des tubes pvc ou des morceaux de bois. Plus rapide et plus précis, vous pouver aussi réaliser un moulage en bandes platrées de votre bras : recouvrez votre bras d'une couche de bandes plâtrées humidifiée.
 
-    ![](./images/0061001.jpg)
+    ![Bras recouvert de film transparent avant la pose des bandes plâtrées](./images/0061001.jpg)
 
-    ![](./images/0061002.jpg)
+    ![Bras et épaule recouverts de bandes plâtrées humidifiées](./images/0061002.jpg)
 
 -   Laissez durcir, coupez le plâtre pour extraire votre bras et recoller le moule avec un bout de bande plâtrée.
 
-    ![](./images/0061003.jpg)
+    ![Moule en plâtre du bras découpé puis recollé](./images/0061003.jpg)
 
 ## 2\. sculpture du bras factice
 
@@ -37,16 +37,16 @@ Nous autres amateurs, sommes limités par la place disponible, les outils et éq
 2.  sur le gabari, versez de la mousse polyuréthane. Une bombe de 500 ml suffit. Laissez gonfler et durcir 24h.
 3.  au couteau denté, au couteau électrique ou à la scie pendulaire, découpez grossièrement la forme. Affinez la forme à la lime à bois. Faites les finition au papier de verre (cale à poncer ou petite ponceuse).
 
-    ![](./images/0061004.jpg)
+    ![Bras musclé sculpté dans la mousse polyuréthane, après ponçage](./images/0061004.jpg)
 
 4.  recouvrez la mousse de film alimentaire transparent. préparez un peu de colle à papier peint et des bandes de papier journal. Encollez ces bandes une à une et recouvrir la structure de mousse en lissant bien,d'une couche de papier maché.
 
-    ![](./images/0061006.jpg)
+    ![Bras en mousse recouvert d'une couche de papier mâché](./images/0061006.jpg)
 
 5.  laissez sécher 24h
 6.  une fois que le papier maché est bien sec, coupez le en 2 avec un cuter et démoulez.
 
-    ![](./images/0061009.jpg)
+    ![Coque en papier mâché coupée en deux après démoulage](./images/0061009.jpg)
 
 ## 3\. Réalisation du patron de découpe de la mousse
 
@@ -54,35 +54,35 @@ Nous autres amateurs, sommes limités par la place disponible, les outils et éq
 2.  découpez des fentes du bord vers le centre de chaques morceaux.
 3.  appliquez chaque morceau de papier sur une surface plane : le papier s'écarte au niveau des fentes, formant une projection 2D euclidienne correspondant au volume 3D non euclidien.(advil s'il vous plait!)
 
-    ![](./images/0061011.jpg)
+    ![Morceaux du moulage en papier fendus et mis à plat pour le patron](./images/0061011.jpg)
 
 ## 4\. Découpe de la mousse
 
 1.  Appliquez le patron en papier sur une plaque de mousse souple (mousse de latex, plastazote, polyéthylène) : j'ai utilisé cette fois de la mousse de tapis de sol, non réticulé et bon marchée (2,90 euros), 1,8m\*0,5 m : 2/3 du tapis est nécessaire par bras. Pour obtenir le bras gauche je retourne le patron papier et je répète l'opération : j'obtiens comme cela la découpe de mousse symétrique à la première (bras droit).
 
-    ![](./images/0061013.jpg)
+    ![Patron en papier reporté sur le tapis de sol bleu](./images/0061013.jpg)
 
 2.  Découpez en suivant les contours. Marquez par un chiffre les bords des morceaux devant être collés ensemble.
 
-    ![](./images/0061015.jpg)
+    ![Pièces de mousse découpées et numérotées](./images/0061015.jpg)
 
 3.  Collez prioritairement les fentes à l'intérieur de chaque morceau, bord à bord, avec de la colle néoprène. Puis collez les morceaux ensemble en suivant le plan d'assemblage initial.
 
-    ![](./images/0061017.jpg)
+    ![Bras en mousse de tapis de sol assemblé à la colle néoprène](./images/0061017.jpg)
 
 ## 4\. Finition
 
 1.  pour permettre le retrait facile du costume, découpez une ligne dans le profil en mousse, à un endroit discret. Prenez une bande velcro à coudre, coupez une bande de largeur égale à l'épaisseur de la mousse et de la longueur de la ligne découpée. Collez le velco sur les 2 bords.
 
-    ![](./images/0061019.jpg)
+    ![Ouverture découpée dans la mousse, bandes de velcro collées sur les bords](./images/0061019.jpg)
 
 2.  fermez le velcros
 
-    ![](./images/0061021.jpg)
+    ![Bras en mousse refermé par le velcro, tenu à la main](./images/0061021.jpg)
 
 3.  essayage et finition
 
-    ![](./images/0061023.jpg)
+    ![Essayage du bras musclé en mousse sur une personne](./images/0061023.jpg)
 
 Essayez le bras en mousse, faites d'éventuelles retouches en coupant la mousse.
 

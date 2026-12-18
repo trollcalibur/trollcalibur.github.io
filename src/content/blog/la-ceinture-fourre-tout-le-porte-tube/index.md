@@ -19,7 +19,7 @@ Ma ceinture est composée d’une aumônière, de trois petites poches, d’une 
 
 Ce petit accessoire m’a été inspiré par "Assassin’s Creed" (Oui, je sais ! Encore un jeu vidéo ! Et alors !). Il est bien pratique pour y placer des petits parchemins ou d'innombrables messages.
 
-![](./images/01.jpg)
+![Personnage d'Assassin's Creed de dos, porte-tube entouré à la ceinture](./images/01.jpg)
 
 ## Matériel
 
@@ -38,7 +38,7 @@ Ce petit accessoire m’a été inspiré par "Assassin’s Creed" (Oui, je sais 
 
 Les étuis métalliques de cigare existent en diverses formes et couleurs. Ce ne sont pas forcément les cigares les plus chers qui sont emballés dans ces étuis en aluminium.
 
-![](./images/02.jpg)
+![Matériel numéroté : skaï, vinyle, emporte-pièce, étui à cigare, lacets, double-face, latte](./images/02.jpg)
 
 ## Réalisation
 
@@ -46,32 +46,32 @@ Commencez par découper deux rectangles de vinyle de 16 cm x 7 cm.
 
 Découpez ensuite deux rectangles de skaï de 20 cm x 11 cm. Découpez des carrés de 2 cm de côté au niveau des coins des rectangles (les parties rouges) :
 
-![](./images/03.jpg)
+![Schéma du rectangle de 16 cm sur 7 cm, carrés de 2 cm à retirer aux coins](./images/03.jpg)
 
 Recouvrez une des faces des rectangles de vinyle de tape double face et collez le skaï dessus. Rabattez les rabats du skaï et collez-les.
 
-![](./images/04.jpg)
+![Rectangle de vinyle collé sur le skaï, rabats repliés sur deux côtés](./images/04.jpg)
 
 L’un des rectangles servira de passe-ceinture, l’autre tiendra les tubes. La hauteur des passes de la ceinture correspond à la hauteur de votre ceinture plus 1 cm, la largeur correspond à l’épaisseur de la ceinture.
 
-![](./images/05.jpg)
+![Schéma du passe-ceinture, deux fentes verticales](./images/05.jpg)
 
-![](./images/06.jpg)
+![Passe-ceinture en skaï, deux fentes découpées dans la face vinyle](./images/06.jpg)
 
-![](./images/07.jpg)
+![Schéma du porte-tubes, découpe en I et six trous à l'emporte-pièce](./images/07.jpg)
 
 Coupez le "I" avec le couteau de précision et enlevez les points à l’emporte-pièce. Reproduisez ce schéma trois fois sur la pièce.
 
-![](./images/08.jpg)
+![Pièce porte-tubes avec trois découpes en I et leurs trous percés](./images/08.jpg)
 
 Placez ensuite les deux pièces l’une contre l’autre, face vinyle visible contre face vinyle visible et rivetez l’ensemble.
 
-![](./images/09.jpg)
+![Deux pièces assemblées par des rivets, face skaï visible](./images/09.jpg)
 
 Préparez les tubes : entourez-les de tape double-face et couvrez-les de skaï.
 
-![](./images/10.jpg)
+![Trois étuis à cigare en aluminium recouverts de skaï](./images/10.jpg)
 
 Écartez les pans de skaï et fixez les lacets. Placez les tubes entre les pans et passez la ceinture.
 
-![](./images/11.jpg)
+![Porte-tube terminé, trois tubes lacés sur la ceinture](./images/11.jpg)

@@ -24,14 +24,14 @@ Piquer un bas noir non filé dans l'armoire de sa copine ou par alors (solution 
 
 Procédure
 
-![](./images/01.jpg)
+![Bas noir coupé, une jambe séparée, et son emballage](./images/01.jpg)
 
 -   Couper une jambe du bas au niveau de la culotte
 -   Mettre de la colle néoprène sur tout le tour de la lame à proximité de la garde
 
-![](./images/02.jpg)
+![Lame d'épée en mousse gainée du bas noir jusqu'à la garde](./images/02.jpg)
 
-![](./images/03.jpg)
+![Découpe aux ciseaux du surplus de bas près de la garde](./images/03.jpg)
 
 -   Enfiler le bas comme une chaussette sur la lame
 -   Étirer le bien afin de voir la mousse à travers les mailles du bas

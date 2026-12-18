@@ -19,17 +19,17 @@ L'association [Wargs SR](http://www.wargs.org/) a utilisé pour la premiere fois
 
 Il existe de nombreux type d'armes à infra rouges et tous ne sont pas compatibles entre eux, il a donc fallu faire un choix... Nous avons éliminé d'emblée les modèles servant à équiper des salles de jeux laser, *Mégazone, Laserquest*, etc. Ces équipements sont conçus pour une utilisation différente et sont beaucoup trop chers. Nous avons également éliminé toutes les marques ayant fabriqué des modèles incompatibles avec quoi que ce soit d'autre. Nous avons conservé les trois grands standards des armes à infra rouges :
 
-### ![](./images/0073001.jpg)Lock-On
+### ![Pistolet infrarouge bleu de la gamme Lock-On](./images/0073001.jpg)Lock-On
 
 Ces armes sont intéressantes, car leur look est assez proche d'une arme contemporaine tout en ayant un coté futuriste. Elles présentent donc l'avantage d'être esthétiquement compatibles avec tous les contextes. Par ailleurs, elles ont été vendues en Europe et on peut donc en trouver encore pas mal, du moins en Angleterre. Par ailleurs, elles sont utilisées par l'association *Don Quichotte*, ce qui peut être pratique.
 
-### ![](./images/0073002.jpg)
+### ![Pistolet infrarouge Lazer Tag noir et bleu avec son capteur](./images/0073002.jpg)
 
 ### Lazer Tag
 
 Ces armes sont très répandues outre-atlantique, mais certains modèles ont été distribués par Hasbro en France il y a quelques années. Il existe différents modèles, dont certains ont un look assez sympa. On trouve notamment dans cette gamme des imitations d'armes Starwars... ce n'est pas rien !
 
-### ![](./images/0073003.jpg)
+### ![Pistolet infrarouge violet et noir de la gamme Laser Challenge](./images/0073003.jpg)
 
 ### Laser Challenge
 
@@ -70,7 +70,7 @@ En jeu, les personnages disposeront d'un nombre de points de vie compris entre 1
 
 C'est l'ancêtre, un modèle qui n'est plus fabriqué depuis longtemps, mais qu'on peut trouver assez facilement aux Etats-unis en passant par certains sites Internet. L'arme émet en permanence un bip assez agaçant, mais qui peut être interrompu moyennant ouverture de la bête et "tuage" du haut-parleur. Le flingue deviendra complètement muet mais ne fera plus "bip" !
 
-![](./images/0073004.jpg)
+![Laser Challenge Pistol version 1 gris avec son capteur à sangles](./images/0073004.jpg)
 
 -   Options : Aucune
 
@@ -90,7 +90,7 @@ C'est l'ancêtre, un modèle qui n'est plus fabriqué depuis longtemps, mais qu'
 
 C'est assez clairement un modèle haut de gamme. Il n'est plus fabriqué mais il reste une référence en matière de pistolets infra rouges. On peut le trouver aux Etats-unis en passant par certains sites Internet. Le modèle existe également en rouge et argent.
 
--   ![](./images/0073005.jpg)Options : Tir continu - Tir boosté - Bouclier
+-   ![Laser Challenge Pistol V2 avec ses capteurs torse et dorsal](./images/0073005.jpg)Options : Tir continu - Tir boosté - Bouclier
 
 -   Portée : 115 mètres
 
@@ -108,7 +108,7 @@ C'est assez clairement un modèle haut de gamme. Il n'est plus fabriqué mais il
 
 C'est "le" modèle haut de gamme. Il n'est plus fabriqué celui-là non plus et on peut aussi le trouver aux Etats-unis en passant par certains sites Internet.
 
--   ![](./images/0073006.jpg)Options : Vibrations + 30 paramètres différents, dont : Tir continu - Tir boosté - etc.
+-   ![Laser Challenge Pro : pistolet relié par un fil à sa veste capteur](./images/0073006.jpg)Options : Vibrations + 30 paramètres différents, dont : Tir continu - Tir boosté - etc.
 
 -   Portée : 70 mètres
 
@@ -126,7 +126,7 @@ C'est "le" modèle haut de gamme. Il n'est plus fabriqué celui-là non plus et 
 
 C'est le premier modèle compatible avec la gamme qui ne soit pas un Laser Challenge et donc pas fabriqué par la société Toymax. Il est pourtant entièrement compatible et il ne manque pas d'atouts...
 
-![](./images/0073007.jpg)
+![Trois pistolets Laser Command et leurs capteurs à sangles](./images/0073007.jpg)
 
 -   Options : Rafale
 
@@ -150,7 +150,7 @@ Ces modèles ne sont pas pourvus de capteurs. Ils doivent donc être utilisés c
 
 Le grand frère du V1 Pistol. Lui aussi n'est plus fabriqué depuis longtemps mais peut se trouver aux Etats-Unis. Comme son petit frère, il émet des bips assez pénibles.
 
--   ![](./images/0073008.jpg)Options : Rafale
+-   ![Fusil infrarouge Laser Challenge Rifle version 1](./images/0073008.jpg)Options : Rafale
 
 -   Portée : 65 mètres
 
@@ -168,7 +168,7 @@ Le grand frère du V1 Pistol. Lui aussi n'est plus fabriqué depuis longtemps ma
 
 Le grand frère du V1 Pistol. Lui aussi n'est plus fabriqué depuis longtemps mais peut se trouver aux Etats-Unis. Comme son petit frère, il émet des bips assez pénibles.
 
--   ![](./images/0073009.jpg)Options : C'est un monstre, énorme, encombrant, lourd, mais ses caractéristiques parlent d'elles-même.
+-   ![Fusil infrarouge Laser Challenge Firestorm noir et rouge](./images/0073009.jpg)Options : C'est un monstre, énorme, encombrant, lourd, mais ses caractéristiques parlent d'elles-même.
 
 -   Portée : **350 mètres !**
 
@@ -186,7 +186,7 @@ Le grand frère du V1 Pistol. Lui aussi n'est plus fabriqué depuis longtemps ma
 
 Il est de toute évidence de la même veine que le Firestorm. Lui aussi fait un peu peur, mais quel bonheur...
 
--   ![](./images/0073010.jpg)Options : Tir boosté, Viseur, Cône
+-   ![Fusil à cône Laser Challenge Ultrawide](./images/0073010.jpg)Options : Tir boosté, Viseur, Cône
 
 -   Portée : 115 mètres. Le cône couvre une zone de 15 mètres.
 
@@ -208,7 +208,7 @@ Certains peuvent même être trouvés en France, et dans ce cas le prix est carr
 
 Un modèle bas de gamme, vraiment pas cher mais malheureusement inutilisable. On l'a trouvé en France, chez Auchan, en boite de deux (15 Euros la boite).
 
--   ![](./images/0073011.jpg)Options : Aucune
+-   ![Laser Challenge 150 : pistolet relié par un fil à son capteur torse](./images/0073011.jpg)Options : Aucune
 
 -   Portée : 50 mètres
 
@@ -226,7 +226,7 @@ Un modèle bas de gamme, vraiment pas cher mais malheureusement inutilisable. On
 
 Un modèle entrée de gamme, peu cher et plein de ressource. Il a le même chassis que le V2 mais pas les mêmes caractéristiques. On le trouvait en France, chez Toys 'r us, en boite de deux (25 Euros la boite) jusqu'en juin 2004. Chaque boite contient un modèle bleu et un modèle rouge.
 
-##### ![](./images/0073012.jpg)
+##### ![Laser Challenge Team Force 250 bleu et argent relié à son capteur par un fil](./images/0073012.jpg)
 
 -   Options : Bouclier
 
@@ -246,7 +246,7 @@ Un modèle entrée de gamme, peu cher et plein de ressource. Il a le même chass
 
 Un modèle de très bonne qualité. On le trouvait en France, chez Carrefour, en boite de deux (à 40 Euros la boite) autour de Noël 2002. Chaque boite contient un modèle bleu et un modèle rouge.
 
-![](./images/0073013.jpg)
+![Laser Challenge Radar Extreme en forme de perceuse, avec son capteur torse](./images/0073013.jpg)
 
 -   Options : Tir continu, Tir boosté, Bouclier.
 
@@ -265,7 +265,7 @@ Un modèle de très bonne qualité. On le trouvait en France, chez Carrefour, en
 #### Laser Challenge Team Force 2000
 
 Un modèle bas de gamme. On le trouve aux Etats-Unis pour $20 la boite de deux.
-![](./images/0073014.jpg)
+![Pistolet Laser Challenge Team Force 2000 gris et jaune avec son capteur](./images/0073014.jpg)
 
 -   Options : Aucune
 
@@ -285,7 +285,7 @@ Un modèle bas de gamme. On le trouve aux Etats-Unis pour $20 la boite de deux.
 
 Un modèle de très bonne qualité là aussi. On le trouve aux Etats-Unis pour $30 la boite de deux.
 
-![](./images/0073015.jpg)
+![Laser Challenge Gotcha Extreme noir, bleu et rouge relié à son capteur](./images/0073015.jpg)
 
 -   Options : Tir continu , Tir boosté, Bouclier.
 
@@ -305,7 +305,7 @@ Un modèle de très bonne qualité là aussi. On le trouve aux Etats-Unis pour $
 
 Un modèle fabriqué par la société Intoys aux alentours de Noël 2004. La boite du jeu contient un "colt" infrarouge et une fausse bûche sur laquelle on pose de fausses bouteilles et boites de conserve. La fausse bûche est en fait un quadruple récepteur qui fait sauter les bouteilles et boites quand un tir est réussi. Drôle.
 
-![](./images/0073016.jpg)
+![Colt infrarouge Lucky Luke à canon orange](./images/0073016.jpg)
 
 -   Options : Aucune
 

@@ -27,23 +27,23 @@ legacy:
 
 L’exemple dont je vais me servir pour ce tutoriel est un petit fourreau pour une dague d’environ 30 cm. Mais la technique est applicable pour des fourreaux de toutes tailles. Tout d’abord, à l’aide d'un marqueur, dessinez le gabarit de votre lame sur le tube PVC (dessinez-le légèrement plus large). Répétez cette opération deux fois.
 
-[![](./images/faire-un-fourreau-droit_page9_image1.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image1.jpg)
+[![Dague posée contre le tube PVC pour en relever le gabarit](./images/faire-un-fourreau-droit_page9_image1.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image1.jpg)
 
-[![](./images/faire-un-fourreau-droit_page9_image3.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image3.jpg)
+[![Gabarit de la lame tracé au marqueur sur le tube PVC](./images/faire-un-fourreau-droit_page9_image3.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image3.jpg)
 
 Découpez ensuite les deux gabarits à l’aide d’une scie sauteuse. Vous devriez obtenir ceci :
 
-[![](./images/faire-un-fourreau-droit_page9_image2.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image2.jpg)
+[![Pièce de PVC incurvée découpée à la scie sauteuse, tenue à la main](./images/faire-un-fourreau-droit_page9_image2.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image2.jpg)
 
 Limez les bords des deux pièces obtenues afin d’enlever tous les petits copeaux, et d’atténuer l’angle des bords.
 
 Ensuite, placez l’une des pièces par-dessus votre lame. Tracez un trait perpendiculaire à la lame sur la pièce quelques cm au-dessus de la pointe. Cette partie devra être découpée pour obtenir ceci :
 
-[![](./images/faire-un-fourreau-droit_page9_image4.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image4.jpg)
+[![Pièce de PVC posée sur la dague, recoupée quelques centimètres au-dessus de la pointe](./images/faire-un-fourreau-droit_page9_image4.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image4.jpg)
 
 Vous devriez obtenir les pièces suivantes :
 
-[![](./images/faire-un-fourreau-droit_page9_image5.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image5.jpg)
+[![Deux petites pièces de PVC recoupées, gardées pour servir d'attaches](./images/faire-un-fourreau-droit_page9_image5.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image5.jpg)
 
 Gardez-les, elles serviront à fixer les deux pièces précédentes ensemble. Normalement, les pièces que vous avez découpées à partir des deux premières sont assez larges pour être coupées en deux. Ainsi, vous devriez obtenir quatre pièces identiques à la photo ci-dessus.
 
@@ -51,11 +51,11 @@ Gardez-les, elles serviront à fixer les deux pièces précédentes ensemble. No
 
 Une fois la forme donnée aux deux pièces, il va falloir former les quatre pièces laissées de côté un peu plus tôt. Toujours à l’aide du décapeur, chauffez les pièces une à une. Pour les former correctement, une fois la pièce correctement chauffée, placez-la de façon à ce qu’elle s’adapte bien à la tenue des deux parties principales. Pour être un peu plus clair, voilà à quoi servent ces pièces :
 
-[![](./images/faire-un-fourreau-droit_page9_image6.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image6.jpg)
+[![Fourreau en PVC tenu à la main, les deux moitiés maintenues par les attaches collées](./images/faire-un-fourreau-droit_page9_image6.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image6.jpg)
 
 Ainsi, formez les quatre pièces pour avoir une tenue correcte. Sur ce fourreau, étant destiné à être attaché à la cuisse, j’ai passé une ceinture directement sur le PVC :
 
-[![](./images/faire-un-fourreau-droit_page9_image7.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image7.jpg)
+[![Fente découpée dans le PVC, avec la ceinture passée au travers](./images/faire-un-fourreau-droit_page9_image7.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image7.jpg)
 
 Si jamais vous souhaitez utiliser le même principe, c’est simple : faites une marque pour déterminer où va passer votre ceinture. À l’aide d’une perceuse, faites un trou assez grand pour permettre à la lame de la scie sauteuse de passer, puis faites des fentes assez larges pour permettre à la ceinture de passer. Cependant, si vous souhaitez faire un fourreau "normal" destiné à être accroché à la ceinture, cette étape n’est pas nécessaire.
 
@@ -63,9 +63,9 @@ Une fois toutes vos pièces formées correctement, on passe à l’assemblage : 
 
 Laissez refroidir. Pendant ce temps, il vous faut coudre un "rouleau" de tissu qui va servir à protéger la lame à l’intérieur du fourreau. Utilisez un tissu qui permet à votre lame de glisser facilement dessus. Pour la longueur du tube : prenez la longueur de votre fourreau, plus quelques centimètres. En effet, on va retrousser le tube sur l’extérieur du fourreau un peu comme une "chaussette". Si vous avez correctement réalisé cette partie, vous devriez obtenir ceci :
 
-[![](./images/faire-un-fourreau-droit_page9_image9.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image9.jpg)
+[![Fourreau en PVC avec le tube de tissu retroussé sur les deux extrémités](./images/faire-un-fourreau-droit_page9_image9.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image9.jpg)
 
-[![](./images/faire-un-fourreau-droit_page9_image8.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image8.jpg)
+[![Ouverture du fourreau garnie du tissu intérieur retroussé sur l'extérieur](./images/faire-un-fourreau-droit_page9_image8.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image8.jpg)
 
 Pour fixer le tube, utilisez votre pistolet à colle, et collez le tube au niveau du retroussement, et ce, des deux côtés. Laissez refroidir. Une fois l’ensemble bien sec, le tube ne devrait plus bouger. Tout au long de la construction du fourreau, vérifiez que votre lame passe correctement dedans, sinon vous devrez recommencer.
 
@@ -73,13 +73,13 @@ Pour fixer le tube, utilisez votre pistolet à colle, et collez le tube au nivea
 
 Exemples de décoration :
 
-[![](./images/faire-un-fourreau-droit_page9_image10.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image10.jpg)
+[![Fourreau de dague décoré de simili-cuir noir et de sangles, dague rangée dedans](./images/faire-un-fourreau-droit_page9_image10.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image10.jpg)
 
-[![](./images/faire-un-fourreau-droit_page9_image11.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image11.jpg)
+[![Même fourreau de dague décoré, vu sous un autre angle avec sa sangle de cuisse](./images/faire-un-fourreau-droit_page9_image11.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image11.jpg)
 
-![](./images/faire-un-fourreau-droit_page9_image12.jpg)
+![Fourreau d'épée gainé de simili-cuir noir avec pointe cousue, épée rangée dedans](./images/faire-un-fourreau-droit_page9_image12.jpg)
 
-[![](./images/faire-un-fourreau-droit_page9_image13.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image13.jpg)
+[![Fourreau d'épée terminé, avec ses deux sangles d'attache](./images/faire-un-fourreau-droit_page9_image13.jpg)](/images/legacy/7484/faire-un-fourreau-droit_page9_image13.jpg)
 
 Pour les sangles d’attache, utilisez des ceintures ou des sangles résistantes, faites des tests avant de les couper à la bonne taille.
 

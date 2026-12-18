@@ -33,25 +33,25 @@ Prenez votre bassine et tapissez-en le fond de tissu, cela servira à caler votr
 
 Attention, le moule sera fait en trois parties (gauche, droite et face) chaque partie ne comprenant que des parties convexes (ce qui ne gênera pas le démoulage). De plus pensez à boucher les orifices ouverts, tels les yeux et le nez avec de la terre, et savonnez abondamment votre original, pour que le plâtre ne se soude pas à votre crâne.
 
-![](./images/01.gif)
+![Crâne en plastique calé sur du tissu dans la bassine, avant moulage](./images/01.gif)
 
 Déposez le crâne dans votre bassine. Mettez ensuite de la terre tout autour de la partie que vous souhaitez mouler, de manière à ce que le plâtre que vous coulerez soit pris entre la terre et le crâne d’origine. Il est de bon ton d’essayer de donner à votre moule un aspect extérieur carré, ce qui facilitera ensuite votre travail autour de cette pièce. Il pourra alors reposer tranquillement sur une table.
 
 Pensez aussi à bien malaxer votre plâtre, pour qu’il soit le plus uniforme possible. Et une fois coulé, secouez légèrement la bassine afin que les bulles remontent à la surface et ne fragilisent pas le moule !
 
-![](./images/02.gif)
+![Coffrage carré en terre autour de la face du crâne pour couler le plâtre](./images/02.gif)
 
 3 heures plus tard votre moule est prêt, enlevez la terre et recommencez pour les deux autres parties.
 
 Entre chaque partie du moule, vous pouvez aménager des encoches qui vous permettront de les aligner plus facilement dans les étapes suivantes, et leur permettront de rester unies lors du remplissage.
 
-![](./images/03.gif) ![](./images/04.gif)
+![Parties du moule en plâtre assemblées à la main autour du crâne](./images/03.gif) ![Partie de moule en plâtre démoulée, avec ses encoches d'alignement](./images/04.gif)
 
 ## Maintenant vous avez votre moule, comment l’utiliser ?
 
 Savonnez abondamment l’intérieur du moule, puis refermez-le et scellez-le avec du fil de fer. Une fois tout ceci fait, à l’intérieur du moule pensez impérativement à boucher les joints avec un peu de terre.
 
-![](./images/05.gif) ![](./images/06.gif)
+![Intérieur des trois parties du moule savonné avant fermeture](./images/05.gif) ![Joints du moule bouchés à la terre de l'intérieur](./images/06.gif)
 
 Désormais vous avez deux possibilités :
 
@@ -61,11 +61,11 @@ Désormais vous avez deux possibilités :
 
 Attention : au démoulage les 3 parties peuvent parfois légèrement accrocher. Utilisez un petit tournevis plat pour faire levier, ou tapotez fermement mais doucement votre moule sur une table pour libérer le crâne plus facilement !
 
-![](./images/07.gif)
+![Crâne en plâtre démoulé à côté des parties du moule ouvert](./images/07.gif)
 
 Il ne vous reste plus qu’à percer les yeux et le nez avec une perceuse et une mèche à bois
 
-![](./images/08.gif)
+![Perçage des orbites du crâne en plâtre à la perceuse à colonne](./images/08.gif)
 
 Vous avez obtenu votre premier crâne. Bravo !
 
@@ -75,4 +75,4 @@ Il ne vous reste plus qu'à nettoyer ces crânes, puis les vieillir un peu ; ce 
 
 À vous de jouer ...
 
-![](./images/09.gif)
+![Rangées de crânes en plâtre terminés, orbites et nez percés](./images/09.gif)

@@ -33,13 +33,13 @@ Le plus simple, si vous n'avez jamais patronné, c'est de vous référer aux aut
 
 Prenez un vêtement dans lequel vous êtes à l'aise, et que vous pouvez enfiler sans devoir jouer sur l'élasticité du tissu ! De préférence, une chemise ou équivalent.
 
-![](./images/01.jpg)
+![Tee-shirt sans manches servant de modèle pour le patron](./images/01.jpg)
 
 Posez votre vêtement à plat sur le papier, et décalquez soigneusement les différentes pièces qui le composent en laissant une marge de retrait d'un cm ou deux en fonction de votre habileté à la couture. Attention, si vous voulez faire des manches, mieux vaut les faire carrément indépendantes et les lacer par la suite grâce à un système d'œillets. Mais uniquement sur l'épaule, question de mobilité !
 
 Vérifiez que vos pièces sont symétriques (en les pliant en deux) puis découpez avec soin !
 
-![](./images/02.jpg)
+![Patron du devant et du dos découpé dans du papier](./images/02.jpg)
 
 Attention, pour des questions de praticité, ne faites pas un amigaut (une fente sur un col rond) mais bien une ouverture sur toute la longueur de la face avant, sinon, vous allez avoir du mal à l'enfiler et encore plus de mal à le retirer... Ce qui peut s'avérer trèèèès stressant !
 
@@ -53,7 +53,7 @@ Une fois votre patron papier épinglé sur les deux épaisseurs de tissu, tracez
 
 Vous devriez arriver à ça :
 
-![](./images/03.jpg)
+![Pièces de devant et de dos découpées dans la toile](./images/03.jpg)
 
 ## L'assemblage
 
@@ -63,27 +63,27 @@ Commencez par poser une paire de pièces de face avant à plat devant vous. Épi
 
 Une fois ceci fait, retournez votre pièce de façon à ce que les deux coutures que vous venez de faire soient à l'intérieur. Vous allez maintenant épingler puis piquer la ligne de couture parallèle au côté opposé à la fermeture éclair située sous l'aisselle. Pensez, sur ces deux lignes verticales, à ne pas piquer jusqu'au bout ; gardez 2 cm pour pouvoir refermer le gambison une fois rembourré. Si vous avez suivi les instructions, vous obtiendrez ça :
 
-![](./images/04.jpg)
+![Les deux faces avant cousues, l'une à l'endroit, l'autre à l'envers](./images/04.jpg)
 
 À gauche, une pièce "à l'endroit" à droite "à l'envers".
 
 Maintenant, mettez vos deux faces avant à l'endroit (donc, couture sous l'aisselle à l'extérieur) et épinglez-les à une pièce de dos en faisant correspondre les bords, l'encolure et les manches !
 
-![](./images/05.jpg)
+![Faces avant épinglées sur une pièce de dos](./images/05.jpg)
 
 Par-dessus ce montage, posez une nouvelle pièce de dos et épinglez les quatre épaisseurs de tissu ensemble. Vous avez maintenant vos deux "faces avant" à l'intérieur de votre sandwich de faces arrières. Vous allez pouvoir piquer avec précaution les deux côtés, les deux épaules et les manches.
 
 Faites attention, au niveau des manches (ou plutôt des trous pour les bras), il faut jouer sur le tissu pour ne coudre **que** et **uniquement** les pièces de dos. Il ne faut surtout pas prendre les faces dans la couture ! Épargnez aussi le col. Pensez à ne pas descendre jusqu'en bas des coutures des côtés (gardez toujours une marge de 2 cm).
 
-![](./images/06.JPG)
+![Sandwich de tissu cousu aux côtés et aux épaules, avant retournement](./images/06.JPG)
 
 Et là, c'est magique ! Retournez votre tissu (en gros, remettez vos face avant en dehors du dos) :
 
-![](./images/07.JPG)
+![Main retournant le tissu pour sortir les faces avant](./images/07.JPG)
 
 Et tadaaaaa !!! Vous avez une jolie veste avec des côtés bien propres.
 
-![](./images/08.jpg)
+![Veste retournée, côtés propres sans couture apparente](./images/08.jpg)
 
 Assemblez un col droit si vous en sentez le besoin, ou mettez un peu de biais pour fermer la pièce proprement au col. J'ai personnellement opté pour un col mao matelassé. D'ailleurs, on va pouvoir matelasser tout ça !
 
@@ -91,23 +91,23 @@ Assemblez un col droit si vous en sentez le besoin, ou mettez un peu de biais po
 
 Là c'est tout simple ! Commencez par repasser votre veste et par la poser à plat sur un support.
 
-![](./images/09.jpg)
+![Veste repassée avant le traçage du matelassage](./images/09.jpg)
 
 Vous allez tracer des lignes parallèles verticales sur votre veste, le but étant de faire ça de façon harmonieuse. Ici, 5 cm d'écart entre chaque trait, vu que mon rembourrage se présente en bande verticale de 10 cm de large.
 
-![](./images/10.jpg)
+![Lignes verticales parallèles tracées sur la veste](./images/10.jpg)
 
 Une fois votre tracé effectué, vous allez piquer le long des lignes (laissez 2 cm de marge en bas, bla-bla-bla).
 
-![](./images/11.JPG)
+![Lignes de matelassage piquées sur la veste](./images/11.JPG)
 
 Maintenant, on rembourre ! L'efficacité de votre gambison va dépendre du type de matériau utilisé et de la densité du rembourrage. Le mien me permet de porter une maille confortablement et doit sans doute avoir la résistance mécanique nécessaire pour un coup d'épée en acier occasionnel. Si vous voulez faire un vrai gambison, voyez les détails à la fin de l'article.
 
-![](./images/12.JPG)
+![Bande de laine de chanvre à glisser dans les canaux matelassés](./images/12.JPG)
 
 Une fois la bourre placée, vous obtiendrez à peu près ceci :
 
-![](./images/13.jpg)
+![Gambison rembourré avec son col mao, sans fermeture](./images/13.jpg)
 
 ## Les finitions
 
@@ -117,25 +117,25 @@ Maintenant, il faut trouver une manière de fermer cette veste. Les options ne m
 
 J'ai opté pour les boucles :
 
-![](./images/14.jpg)
+![Cinq boucles métalliques disposées le long de l'ouverture du gambison](./images/14.jpg)
 
 Cinq points d'attaches, c'est un minimum pour que votre veste ne s'ouvre pas au moindre mouvement. Pour fixer mes boucles, j'ai utilisé du cuir souple (un vieux sac qui passait par là ne s'en remettra jamais). Je dessine mes deux pièces sur du papier et je décalque sur cuir ; pour la forme de boucle, référez-vous à [l'article des demi grèves en cuir bouilli](/blog/demi-greves-en-cuir-bouilli/), c'est exactement la même chose.
 
 Assemblez ensuite sur la veste au fil de lin poissé à intervalles réguliers. Pré-percez le cuir avec une alêne, le rembourrage et le tissu ne devraient pas poser de problème aux aiguilles à cuir.
 
-![](./images/15.jpg)
+![Gabarits en papier et pattes de cuir découpées pour les boucles](./images/15.jpg)
 
 Et voilà votre gambison !
 
-![](./images/16.jpg)
+![Gambison court terminé, fermé par cinq boucles sur pattes de cuir](./images/16.jpg)
 
 Et comme vous le constatez...
 
-![](./images/17.jpg)
+![Personne portant le gambison court, vue de face](./images/17.jpg)
 
 C'est assez seyant !
 
-![](./images/18.JPG)
+![Personne portant le gambison court, vue de dos](./images/18.JPG)
 
 ## Addendum
 

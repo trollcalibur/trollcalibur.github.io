@@ -19,7 +19,7 @@ Voici une fiche technique pour la réalisation de deux baguettes de sorciers de 
 -   peinture acrylique (ici couleur "terre de sienne brûlée")
 -   vernis (pas indispensable)
 
-![](./images/01.jpg)
+![Matériel : pâtes polymères, fil de fer, pince coupante, couteau et vernis](./images/01.jpg)
 
 ## Réalisation
 
@@ -31,22 +31,22 @@ Première étape, couper une section de fil de fer de la longueur souhaitée, la
 -   Pour la première baguette, les deux tiers du fil de fer sont recouvert d'une faible épaisseur travaillée pour donner l'impression qu'il s'agit d'une branche à peine travaillée, conservant encore les traces de naissances de plus petites branches, le dernier tiers est nettement plus épais pour une bonne prise en main.
 -   Pour la seconde, c'est encore plus simple, la pâte est plus régulière, épaisse au niveau de la prise en main et va en décroissant jusqu'à la pointe.
 
-![](./images/02.jpg)
+![Première baguette : fil de fer recouvert de pâte, poignée plus épaisse](./images/02.jpg)
 
-![](./images/03.jpg)
+![Seconde baguette, plus régulière, s'affinant jusqu'à la pointe](./images/03.jpg)
 
 A la pointe d'un couteau ou outil équivalent, tracer des lignes afin d'imiter le veinage du bois, ajouter éventuellement de petits défauts irréguliers.
 
-![](./images/04.jpg)
+![Gros plan sur les lignes tracées imitant le veinage du bois](./images/04.jpg)
 
-![](./images/05.jpg)
+![Première baguette veinée avec naissances de branches, couteau à côté](./images/05.jpg)
 
 Cuire le tout selon les indications du fabriquant dans un four ménager, simplement posé sur un plat adapté ou du papier alu.
 
 Laisser refroidir, améliorer la couleur en patinant avec l'acrylique, éventuellement vernir pour un résultat plus brillant.
 
-![](./images/06.jpg)
+![Poignée patinée à l'acrylique terre de sienne brûlée, tube à côté](./images/06.jpg)
 
 Le résultat: solide tout en restant souple, à transporter tout de même avec précaution.
 
-![](./images/07.jpg)
+![Les deux baguettes terminées](./images/07.jpg)

@@ -10,11 +10,11 @@ legacy:
   title: "[FT] Les jolies lances à Sheppy"
 vignette: "./images/0078001.jpg"
 ---
-![](./images/0078001.jpg)
+![Deux joueurs en tunique violette tenant les lances à fer blanc](./images/0078001.jpg)
 
 **Recette pour 6 jolies lances**
 
-![](./images/0078002.jpg)
+![Matériaux des lances : tubes PVC, bambous et rouleaux de tapis de sol bleus](./images/0078002.jpg)
 
 ## Ingrédients
 
@@ -34,11 +34,11 @@ vignette: "./images/0078001.jpg"
 -   Ponceuse à bande
 -   Règle/Règlet
 
-![](./images/0078003.jpg)
+![Patron papier symétrique du fer de lance](./images/0078003.jpg)
 
 Tout d'abord, faites une demi-forme de fer de lance sur le papier plié en deux (symétrie). Reportez ensuite symétriquement sur l'autre face du papier. Fabriquez le patron en carton à partir du patron papier. Il faut avoir un fer de grande taille pour garantir une bonne sécurité.
 
-![](./images/0078004.jpg) ![](./images/0078005.jpg) ![](./images/0078006.jpg) ![](./images/0078007.jpg)
+![Patron du fer de lance découpé dans du carton](./images/0078004.jpg) ![Tranche de tapis de sol entaillée pour glisser le tube PVC](./images/0078005.jpg) ![Tranches de tapis de sol encollées l'une sur l'autre](./images/0078006.jpg) ![Personne masquée encollant les tranches de tapis de sol à la néoprène](./images/0078007.jpg)
 
 Découpez des tranches de tapis de sol de la taille de votre patron, faites un trou d'une bonne dizaine de centimètres dans les trois tranches du milieu pour pouvoir glisser le PVC.
 
@@ -56,7 +56,7 @@ Enchâssez les tranches de mousse au manche et faites-les tenir grâce à de la 
 
 Farcissez le trou de mastic et mettez un capuchon en tapis de sol pour boucher le trou. Il ne vous reste plus qu'à découper vos fers de lance grâce au patron, puis à travailler un effet bois sur vos manches.
 
-![](./images/0078009.jpg) ![](./images/0078010.jpg)
+![Embouts de chaise de 20 mm dans leur emballage](./images/0078009.jpg) ![Patron en carton du fer reporté sur le bloc de tapis de sol](./images/0078010.jpg)
 
 Peignez (à la bombe) et vernissez (toujours à la bombe).
 
@@ -66,8 +66,8 @@ J'ai rajouté un disque de caoutchouc (merci les vieilles pompes à Jxc) tout au
 
 Nouez un joli ruban et partez en guerre !
 
-![](./images/0078011.jpg)
+![Groupe de joueurs en tenue rose, armés des lances terminées](./images/0078011.jpg)
 
 ## Un schéma récapitulatif
 
-![](./images/0078012.jpg)
+![Schéma récapitulatif : bambou, mastic et capuchon, mousse, cordelette](./images/0078012.jpg)

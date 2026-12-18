@@ -36,17 +36,17 @@ Cet article détaille la création d'une épaulette d'ondin que j'ai réalisé c
 
 Commencer par créer l'épaulette en mousse. J'utilise une mousse de 2-3 mm, à cellules fermées, qui s'achète au rayon "travaux manuel" des magasins de bricolage. J'ai utilisé des cure-dents et des pics à brochette  en bois pour créer une structure rappelant les nageoires d'un poisson sur le haut de l'épaulette.
 
-![](./images/03.jpg)
+![Structure de l'épaulette en mousse noire, nageoire tendue sur des pics à brochette](./images/03.jpg)
 
 Pour ceux qui auraient de la peine à créer la structure de base, mon patron ressemblait grosso-modo à ça, coupé deux fois:
 
-![](./images/02.jpg)
+![Patron de la pièce de base en forme de fuseau](./images/02.jpg)
 
 ### Seconde partie - le worbla
 
 Une fois la structure de base crée, découper des pièces de worbla un peu plus larges que votre patron (ou beaucoup plus large, si vous avez un doute). Il vous faut deux fois plus de pièces de worbla que de pièces de mousse, car vous allez prendre la mousse en "sandwich" entre deux pièces de worbla:
 
-![](./images/04.jpg)
+![Schéma en coupe de la mousse prise en sandwich entre deux pièces de worbla](./images/04.jpg)
 
 Quelques bases concernant le travail du Worbla:
 
@@ -57,15 +57,15 @@ Quelques bases concernant le travail du Worbla:
 
 Donc, chauffez une pièce de worbla, puis venez épouser la forme de votre épaulette en essayant de piéger le moins d'air possible entre la mousse et le worbla (pour éviter les bulles et les rides). Une fois que votre pièces est prise en sandwich, utilisez une spatule pour rejoindre les deux pièces ensemble. Chaud, le worbla colle très bien à lui-même, donc pas besoin de rajouter de colle.
 
-![](./images/05.jpg)
+![Schéma en coupe des deux pièces de worbla refermées sur la mousse](./images/05.jpg)
 
 Découpez ce qui dépasse "en trop", en laissant tout de même un peu de matière sur les bords. Puis chauffez les bords et utilisez une spatule pour les lisser proprement:
 
-![](./images/06.jpg)
+![Schéma en coupe des bords de worbla recoupés et lissés autour de la mousse](./images/06.jpg)
 
 En pratique, ça donne des bords qui ressemblent à ça. Il y a probablement moyen de faire plus propre, si vous avez une autre technique hésitez pas à partager:
 
-![](./images/07.jpg)
+![Gros plan sur un bord de worbla lissé à la spatule](./images/07.jpg)
 
 Une fois ceci fait, lissez le worbla proprement contre la mousse à l'aide d'une spatule, en le re-chauffant localement si nécessaire. Si vous avez des bulles, percez les délicatement à l'air d'une aiguille pour aider l'air à en sortir, puis refermez le trou en chauffant et lissant le worbla.
 
@@ -75,13 +75,13 @@ J'ai commencé par créer quelques coquillages en utilisant des chutes de worbla
 
 J'ai ensuite recouvert le tout d'élytres, cette fois en utilisant de la colle au pistolet... beaucoup de colle au pistolet.
 
-![](./images/08.jpg)
+![Élytres vertes collées en rangées sur l'épaulette, coquillage en worbla sur le côté](./images/08.jpg)
 
 J'ai trié toutes mes élytres avant de commencé, afin d'utiliser toutes les "gauche" d'un côté et toutes les "droites" de l'autre. Elles ne sont pas symétriques, et les utiliser sans les trier donnerait un rendu beaucoup moins joli. J'ai aussi trié les "très petites" et les "très grandes" de côté afin de combler les trous le cas échéant.
 
 En cours de route, j'ai réalisé que je n'aurais pas assez d'élytres, pour terminer mon épaulette:
 
-![](./images/09.jpg)
+![Épaulette couverte d'élytres, le haut restant nu faute d'élytres](./images/09.jpg)
 
 Pas le temps d'en commander d'autres, il a donc fallu ruser et fabriquer de quoi "habiller" le haut de l'épaulette.
 
@@ -89,11 +89,11 @@ Pas le temps d'en commander d'autres, il a donc fallu ruser et fabriquer de quoi
 
 Vous vous souvenez lorsque je vous ai dit de ne jamais jeter de worbla? J'ai ressorti mes vieilles chutes, les ai chauffées et modelées, et j'ai fabriqué un poulpe:
 
-![](./images/10.jpg)
+![Poulpe modelé dans des chutes de worbla sur du papier de cuisson](./images/10.jpg)
 
 Une fois froid et solide, j'ai re-chauffé les tentacules les unes après les autres pour venir épouser la forme de l'épaulette. Comme pour les coquillages, pas besoin de colle: le worbla chaud colle à lui-même.
 
-![](./images/11.jpg)
+![Poulpe en worbla dont les tentacules épousent le haut de l'épaulette](./images/11.jpg)
 
 Sur l'image ci-dessus, on peu voir que j'ai rajouté des détails au poulpe. La couche un peu transparente sur le dessus et du Deco Art que j'ai utilisé pour renforcer le côté organique; ça se présente sous la forme de petites billes à chauffer, et se travaille à une chaleur moins importante (60-80°C).
 
@@ -101,7 +101,7 @@ Sur l'image ci-dessus, on peu voir que j'ai rajouté des détails au poulpe. La 
 
 Pour fixer mon épaulette, j'ai attaché des boucles en "D" à une bande de Kobracast (plus solide que le worbla, car renforcé d'une trame de fils), que j'ai ensuite attachée à l'épaulette en la chauffant et recouvert d'une couche de worbla:
 
-![](./images/14.jpg)
+![Boucle en D fixée sous l'épaulette par une bande recouverte de worbla](./images/14.jpg)
 
 ### Etape fantôme - la sous-couche
 
@@ -116,7 +116,7 @@ Je préfère généralement la seconde option, car ça va beaucoup plus vite. Ma
 
 Commencer par une couche de noir sur l'ensemble de la pièce (sauf les élytres).
 
-![](./images/12.jpg)
+![Épaulette après la couche de peinture noire, élytres laissées vertes](./images/12.jpg)
 
 Une fois que c'est sec, on peut démarrer la peinture à proprement parler. Laissez parler votre imagination, mais moi j'ai fait comme ça:
 
@@ -126,7 +126,7 @@ Une fois que c'est sec, on peut démarrer la peinture à proprement parler. Lais
 -   Une couche de rouge foncé sur le poulpe, suivi d'une couche de "cuivre" déposée légèrement avec une éponge en mousse.
 -   Du blanc sur les yeux et les coquillages, puis un frottage à sec des coquillages avec du brun.
 
-![](./images/13.jpg)
+![Épaulette peinte : poulpe rouge cuivré, nageoire bleue, bordure dorée](./images/13.jpg)
 
 Une fois la peinture sèche, recouvrez la d'une couche de vernis pour la protéger. J'utilise généralement un vernis transparent satiné, mais mat ou brillant peut aussi faire l'affaire suivant le rendu souhaité.
 
@@ -134,6 +134,6 @@ Une fois la peinture sèche, recouvrez la d'une couche de vernis pour la protég
 
 J'ai simplement utilisé un peu de cuir léger, quelques rivets et une boucle pour faire une sangle qui viens se placer sous le bras opposé. Rien de bien sorcier, j'aurais préféré travailler avec un cuir plus épais mais j'étais pressé donc j'ai pris ce que j'avais en stock...
 
-![](./images/15.jpg)
+![Épaulette terminée sur un mannequin, sangle de cuir passant sous le bras opposé](./images/15.jpg)
 
-![](./images/16.jpg)
+![Épaulette terminée vue de côté sur le mannequin, poulpe et coquillage](./images/16.jpg)

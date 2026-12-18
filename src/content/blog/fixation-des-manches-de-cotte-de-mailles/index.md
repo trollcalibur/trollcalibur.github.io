@@ -18,37 +18,37 @@ Pour un haubergeron, à manches 3/4 (jusqu'en dessous du coude), l'inversion est
 
 En effet, d'un point de vue technique et esthetique c'est incontournable. Inverser le sens de la maille au niveau des manches permet de l'avoir dans le meme sens que celle du torse lorsque l'on a les bras le long du corps. C'est esthetique, et surtout indispensable si l'on veut faire des manches longues jusqu'au poignets ajustées en largeur. En effet, il y a que dans ce sens que l'on peut faire des reductions. Il faut avoir les manches dans le "bon" sens lorsque les brans sont le long du corps.
 
-![](./images/1.jpg) ![](./images/2.jpg)
+![Maille 4 en 1 dans le « bon » sens, vue rapprochée](./images/1.jpg) ![Maille 4 en 1 dans le « mauvais » sens, vue rapprochée](./images/2.jpg)
 
 "Bon" sens                                 "Mauvais" sens
 
 Elle s'opère donc au niveau de l'épaule. Voici comment se présentent les choses :
 
-![](./images/3.jpg)
+![Pans de maille du torse et de la manche à raccorder, sens opposés](./images/3.jpg)
 
 ## Technique de base
 
 Au niveau du torse, sur la bordure de l'ouverture de la manche, nous allons distinguer deux types d'anneaux : "l'anneau en retrait" et "l'anneau en avant".
 
-![](./images/4.jpg)
+![Bordure du torse, anneaux en avant et en retrait légendés](./images/4.jpg)
 
 Nous allons lier un anneau en retrait et son homologue du rang précédent par un anneau perpendiculaire. Nous attaquons le changement de sens directement, comme ceci :
 
-![](./images/5.jpg)
+![Anneau perpendiculaire posé à la pince sur un anneau en retrait](./images/5.jpg)
 
 Nous faisons pareil tout le tour de l'ouverture pour la manche : un anneau lié perpendiculairement sur tous les anneaux en retraire et leurs homologues du rang précédent :
 
-![](./images/6.jpg)
+![Anneaux perpendiculaires ajoutés tout le long du bord du torse](./images/6.jpg)
 
 Les anneaux rajoutés sont inclinés vers la gauche, comme ceux du bord de la manche qui attend d'etre raccordé. Et bien nous y voila : l'inversion est faite ! Il n'y a plus qu'à lier ces deux morceaux selon le maillage classique de la 4 en 1.
 
-![](./images/7.jpg)
+![Bords du torse et de la manche prêts à être liés en 4 en 1, croix repères](./images/7.jpg)
 
 *Note : Les anneaux perpendiculaires auraient pu etre ajoutés en ne "prenant" que l'anneau en retrait. Si nous prenons 2 anneaux avec les perpendiculaires, c'est pour augmenter la densité au niveau de la "couture" de la manche. La maille sur laquelle nous travaillons est faite d'anneaux en fil de 2mm pour des anneaux de 8mm de diametre interne. Elle est au départ très dense, et pourtant, ne prendre qu'un anneau au lieu de deux sur les anneaux en retrait faisait une jointure moins esthetique, avec beaucoup de jour entre les anneaux, jour crée par le poids la manche et la marge de mouvement laissée à l'anneau perpendiculaire. Lié à deux anneaux au lieu d'un, le perpendiculaire bouge très peu, permettant ainsi d'avoir une couture dense et solide.*
 
 *Il se peut qu'avec une densité de maille moindre, par exemple avec des anneaux de 10mm en fil de 1.8mm, vous serez obligés de prendre 3 anneaux au lieu de deux. A vous de faire des essais et de voir ce qui est le plus esthetique. Cela se voit de toutes façons très vite ...*
 
-![](./images/8.jpg)
+![Couture terminée entre la maille du torse et celle de la manche](./images/8.jpg)
 
 Elle n'est pas belle cette couture ? En fait non, elle sera plus jolie lorsque vous aurez fini de monter vos manches et que vous aurez retourné votre cotte de mailles comme un pull. La couture n'a pas le meme aspecte d'un coté et de l'autre.
 
@@ -58,14 +58,14 @@ Avancée et très peu utile, mais il est tout de même important de le faire rem
 
 L'astuce est de ne pas mettre d'anneau perpendiculaire au niveau d'un anneau en retrait et de ne considérer que les deux anneaux en avant qui l'entoure :
 
-![](./images/9.jpg)
+![Pince désignant les deux anneaux en avant autour d'un anneau en retrait](./images/9.jpg)
 
 Il suffit alors de lier ces deux anneaux avec leurs voisins d'en face, ceux de la manche, selon le schema 4 en 1 :
 
-![](./images/10.jpg)
+![Anneaux en avant liés à la manche en 4 en 1, un anneau sauté](./images/10.jpg)
 
 Nous venons ainsi de "perdre" un anneau sur le total, il y a bien eu réduction donc.
 
 *Note : attention avec cette méthode : elle ajoute encore à la densité de la couture et à sa rigidité. si vous en abusez, vous risquez de vous retrouver avec une couture inachevée et trop "tendue" pour pouvoir lier l'anneau suivant.*
 
-![](./images/11.jpg)
+![Manche de cotte de mailles montée sur le haubert, vue de l'épaule](./images/11.jpg)

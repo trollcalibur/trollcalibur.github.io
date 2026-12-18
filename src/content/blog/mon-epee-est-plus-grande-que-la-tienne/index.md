@@ -8,7 +8,7 @@ pubDate: 2003-11-26
 ---
 Au-delà des guerres, des haines primordiales, des inimitiés diverses, il y a une chose sur laquelle s’entendent aussi bien les barbares, les chevaliers et les chefs de guerre orcs. C’est qu’une bonne épée est une épée plus longue que celle de l’ennemi ! Mais encore faut-il savoir la manier car ce n’est pas tout de parer vaguement les coups hauts et de porter toujours les mêmes attaques, il faut avoir de l’allure. Voici donc quelques conseils pratiques concernant le maniement de l’épée à deux mains.
 
-![](./images/talhoffjpg-2.jpg)
+![Dessin d'un escrimeur brandissant une épée longue à deux mains au-dessus de la tête](./images/talhoffjpg-2.jpg)
 
 Tout d’abord il convient de rappeler encore une fois que l’escrime praticable en GN n’est pas une escrime qui peut utiliser tout son potentiel. Je ne donne donc dans cet article que de très grandes lignes de ce qui est un pan très important de l’art de l’épée : le combat à l’épée longue.
 
@@ -50,7 +50,7 @@ Passons aux choses sérieuses. Pour varier les plaisirs et répliquer avant ou a
 
 Si vous n’effectuez pas de changement de garde, vous exposez votre dos aux attaques, et comme parade, il ne vous reste que la parade « Conan le barbare », autrement dit une parade en septime haute arrière (ou octave selon l’enseignement). Bras droit et gauche replié, garde à hauteur de votre visage et lame le long de votre dos en protection.
 
-![](./images/parade_conan.jpg)
+![Dessin de la parade « Conan le barbare », garde au visage et lame le long du dos](./images/parade_conan.jpg)
 
 **Garde haute à droite ou à gauche** : Pieds en garde à droite, la garde à hauteur de la tête la lame horizontale, pointée vers le bas à 45° environ, la main gauche tenant enveloppé le pommeau de votre arme. Cette position vous permet de parer efficacement toutes les attaques latérales hautes ou basses ainsi que les attaques qui viennent du haut (en basculant simplement la lame au dessus de votre tête).
 

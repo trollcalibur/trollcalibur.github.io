@@ -17,7 +17,7 @@ Et si vous avez survécu à cette introduction commac, vous êtes prêts pour la
 
 Voici ce que nous désirons réaliser :
 
-![](./images/kilt01.jpg)
+![Croquis du great kilt plissé avec sa ceinture-cordelette et d'un personnage le portant](./images/kilt01.jpg)
 
 ## Première étape : trouver le bon tissu
 
@@ -41,16 +41,16 @@ Nous allons ensuite arrêter le fil afin d'éviter que notre GKFE ne se défile 
 
 Et on peut en profiter pour réaliser une frange sur la largeur du tissu. Ça ne sert pas à grand-chose mais c'est décoratif !
 
-![](./images/kilt03.jpg)
+![Frange réalisée en défilant le bord du tissu écossais](./images/kilt03.jpg)
 
 Et dans la foulée, on fait pareil pour les guêtres :
 
-![](./images/kilt04.jpg)
+![Pièces de tissu écossais découpées pour les guêtres, bords effrangés](./images/kilt04.jpg)
 
 Nous allons ensuite réaliser une bande de tissu qui servira de ceinture. Il s'agit, pour ce faire, de découper la bande de tissu réservée au début dans la longueur en deux morceaux de largeur égale que l'on assemblera. Ce qui fera, dans le cas présent, une bande de tissu de 3,5 mètres de long et de 10 centimètres de large.
 On commence par marquer d'un ourlet les bords de la ceinture :
 
-![](./images/kilt05.jpg)
+![Ourlet de la bande de ceinture cousu à la machine à coudre](./images/kilt05.jpg)
 
 ## Troisième étape : assemblage
 
@@ -67,17 +67,17 @@ Un Great-Kilt est composé de trois parties :
 
 Commencez par étaler votre tissu sur le sol :
 
-![](./images/kilt06.jpg)
+![Long coupon de tissu écossais étalé à plat avant le plissage](./images/kilt06.jpg)
 
 Et on commence à plier le tissu. Le principe à respecter est le suivant : il faut laisser un pan de tissu non plissé de la taille d'à peu près un avant-bras, puis il faut plisser le tissu d'à peu près la largeur de vos hanches. Faites plusieurs essais, prenez tout votre temps, les plis doivent être esthétiques ! Servez-vous des motifs du tissu (s'il est écossais) pour arranger les plis.
 
 Ça devrait donner à peu près ça :
 
-![](./images/kilt07.jpg)
+![Tissu écossais avec la bande de plis formée au centre](./images/kilt07.jpg)
 
 Vous êtes satisfaits de votre pliage ? Parfait ! Alors maintenez vos plis à l'aide d'une bonne batterie d'aiguilles, ou d'un fil de bâti :
 
-![](./images/kilt08.jpg)
+![Plis du tartan maintenus par une rangée d'aiguilles, en gros plan](./images/kilt08.jpg)
 
 Le but est de pouvoir manipuler le tissu sans que les plis n'aillent se perdre au diable.
 
@@ -89,7 +89,7 @@ Un coup de machine et zou !
 
 Réalisez ensuite une boutonnière de la largeur de la cordelette au milieu du kilt. C'est elle qui permettra d'enfiler le kilt sans souci.
 
-![](./images/kilt09.jpg)
+![Kilt plissé vu de l'intérieur avec sa ceinture cousue et la cordelette](./images/kilt09.jpg)
 
 Voilà ! Vous avez maintenant un tas de tissu plissé nanti d'une corde de rideau. Bravo !
 
@@ -101,50 +101,50 @@ Voici donc comment faire. Soyez indulgent avec ma trogne, j'étais à contre-jou
 
 ### Premièrement
 
-![](./images/put-on00.jpg)
+![Personne tenant le kilt déplié devant elle, ceinture vers l'intérieur](./images/put-on00.jpg)
 
 Saisissez votre GKFE avec la ceinture vers l'intérieur, la ceinture du pan de droite passée en partie dans la boutonnière.
 
 ### Secondement
 
-![](./images/put-on01.jpg)
+![Personne se glissant dans le kilt tenu ouvert](./images/put-on01.jpg)
 
 Glissez-vous dans votre kilt.
 
 ### Troisièmement
 
-![](./images/put-on02.jpg)
+![Pan droit du kilt calé sur les hanches, le reste tenu de côté](./images/put-on02.jpg)
 
 Calez le pan de droite sur vos hanches et préparez-vous, la suite nécessite un peu de gymnastique.
 
 ### Quatrièmement
 
-![](./images/put-on03.jpg)
+![Haut du tartan passé sur les épaules pour libérer les mains](./images/put-on03.jpg)
 
 Passez le haut de votre tartan sur vos épaules afin de maintenir le Kilt à la bonne hauteur et de vous libérer les mains...
 
-![](./images/put-on04.jpg)
+![Personne attrapant dans son dos la ceinture qui dépasse](./images/put-on04.jpg)
 
 ... afin de pouvoir chopper la ceinture qui dépasse dans votre dos.
 
 ### Cinquièmement
 
-![](./images/put-on05.jpg)
+![Deux branches de la ceinture tenues de chaque côté avant de les nouer](./images/put-on05.jpg)
 
 Passez les deux branches de la ceinture autour de vous. Elles se croiseront dans votre dos et vous pourrez les nouer sur votre ventre.
 Faites quelques ajustements pour que les plis soient au bon endroit...
 
-![](./images/put-on06.jpg)
+![Kilt enfilé et noué à la taille, partie haute pas encore pliée](./images/put-on06.jpg)
 
 ... et voilà ! Votre GKFE est enfilé ! Il ne reste plus qu'à le plier.
 
-![](./images/put-on07.jpg)
+![Pan supérieur du kilt déployé sur le côté pour le pliage](./images/put-on07.jpg)
 
-![](./images/put-on08.jpg)
+![Pan supérieur du kilt ramené et tendu de l'autre côté](./images/put-on08.jpg)
 
-![](./images/put-on09.jpg)
+![Pan du tartan remonté vers l'épaule, l'autre extrémité tenue tendue](./images/put-on09.jpg)
 
-![](./images/put-on10.jpg)
+![Great kilt terminé, pan de tartan fixé sur l'épaule](./images/put-on10.jpg)
 
 Et voilà !
 Vous avez un "Great-Kilt Facile à Enfiler"

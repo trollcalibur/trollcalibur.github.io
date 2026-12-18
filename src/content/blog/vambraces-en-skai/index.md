@@ -12,7 +12,7 @@ vignette: "./images/01.jpg"
 ---
 Ces protections sont le complément idéal à une armure de cuir, pour un premier GN.
 
-![](./images/01.jpg)
+![Vambrace en skaï brun lacée sur l'avant-bras, pentagones cousus et cloutés](./images/01.jpg)
 
 ## Matériel
 
@@ -31,7 +31,7 @@ En option :
 
 Commencez par dessiner sur le skaï le patron suivant :
 
-![](./images/02.jpg)
+![Patron en trapèze coté A, B, C et D](./images/02.jpg)
 
 -   A = tour du poignet
 -   B = distance entre le coude et le poignet (moins un centimètre, pour faciliter le mouvement)
@@ -46,7 +46,7 @@ Découpez la pièce et reproduisez-la une seconde fois (de manière à avoir deu
 -   D
 
 Découpez cette nouvelle forme et reproduisez-la une seconde fois. Vous avez donc quatre pièces de skaï dont deux plus petites. Découpez ensuite l’arrière de la pièce suivant le modèle ci-dessous. Utilisez soit les pointillés rouges, soit les pointillés verts, des deux côtés ; ne mélangez pas les coupes.
-![](./images/03.jpg)
+![Patron du trapèze avec les deux tracés de découpe arrière, rouge ou vert](./images/03.jpg)
 
 ### Décoration
 
@@ -54,7 +54,7 @@ Par exemple, vous pouvez couvrir de pentagones de skaï (voir la photo en début
 
 Placez les rivets ou les attaches parisiennes selon la façon dont vous désirez clouter. Si vous utilisez des attaches parisiennes, faire les entailles selon le patron ci-dessous, c’est-à-dire toujours perpendiculaires au bord de la pièce de sorte que les pattes de l’attache (les parties que l’on sépare pour la maintenir) restent sous le skaï ou le cuir.
 
-![](./images/04.jpg)
+![Patron du trapèze avec les entailles des attaches parisiennes en rouge](./images/04.jpg)
 
 Collez cette pièce sur la pièce plus grande puis placez les œillets (six œillets de chaque côté semblent suffisants). Lacez avec un lacet de cuir et voilà le travail !
 

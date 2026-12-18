@@ -17,7 +17,7 @@ la V1 est présentée ici : [https://trollcalibur.github.io/blog/la-serrure-elec
 
 Pour cette nouvelle version, on conserve le même matériel et les mêmes connexions à l'arduino, j'ai juste ajouté un interrupteur au niveau de la pile. Seul le sketch change (voir fichier .ino en PJ). Le schéma électronique :
 
-![](./images/schema2.resized.png)
+![Schéma de câblage : Arduino Nano, clavier 4x4, deux LED, buzzer, pile 9 V et interrupteur](./images/schema2.resized.png)
 
 J'ai ajouté des fonctionnalités qui permettent d'utiliser la serrure plus facilement. Il set possible de choisir les paramètres de la serrure ou de les changer sans avoir à uploader le code vers l'arduino.
 

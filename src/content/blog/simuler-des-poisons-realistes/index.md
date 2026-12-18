@@ -13,7 +13,7 @@ Voici un florilège de renseignements techniques sur les poisons les plus connus
 
 A noter les symptômes sur la victime qui peuvent donner lieux à un système de simulation et de diagnostic trés ludique.
 
-## ![](./images/Fiole_Arsenic_.jpg)Arsenic
+## ![Fiole en verre à col annelé et bouchon effilé, illustrant l'arsenic](./images/Fiole_Arsenic_.jpg)Arsenic
 
 Préparation : L’arsenic est tiré de certaines terres et de certains minerais. L’extraction et la purification varient suivant la composition initiale. Les sels d’arsenic sont des poudres colorées.
 
@@ -31,7 +31,7 @@ Simulation en jeu : Sel d’ail. Une personne empoisonnée par de l’arsenic tr
 
 Antidote : Il n’y a pas de véritable antidote, mais des lavements d’estomac peuvent parfois sauver d’un tel empoisonnement, s’ils sont effectués suffisamment tôt.
 
-![](./images/Fiole_Cyanure.jpg)
+![Fiole torsadée en verre irisé et bouchon en goutte, illustrant le cyanure](./images/Fiole_Cyanure.jpg)
 
 ## Cyanure
 
@@ -49,7 +49,7 @@ Simulation en jeu : Paprika. Une personne empoisonnée par du cyanure aura la pe
 
 Antidote : Aucun.
 
-## ![](./images/Fiole_Digitaline_2.jpg)Digitaline
+## ![Flacon ancien en métal à médaillons, illustrant la digitaline](./images/Fiole_Digitaline_2.jpg)Digitaline
 
 Préparation : broyer des feuilles de digitale (plante d’Europe à fleurs tombantes en forme de doigts tombants) dans un mortier jusqu’à obtenir une poudre fine. Mélanger avec de l’eau et porter à ébullition. Laisser refroidir, puis filtrer la solution. Remettre sur le feu et laisser évaporer le liquide. La digitaline est un sel cristallin blanc.
 
@@ -67,7 +67,7 @@ Simulation en jeu : Poivre blanc et essence de lavande. Une personne empoisonné
 
 Antidote : L’aconit (plante montagneuse d’Europe à fleurs bleues possédant un pétale supérieur en forme de casque) peut limiter les effets de la digitaline, et parfois sauver une vie. Une solution d’acide tannique (extrait du vin) permet d’éliminer la digitaline, si elle est prise suffisamment tôt.
 
-## ![](./images/Fiole_Strychnine.jpg)Strychnine
+## ![Carafe en verre transparent à bouchon en flamme verte, illustrant la strychnine](./images/Fiole_Strychnine.jpg)Strychnine
 
 Préparation : extrait de la noix vomique. La strychnine se présente sous la forme d’un liquide incolore.
 
@@ -85,7 +85,7 @@ Simulation en jeu : Eau salée. Une personne empoisonnée par la strychnine sera
 
 Antidote : Aucun.
 
-## ![](./images/Fiole_Theobromine.jpg)Théobromine
+## ![Flacon en verre rouge et brun à bouchon pointu, illustrant la théobromine](./images/Fiole_Theobromine.jpg)Théobromine
 
 Préparation : broyer des baies de houx.
 
@@ -99,7 +99,7 @@ Durée d’incubation : quelques minutes. Symptômes d’empoisonnement : hypera
 
 Antidote : aucun.
 
-![](./images/Laboratoire_de_l_alchimiste.jpg)
+![Laboratoire d'alchimiste en GN : fioles colorées, bols, sablier et parchemins](./images/Laboratoire_de_l_alchimiste.jpg)
 Le labo de l’alchimiste
 
 *Publié par Vê pour AuFilduGN

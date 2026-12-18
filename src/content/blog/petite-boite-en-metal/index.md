@@ -11,7 +11,7 @@ legacy:
 ---
 Cet article détaille la fabrication d'une petite boite a partir d'une canette de soda en metal.
 
-![](./images/12.jpg)
+![Petite boîte en métal de canette décorée en repoussé, couvercle fermé](./images/12.jpg)
 
 ## Préambule
 
@@ -28,7 +28,7 @@ Pour ce projet vous aurez besoin de :
 -   Un peu de papier de verre
 -   Et bien sûr une canette vide en métal
 
-![](./images/01.jpg)
+![Matériel : canette vide, rouleau de gros scotch, tournevis pointu, ciseaux et plan de travail en liège](./images/01.jpg)
 
 ## Réalisation
 
@@ -36,7 +36,7 @@ Pour ce projet vous aurez besoin de :
 
 Découpez le haut et le bas de la canette ainsi que le côté, vous obtiendrez donc une feuille de métal. Faites extrêmement attention lors de la découpe, car les angles du métal sont très coupants. Une fois la feuille découpée, re-découpez ses bords proprement.
 
-![](./images/02.jpg) ![](./images/03.jpg)
+![Découpe de la canette aux ciseaux pour en retirer le haut et le bas](./images/02.jpg) ![Feuille de métal obtenue après découpe de la canette](./images/03.jpg)
 
 Scotchez le métal sur le plan de travail, puis utilisez un papier de verre fin pour enlever les inscriptions. Notez que ça n'est pas obligatoire, si vous comptez en faire l'intérieur de la boîte ça ne se verra pas. Mais dans tous les cas ça aide à voir plus clairement les tracés (voir point suivant).
 
@@ -47,23 +47,23 @@ Avec votre objet pointu marquez le métal selon les lignes suivantes :
 -   Lignes bleues à l'intérieur de la boîte
 -   Lignes rouges à l'extérieur de la boîte
 
-![](./images/11.png)
+![Patron de la boîte, lignes de pliage bleues vers l'intérieur et rouges vers l'extérieur](./images/11.png)
 
-![](./images/05.jpg)
+![Tracé du patron à l'objet pointu sur le métal scotché au plan de travail](./images/05.jpg)
 
 Décorez ensuite la boîte avec les motifs de votre choix. Une fois le métal repoussé de cette manière, il devrait avoir beaucoup moins tendance à reprendre sa forme cylindrique.
 
-![](./images/06.jpg)
+![Feuille de métal scotchée, motifs décoratifs repoussés dans les cases du patron](./images/06.jpg)
 
 Découpez votre boîte...
 
-![](./images/07.jpg)
+![Découpe aux ciseaux du patron décoré](./images/07.jpg)
 
 ... puis pliez-la selon les indications du patron.
 
-![](./images/08.jpg)
+![Pliage du métal découpé selon les lignes du patron](./images/08.jpg)
 
-![](./images/09.jpg)
+![Boîte pliée tenue entre les doigts, fond décoré en relief](./images/09.jpg)
 
 Enfin pour finir la boîte vous pouvez coller un peu de tissu dans le fond.
 
@@ -76,12 +76,12 @@ Afin d'obtenir des décorations en relief plus précises, procédez de la maniè
 -   Puis retournez-la encore et repoussez une dernière fois les décorations, par-dessus le tracé initial
 -   Le résultat est un design beaucoup plus précis, plus propre
 
-![](./images/10.jpg)
+![Boîte aux décors repoussés plusieurs fois pour un relief plus précis](./images/10.jpg)
 
 ## Ajouter un couvercle
 
 Réalisez une seconde boîte un tout petit peu plus grande, et elle pourra faire office de couvercle.
 
-![](./images/12.jpg)
+![Boîte fermée par le couvercle, une seconde boîte un peu plus grande](./images/12.jpg)
 
-![](./images/13.jpg)
+![Boîte ouverte, couvercle décoré relevé sur le côté](./images/13.jpg)

@@ -28,13 +28,13 @@ L'effet est d'autant plus marqué sur des partie du corps possédant de la peau 
 
 Pour démaquiller du collodion, grattez-le et décollez-le gentiment.
 
-Atte![](./images/warning_0.png)ntion !
+Atte![Panneau d'avertissement triangulaire avec point d'exclamation](./images/warning_0.png)ntion !
 Le collodion est un produit hautement inflammable, et toxique. Ne pas l'appliquer à proximité des yeux ou des muqueuses, au risque de lésions !
 En Grandeur Nature, attention aux bougies ! |
 
 ## Une cicatrice simple
 
-[![](./images/scar_1.JPG)](/images/legacy/6954/scar_1.JPG)
+[![Cicatrice simple sur la joue obtenue avec cinq couches de collodion](./images/scar_1.JPG)](/images/legacy/6954/scar_1.JPG)
 
 Pour effectuer une cicatrice simple, il suffit de tracer un "trait" de collodion à l'endroit voulu, et d'attendre qu'il sèche (~1 min). Recommencer ensuite l'opération jusqu'à obtenir l'effet désiré.
 
@@ -42,7 +42,7 @@ La photo ci-dessus a été réalisée à l'aide de 5 couches de collodion (et ri
 
 ## Une cicatrice plus profonde
 
-[![](./images/scar_2.JPG)](/images/legacy/6954/scar_2.JPG)
+[![Cicatrice profonde rougeâtre en forme de V sur la joue, au collodion](./images/scar_2.JPG)](/images/legacy/6954/scar_2.JPG)
 
 Pour obtenir une cicatrice profonde, la marche à suivre est un peu plus compliquée:
 

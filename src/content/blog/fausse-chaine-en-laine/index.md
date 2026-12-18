@@ -11,7 +11,7 @@ legacy:
 ---
 Voici une méthode qui vous permettra de réaliser facilement des chaînes sécuritaires et à vil prix pour vos prisonniers.
 
-![](./images/IMG_3301_0.JPG)
+![Fausse chaîne en anneaux de laine grise tricotinée](./images/IMG_3301_0.JPG)
 
 Il vous faut :
 
@@ -33,4 +33,4 @@ Ne coupez toujours pas les restes fils à ras ! Au lieu de cela utilisez votre a
 
 Vous pouvez entraver vos prisonniers en toute sécurité puisque les anneaux ainsi obtenus sont très souples et s'étirent un peu, pensez tout de même à prévoir une longueur raisonnable afin qu'il y ait du mou.
 
-![](./images/IMG_3302_0.JPG)
+![Poignet entravé par la chaîne en laine grise](./images/IMG_3302_0.JPG)

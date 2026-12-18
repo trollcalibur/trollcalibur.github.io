@@ -11,7 +11,7 @@ legacy:
 ---
 Voici comment réaliser très simplement un gourdin clouté avec des mousses couramment disponibles dans les magasins de bricolage et nos poubelles.
 
-![](./images/DSC01469.JPG)
+![Gourdin clouté en mousse terminé, anneau à pyramides et poignée en tissu noir](./images/DSC01469.JPG)
 
 ## Matériel nécessaire
 
@@ -32,11 +32,11 @@ Voici comment réaliser très simplement un gourdin clouté avec des mousses cou
 -   Coller deux rectangles ensemble x2
 -   Au cutter, faire une entaille pour y loger la tige et coller le tout ensemble (cf schéma) :
 
-![](./images/shema.jpg)
+![Schéma de l'âme : rectangles de mousse collés par deux, entaillés autour de la tige](./images/shema.jpg)
 
 #### Résultat
 
-![](./images/DSC01439.JPG)
+![Âme du gourdin en rectangles de mousse collés, tenue à la main](./images/DSC01439.JPG)
 
 ### Étape 2
 
@@ -50,7 +50,7 @@ Enrouler une épaisseur de mousse sur le scotch.
 
 Voilà une base pour tout type d'arme contondante. Je m'en suis servie pour faire des masses à ailettes comme des gourdins.
 
-![](./images/DSC01441.JPG)
+![Coupe de la base enroulée d'une épaisseur de mousse autour de l'âme](./images/DSC01441.JPG)
 
 ### Étape 3
 
@@ -58,9 +58,9 @@ Il faut maintenant donner du volume au gourdin.
 
 À l'aide du scotch double face, on va enrouler de la mousse sur les parties du gourdin que l'on veut épaissir pour lui donner sa forme définitive.
 
-![](./images/DSC01442.JPG)
+![Première bande de mousse enroulée sur le scotch double face pour donner du volume](./images/DSC01442.JPG)
 
-![](./images/DSC01443.JPG)
+![Gourdin épaissi par plusieurs paliers de mousse enroulés vers la tête](./images/DSC01443.JPG)
 
 ### Étape 4
 
@@ -68,7 +68,7 @@ Il faut maintenant donner du volume au gourdin.
 
 Je laisse volontairement le dernier palier de mousse intact, car il va représenter l'anneau métallique sur le gourdin.
 
-![](./images/DSC01444.JPG)
+![Gourdin taillé au cutter, dernier palier gardé pour l'anneau métallique](./images/DSC01444.JPG)
 
 ### Étape 5
 
@@ -76,13 +76,13 @@ La décoration, libre à vous de choisir le type de clou que vous voulez y mettr
 
 J'ai également raboté le bord de l'anneau métallique pour que ce soit plus naturel.
 
-![](./images/DSC01445.JPG)
+![Petites pyramides de mousse collées sur l'anneau, bord raboté](./images/DSC01445.JPG)
 
 ### Étape 6
 
 Application de l'enduit (Sikafil en ce qui me concerne)
 
-![](./images/DSC01447.JPG)
+![Gourdin recouvert d'enduit gris avant peinture](./images/DSC01447.JPG)
 
 ### Étape 7
 
@@ -94,6 +94,6 @@ Pour la poignée, libre à vous de l'habiller avec du tissu ou du cuir.
 
 #### Résultat final
 
-![](./images/DSC01470.JPG)
+![Gros plan sur l'anneau clouté peint en métal sombre et la tête façon bois](./images/DSC01470.JPG)
 
-![](./images/DSC01471.JPG) ![](./images/DSC01472.JPG)
+![Tête du gourdin peint et verni tenue à la main, vue de profil](./images/DSC01471.JPG) ![Poignée du gourdin habillée de tissu noir noué](./images/DSC01472.JPG)

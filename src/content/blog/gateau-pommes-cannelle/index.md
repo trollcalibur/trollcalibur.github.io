@@ -26,7 +26,7 @@ Voici une recette très simple à réaliser, pour un gâteau d’inspiration mé
 -   1 sachet de levure
 -   1 pincée de sel
 
-![](./images/01.jpg)
+![Ingrédients du gâteau : pommes, farines, œufs, yaourt, crème et cannelle](./images/01.jpg)
 
 ## Réalisation
 
@@ -38,12 +38,12 @@ Voici une recette très simple à réaliser, pour un gâteau d’inspiration mé
 -   Enfourner à 140° pendant 30 minutes
 -   Démouler tiède et servir avec une crème anglaise.
 
-## ![](./images/02.jpg)
+## ![Pâte mélangée dans un saladier et pommes coupées en petits dés](./images/02.jpg)
 
 ## Variantes
 
 Vous pouvez remplacer la cassonade et le miel par du sucre normal, ainsi que la farine de blé noir et celle de maïs par de la farine de blé.
 
-![](./images/03.jpg)
+![Gâteau pommes cannelle cuit, dés de pommes dorés sur le dessus](./images/03.jpg)
 
 Bon appétit ! :)

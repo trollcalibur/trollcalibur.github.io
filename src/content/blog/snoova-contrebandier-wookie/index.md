@@ -20,7 +20,7 @@ Sexe | Male |
 Planète d’origine | Kashyyyk |
 Espèce | Wookie |
 
-![](./images/snoova-jk1.1-wargs2003.jpg)
+![Joueur en costume de wookie avec gilet sans manches, œil bionique et blasters](./images/snoova-jk1.1-wargs2003.jpg)
 
 Snoova-JK1.1-WARGS2003
 
@@ -40,7 +40,7 @@ Ton aversion pour les prédateurs a fait de toi un excellent chasseur, particuli
 
 Tu n’étais encore qu’un jeune adulte passionné de chasse lorsque l’Empire a annexé ta planète et réduit son peuple en esclavage. A l’époque tu passais le plus clair de ton temps à chasser en forêt profonde et te désintéressais des évènements politiques qui bouleversaient la galaxie. Bien que souvent sollicité par les rebelles wookies qui avaient pris le maquis, tu répugnais à rejoindre leurs rangs et te méfiais de leurs belles paroles et de leurs idéaux politiques. Mais comme le dicton humain le dit « si tu ne t’occupes pas de politique, un jour la politique s’occupera de toi ». Ainsi le joug impérial en vint à t’affecter toi aussi, le chasseur solitaire, lorsque le jeune gouverneur impérial Edos décida d’interdire la chasse au Borak.
 
-![](./images/snoova_snow-jk1.3-wargs2003.jpg)
+![Snoova, joueur en costume de wookie, dans la neige](./images/snoova_snow-jk1.3-wargs2003.jpg)
 
 snow Snoova -JK1.3- WARGS 2003
 
@@ -74,7 +74,7 @@ Elle a d’ailleurs récemment repris contact avec son cousin, le fils de ses pa
 
 Vous vous êtes donc procuré une cargaison de composants métalliques à vendre sur place, pour pouvoir repartir ensuite avec une pleine cargaison de cristaux. Il ne reste plus qu’à se rendre sur place, décharger la cargaison, prendre contact avec la pègre locale et acheter une bonne quantité de ces précieuses pierres. Le bénéfice sera pour le moins substantiel...
 
-![](./images/snoova_ivana_-jk1.3-wargs2003.jpg)
+![Snoova le wookie et Ivana aux cheveux blancs transportant une caisse en jeu](./images/snoova_ivana_-jk1.3-wargs2003.jpg)
 
 Snoova & Ivana -JK1.3-WARGS2003
 
