@@ -3,6 +3,7 @@
 // annoncé par le bouton « Si vous avez manqué le début » de la page d'accueil.
 import { getEntry, render } from 'astro:content';
 import BlogPost from '../layouts/BlogPost.astro';
+import { CONTACT_EMAIL_B64 } from '../consts';
 
 const histoire = await getEntry('pages', 'accueil');
 if (!histoire) throw new Error('src/content/pages/accueil.md introuvable');
@@ -11,4 +12,10 @@ const { Content } = await render(histoire);
 
 <BlogPost {...histoire.data}>
 	<Content />
+	<script is:inline define:vars={{ code: CONTACT_EMAIL_B64 }}>
+	// Reconstruit le lien mailto au chargement (l'adresse n'est pas en clair dans le HTML).
+	for (const lien of document.querySelectorAll('a[data-contact]')) {
+		lien.href = 'mailto:' + atob(code) + '?subject=' + encodeURIComponent('Contribution Trollcalibur');
+	}
+	</script>
 </BlogPost>
