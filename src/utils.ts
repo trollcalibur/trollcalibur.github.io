@@ -4,26 +4,39 @@ import type { ImageMetadata } from 'astro';
 // pour l'instant, aucun symbole (décision de Golum du 05/12/2026).
 export const displayTitle = (data: { title: string; featured?: boolean }) => data.title;
 
-// Vignette d'un article : son heroImage s'il en a une, sinon la première image citée dans le texte
-// (format Markdown « ![…](./images/fichier.jpg) »). Les articles sans image n'ont pas de vignette.
-const imagesArticles = import.meta.glob<{ default: ImageMetadata }>(
-	'./content/blog/*/images/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp}',
+// Vignette d'un article (cartes des listes et image d'aperçu des réseaux / moteurs, og:image) :
+// 1. le champ « vignette » du frontmatter (choix manuel, n'est pas affiché dans l'article) ;
+// 2. sinon son heroImage ;
+// 3. sinon la DERNIÈRE image citée dans le texte (format Markdown « ![…](./images/fichier.jpg) ») :
+//    c'est le plus souvent l'objet terminé (vérifié sur 136 articles le 18/12/2026).
+// Les articles sans image n'ont pas de vignette.
+const imagesContenus = import.meta.glob<{ default: ImageMetadata }>(
+	'./content/{blog,forum}/*/images/*.{jpg,JPG,jpeg,JPEG,png,PNG,gif,GIF,webp}',
 	{ eager: true },
 );
 
-export const vignette = (post: {
-	id: string;
-	body?: string;
-	data: { heroImage?: ImageMetadata };
-}): ImageMetadata | undefined => {
+export const vignette = (
+	post: {
+		id: string;
+		body?: string;
+		data: { vignette?: ImageMetadata; heroImage?: ImageMetadata };
+	},
+	collection: 'blog' | 'forum' = 'blog',
+): ImageMetadata | string | undefined => {
+	if (post.data.vignette) return post.data.vignette;
 	if (post.data.heroImage) return post.data.heroImage;
-	const trouve = post.body?.match(/!\[[^\]]*\]\(<?\.\/images\/([^)>\s]+)/);
-	if (!trouve) return undefined;
-	let fichier = trouve[1];
-	try {
-		fichier = decodeURI(fichier);
-	} catch {}
-	return imagesArticles[`./content/blog/${post.id}/images/${fichier}`]?.default;
+	// Images du dossier du contenu (« ./images/… ») ou, pour le forum, servies depuis public/ (« /images/… »)
+	const trouvees = [...(post.body ?? '').matchAll(/!\[[^\]]*\]\(<?(\.?\/images\/[^)>\s]+)/g)];
+	for (const trouve of trouvees.reverse()) {
+		let chemin = trouve[1];
+		try {
+			chemin = decodeURI(chemin);
+		} catch {}
+		if (chemin.startsWith('/')) return chemin;
+		const image = imagesContenus[`./content/${collection}/${post.id}/${chemin.slice(2)}`]?.default;
+		if (image) return image;
+	}
+	return undefined;
 };
 
 // Pagination de la liste des articles : page 1 sur /blog/, les suivantes sur /blog/page/N/

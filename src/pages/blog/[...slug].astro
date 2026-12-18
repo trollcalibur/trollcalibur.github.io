@@ -4,7 +4,8 @@ import Comments from '../../components/Comments.astro';
 import Licence from '../../components/Licence.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
 import { rubrique, urlRubrique } from '../../rubriques';
-import { displayTitle } from '../../utils';
+import { jsonLdArticle } from '../../jsonld';
+import { displayTitle, vignette } from '../../utils';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -17,10 +18,18 @@ type Props = CollectionEntry<'blog'>;
 
 const post = Astro.props;
 const { Content } = await render(post);
+const chemin = `/blog/${post.id}/`;
+const jsonLd = jsonLdArticle({ chemin, ...post.data, title: displayTitle(post.data) });
 const rubriqueArticle = { nom: rubrique(post.data.rubrique).nom, url: urlRubrique(post.data.rubrique) };
 ---
 
-<BlogPost {...post.data} title={displayTitle(post.data)} rubriqueArticle={rubriqueArticle}>
+<BlogPost
+	{...post.data}
+	title={displayTitle(post.data)}
+	rubriqueArticle={rubriqueArticle}
+	apercu={vignette(post)}
+	jsonLd={jsonLd}
+>
 	<Content />
 	{post.data.authorSite && (
 		<p class="author-site">

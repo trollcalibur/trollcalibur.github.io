@@ -8,6 +8,7 @@ legacy:
   nodeId: 7779
   type: article
   title: "Fabrication d’une aumônière."
+vignette: "./images/tiksamoniere12.jpg"
 ---
 L’aumônière c’est la petite sacoche fixée à la ceinture.
 Elle sert en GN ou en reconstit comme un sac à main ou pour remplacer les poches qui n'existent pas sur votre costume.

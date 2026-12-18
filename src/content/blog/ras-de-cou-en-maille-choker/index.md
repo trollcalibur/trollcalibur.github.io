@@ -8,6 +8,7 @@ legacy:
   nodeId: 6314
   type: article
   title: "Ras le cou en maille (Choker)"
+vignette: "./images/0118001.jpg"
 ---
 Un collier en mailles idéal pour une guerrière. Eh oui, je sais, il fait un peu SM, toutes mes copines me l’ont déjà fait remarquer ! Un bijou artisanal facile et bon marché à fabriquer qui fera son petit effet.
 

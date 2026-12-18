@@ -8,6 +8,7 @@ legacy:
   nodeId: 7913
   type: article
   title: "JLS FN F2000 modifié en version sci-fi"
+vignette: "./images/Tik.F2000.base_.jpg"
 ---
 Modification d'une réplique de FN F2000 de chez JLS histoire de le transformé en réplique de SF.
 

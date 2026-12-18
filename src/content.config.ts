@@ -22,6 +22,9 @@ const blog = defineCollection({
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
 			heroImage: z.optional(image()),
+			// Vignette choisie à la main (cartes et image d'aperçu), non affichée dans l'article.
+			// Sans ce champ : dernière image du texte (voir vignette() dans src/utils.ts).
+			vignette: z.optional(image()),
 			// Contenu de qualité (ex. anciens « [RESUM] ») ; pas de signe visible pour l'instant
 			featured: z.boolean().optional(),
 			// Site personnel de l'auteur, toujours en ligne : lien affiché sous l'article

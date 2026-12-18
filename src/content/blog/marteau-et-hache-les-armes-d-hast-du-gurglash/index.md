@@ -11,6 +11,7 @@ legacy:
   nodeId: 3835
   type: forum
   title: "[FT] Marteau et hache : les armes d'hast du Gurglash"
+vignette: "./images/hache_1_lame.jpg"
 ---
 ## Mé Zarm pré fairé
 

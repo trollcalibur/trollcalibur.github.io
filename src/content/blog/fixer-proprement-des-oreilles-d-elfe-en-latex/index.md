@@ -9,6 +9,7 @@ legacy:
   nodeId: 7481
   type: article
   title: "Fixer proprement des oreilles d'elfe en latex"
+vignette: "./images/01.jpg"
 ---
 ## Préambule
 

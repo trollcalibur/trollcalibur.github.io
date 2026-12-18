@@ -8,6 +8,7 @@ legacy:
   nodeId: 7306
   type: article
   title: "Vambraces en skaï"
+vignette: "./images/01.jpg"
 ---
 Ces protections sont le complément idéal à une armure de cuir, pour un premier GN.
 

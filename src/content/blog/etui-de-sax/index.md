@@ -8,6 +8,7 @@ legacy:
   nodeId: 7905
   type: article
   title: "Etui de Sax"
+vignette: "./images/Tiksam-fourreau-sax--31.jpg"
 ---
 Bricolage du moment: réalisation d'un étui pour mon sax de GN (le sax étant une lame/ un couteau chez les vikings).
 

@@ -8,6 +8,7 @@ legacy:
   nodeId: 7466
   type: article
   title: "La forge à froid"
+vignette: "./images/01.jpg"
 ---
 Découvrez et expérimentez la forge a froid. Allez y, c'est facile !
 

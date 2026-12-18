@@ -11,6 +11,7 @@ legacy:
   nodeId: 3837
   type: forum
   title: "[FT] Un Fléau de GN façon Gurglash"
+vignette: "./images/fleau.jpg"
 ---
 ## Flé haut
 

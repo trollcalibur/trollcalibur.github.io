@@ -9,6 +9,7 @@ legacy:
   nodeId: 7475
   type: article
   title: "Digicode électronique"
+vignette: "./images/01.png"
 ---
 Ce système de simulation sert à représenter les serrures électroniques dans des contextes futuristes ou contemporains techniques. Il a été conçu à l’origine par l’association [Wargs](http://www.wargs.org) dans le cadre des GN Jedi Knight.
 

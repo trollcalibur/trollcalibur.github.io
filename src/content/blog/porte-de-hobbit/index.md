@@ -8,6 +8,7 @@ legacy:
   nodeId: 6761
   type: article
   title: "Porte de hobbit"
+vignette: "./images/01_l.jpg"
 ---
 Quand on joue un hobbit (eh oui, ça peut arriver)… c’est bien d’avoir les pieds poilus, un pantacourt, une jolie chemise aux couleurs chatoyantes, et une belle veste. Mais que serait le hobbit sans sa jolie petite maison ? Ou comment camoufler sa tente rapidement… hé oui car le hobbit est très bricoleur ;) (et ici en version 3 parties démontables réalisées en 2 jours)
 

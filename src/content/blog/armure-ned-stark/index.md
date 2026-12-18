@@ -8,6 +8,7 @@ legacy:
   nodeId: 6938
   type: article
   title: "Armure \"Ned Stark\""
+vignette: "./images/04.jpg"
 ---
 Dans cette FT sera expliquée la technique pour "reproduire" l’armure que porte Ned Stark dans la série Game of Thrones.
 

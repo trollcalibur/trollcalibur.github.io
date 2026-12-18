@@ -8,6 +8,7 @@ legacy:
   nodeId: 6461
   type: article
   title: "Casque de combinaison spatial / chasseur viper"
+vignette: "./images/casquefini.jpg"
 ---
 Voici une méthode pour réaliser, rapidement et éventuellement en plusieurs exemplaires, un casque futuriste en tapis mousse (plastazote) avec une visière transparente.
 

@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import Comments from '../../components/Comments.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
+import { jsonLdLivre } from '../../jsonld';
 import { displayTitle } from '../../utils';
 
 export async function getStaticPaths() {
@@ -14,11 +15,12 @@ type Props = CollectionEntry<'mediatheque'>;
 const item = Astro.props;
 const { Content } = await render(item);
 const b = item.data.book;
+const jsonLd = jsonLdLivre({ chemin: `/bibliotheque/${item.id}/`, ...item.data, title: displayTitle(item.data) });
 const isbnFmt = (isbn: string) =>
 	isbn.length === 13 ? `${isbn.slice(0, 3)}-${isbn.slice(3, 4)}-${isbn.slice(4, 9)}-${isbn.slice(9, 12)}-${isbn.slice(12)}` : isbn;
 ---
 
-<BlogPost {...item.data} title={displayTitle(item.data)} kicker="Bibliothèque">
+<BlogPost {...item.data} title={displayTitle(item.data)} kicker="Bibliothèque" apercu={b?.cover} jsonLd={jsonLd}>
 	{
 		b && (
 			<section class="fiche">

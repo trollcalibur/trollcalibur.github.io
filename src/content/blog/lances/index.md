@@ -8,6 +8,7 @@ legacy:
   nodeId: 3859
   type: forum
   title: "[FT] Les jolies lances à Sheppy"
+vignette: "./images/0078001.jpg"
 ---
 ![](./images/0078001.jpg)
 

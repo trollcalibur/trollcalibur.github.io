@@ -8,6 +8,7 @@ legacy:
   nodeId: 6636
   type: forum
   title: "Glacière médiévale - Hommage à Aed"
+vignette: "./images/IMG_0102.JPG"
 ---
 Voici un Coffre-Glacière en bois inspiré des idées de Aed.
 

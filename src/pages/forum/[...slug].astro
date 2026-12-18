@@ -2,7 +2,8 @@
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import Comments from '../../components/Comments.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
-import { displayTitle } from '../../utils';
+import { jsonLdForum } from '../../jsonld';
+import { displayTitle, vignette } from '../../utils';
 
 export async function getStaticPaths() {
 	const threads = await getCollection('forum');
@@ -15,10 +16,28 @@ type Props = CollectionEntry<'forum'>;
 
 const thread = Astro.props;
 const { Content } = await render(thread);
+const reponsesFichiers = import.meta.glob<{ default: { author: string; date: string; text: string }[] }>(
+	'../../content/forum/*/comments.json',
+	{ eager: true },
+);
+const reponses = reponsesFichiers[`../../content/forum/${thread.id}/comments.json`]?.default ?? [];
+const jsonLd = jsonLdForum({
+	chemin: `/forum/${thread.id}/`,
+	...thread.data,
+	title: displayTitle(thread.data),
+	body: thread.body,
+	reponses,
+});
 const kicker = ['Archives du forum', thread.data.category].filter(Boolean).join(' · ');
 ---
 
-<BlogPost {...thread.data} title={displayTitle(thread.data)} kicker={kicker}>
+<BlogPost
+	{...thread.data}
+	title={displayTitle(thread.data)}
+	kicker={kicker}
+	apercu={vignette(thread, 'forum')}
+	jsonLd={jsonLd}
+>
 	<Content />
 	<Comments collection="forum" slug={thread.id} heading="Réponses" />
 </BlogPost>

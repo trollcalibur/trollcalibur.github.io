@@ -8,6 +8,7 @@ legacy:
   nodeId: 8142
   type: article
   title: "la serrure électronique de GN - version 3 \"piratable\""
+vignette: "./images/schema1redim.png"
 ---
 Voila, suite au tuto serrure 2 ([https://trollcalibur.github.io/blog/la-serrure-electronique-de-gn-version-2/](/blog/la-serrure-electronique-de-gn-version-2/)), vous avez une ribambelle de serrure sur votre GN ! C’est chouette, mais vos joueurs n’en n’ont jamais assez et les plus roublards voudraient bien pouvoir se la jouer agent 007 et ouvrir les serrures sans en avoir le code...
 

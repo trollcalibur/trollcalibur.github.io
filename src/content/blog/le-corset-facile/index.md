@@ -8,6 +8,7 @@ legacy:
   nodeId: 7139
   type: article
   title: "Le corset facile"
+vignette: "./images/rococo_0.jpg"
 ---
 Tutoriel réalisé selon mes humbles moyens où je vous explique comment réaliser un corset "ceinture". Ce n’est pas aussi difficile que l’on pourrait croire, c’est surtout long... Le corset ceinture est plus facile que le corset "over chest" (couvrant la poitrine) car il demande moins d'ajustements.
 

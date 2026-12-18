@@ -8,6 +8,7 @@ legacy:
   nodeId: 6946
   type: article
   title: "Le guido sans souci"
+vignette: "./images/09.jpg"
 ---
 Les explications suivantes vous permettront de réaliser un guido, sorte de grand béret souple. [Le texte original en anglais est de Vaargard Malorius](http://www.amtgard-wl.com/library/howtos/how2hat.pdf).
 

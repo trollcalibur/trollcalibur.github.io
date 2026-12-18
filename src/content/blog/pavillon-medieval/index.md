@@ -8,6 +8,7 @@ legacy:
   nodeId: 7376
   type: article
   title: "Pavillon médiéval"
+vignette: "./images/pavillon_IMAGE01.jpg"
 ---
 Cette fiche technique vise à construire un pavillon médiéval de 4,5 m de diamètre à la base. Ce pavillon est porté par une structure en bois et ne comporte pas de fil qui dépasse. L'ensemble est en effet tenu par la toile du pavillon qui est fixée au sol à l'aide de sardines.
 

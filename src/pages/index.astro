@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import logo from '../assets/logo.png';
 import BaseHead from '../components/BaseHead.astro';
+import { jsonLdSite } from '../jsonld';
 import CarteArticle from '../components/CarteArticle.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -35,7 +36,7 @@ const pluriel = (n: number, s: string, p: string) => `${n} ${n > 1 ? p : s}`;
 <!doctype html>
 <html lang="fr">
 	<head>
-		<BaseHead title={`${SITE_TITLE} | ${SITE_TAGLINE}`} description={SITE_DESCRIPTION} />
+		<BaseHead title={`${SITE_TITLE} | ${SITE_TAGLINE}`} description={SITE_DESCRIPTION} jsonLd={jsonLdSite()} />
 		<style>
 			main {
 				width: var(--largeur);

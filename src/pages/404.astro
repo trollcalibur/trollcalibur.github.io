@@ -1,0 +1,63 @@
+---
+// Page d'erreur 404 (servie par GitHub Pages pour toute adresse inconnue), aux couleurs du site.
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={`Page introuvable | ${SITE_TITLE}`}
+			description="Cette page n'existe pas (ou plus) sur Trollcalibur. Retrouvez les articles, les archives du forum et la bibliothèque."
+		/>
+		<meta name="robots" content="noindex" />
+		<style>
+			main {
+				width: var(--largeur-lecture);
+			}
+			.pierre {
+				padding: 2.5em;
+				text-align: center;
+			}
+			.code {
+				margin: 0;
+				font: 800 5em/1 var(--font-titre);
+				color: var(--orange);
+			}
+			ul {
+				list-style: none;
+				padding: 0;
+				margin: 1.5em 0 0;
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: center;
+				gap: 0.6em 1.5em;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="pierre">
+				<p class="code">404</p>
+				<h1>Page introuvable</h1>
+				<p>
+					Aïe ! La page que vous cherchez n'existe pas (ou plus). Faute de frappe, vieux lien, coup fourré d'un
+					orga… votre humble serviteur décline toute responsabilité !
+				</p>
+				<p>Pas de panique, le reste de l'atelier est toujours là :</p>
+				<ul>
+					<li><a href="/">Accueil</a></li>
+					<li><a href="/blog/">Articles</a></li>
+					<li><a href="/forum/">Archives du forum</a></li>
+					<li><a href="/bibliotheque/">Bibliothèque</a></li>
+					<li><a href="/recherche/">Rechercher</a></li>
+				</ul>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

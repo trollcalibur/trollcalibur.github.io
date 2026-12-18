@@ -11,6 +11,7 @@ legacy:
   nodeId: 3838
   type: forum
   title: "[FT] Les Fleches à Gurglash"
+vignette: "./images/fagot_fleches.jpg"
 ---
 Flèches
 

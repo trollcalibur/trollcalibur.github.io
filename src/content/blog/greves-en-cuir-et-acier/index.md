@@ -8,6 +8,7 @@ legacy:
   nodeId: 6625
   type: article
   title: "Grèves en cuir et acier"
+vignette: "./images/1_0.jpg"
 ---
 Je vous propose ici des techniques qui permettent d’élaborer ici des grèves en acier avec une décoration en cuir, l’intérêt est de pouvoir appliquer ces méthodes pour d’autres pièces d’armures (canons d’avant-bras, cuissots…). Le but est aussi de créer absolument tout de A à Z, et donc boucles comprises.
 

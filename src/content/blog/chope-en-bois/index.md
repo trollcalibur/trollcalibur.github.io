@@ -8,6 +8,7 @@ legacy:
   nodeId: 7470
   type: article
   title: "Chope en bois"
+vignette: "./images/01.jpg"
 ---
 Fabrication d'une chope de bière en bois.
 
