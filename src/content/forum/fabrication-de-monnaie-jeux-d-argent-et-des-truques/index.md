@@ -4,6 +4,7 @@ description: "Fabriquer la monnaie d'un GN en Fimo, plâtre, plomb ou bois, orga
 author: "sylicer"
 pubDate: 2005-02-16T22:25:00+01:00
 category: "Intendance"
+rubrique: accessoires-de-jeu
 featured: true
 legacy:
   nodeId: 600

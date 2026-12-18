@@ -4,6 +4,7 @@ description: "Fabriquer une arme de GN à lame fine type rapière, sûre et soli
 author: "benvesan"
 pubDate: 2003-08-13T19:58:00+02:00
 category: "Armes"
+rubrique: armes
 legacy:
   nodeId: 441
   type: forum

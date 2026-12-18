@@ -4,6 +4,7 @@ description: "Armures et protections en mousse pour le GN : choisir sa mousse, t
 author: "Sheppy"
 pubDate: 2004-10-05T17:28:00+02:00
 category: "Mousse & Latex"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 400

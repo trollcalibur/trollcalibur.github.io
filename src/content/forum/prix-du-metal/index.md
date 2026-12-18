@@ -4,6 +4,7 @@ description: "Prix de la tôle d'aluminium et d'acier : des ordres de prix relev
 author: "Tiksam"
 pubDate: 2005-09-10T17:42:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: armures
 legacy:
   nodeId: 1173
   type: forum

@@ -4,6 +4,7 @@ description: "Nettoyer ses pinceaux après le latex ou le Sikafill : solvants ef
 author: "Sheppy"
 pubDate: 2004-10-02T01:13:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 392

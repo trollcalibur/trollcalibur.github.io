@@ -4,6 +4,7 @@ description: "Avoir chaud en GN l'hiver : superposer des couches fines, choisir 
 author: "sylicer"
 pubDate: 2005-01-17T13:58:00+01:00
 category: "Intendance"
+rubrique: jouer-en-gn
 featured: true
 legacy:
   nodeId: 531

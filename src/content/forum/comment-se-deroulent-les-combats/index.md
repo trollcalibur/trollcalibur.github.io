@@ -4,6 +4,7 @@ description: "Comment se déroulent les combats en GN ? Fair-play, gestion du st
 author: "Golum"
 pubDate: 2003-04-07T15:53:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 6
   type: forum

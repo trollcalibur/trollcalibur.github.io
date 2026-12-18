@@ -1,0 +1,57 @@
+---
+// « Dans les archives du forum » sous un article : fils de la même rubrique, choisis automatiquement (src/liens.ts).
+import type { CollectionEntry } from 'astro:content';
+import { displayTitle } from '../utils';
+
+interface Props {
+	fils: CollectionEntry<'forum'>[];
+}
+const { fils } = Astro.props;
+---
+
+{fils.length > 0 && (
+	<section class="forum pierre" data-pagefind-ignore>
+		<h2>Dans les archives du forum</h2>
+		<ul>
+			{fils.map((f) => (
+				<li>
+					<a href={`/forum/${f.id}/`}>{displayTitle(f.data)}</a>
+				</li>
+			))}
+		</ul>
+	</section>
+)}
+
+<style>
+	.forum {
+		width: var(--largeur-lecture);
+		max-width: 100%;
+		margin: 2em auto 0;
+		padding: 1.6em 2em;
+		box-sizing: border-box;
+		font-family: var(--font-texte);
+	}
+	h2 {
+		font-size: 1.25em;
+		margin: 0 0 0.7em;
+		display: flex;
+		align-items: center;
+		gap: 0.6em;
+	}
+	h2::after {
+		content: '';
+		flex: 1;
+		height: 1px;
+		background: linear-gradient(90deg, var(--orange), transparent);
+	}
+	ul {
+		margin: 0;
+		padding-left: 1.2em;
+	}
+	li {
+		margin: 0.35em 0;
+	}
+	li::marker {
+		color: var(--vert);
+	}
+</style>

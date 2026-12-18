@@ -4,6 +4,7 @@ description: "Colorer une armure de plates pour le GN : métal coloré ou anodis
 author: "Sheppy"
 pubDate: 2004-07-08T16:06:00+02:00
 category: "Metal"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 254

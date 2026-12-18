@@ -4,6 +4,7 @@ description: "Capes de GN : patrons en D ou en demi-cercle, capuche, choix du ti
 author: "sylicer"
 pubDate: 2004-11-22T15:07:00+01:00
 category: "Costumes"
+rubrique: costumes-couture
 featured: true
 legacy:
   nodeId: 447

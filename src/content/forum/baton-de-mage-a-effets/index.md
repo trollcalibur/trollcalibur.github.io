@@ -4,6 +4,7 @@ description: "Bâton de mage à effets lumineux pour le GN : superLED, strobosco
 author: "Sheppy"
 pubDate: 2004-06-28T14:16:00+02:00
 category: "Effets Speciaux"
+rubrique: accessoires-de-jeu
 featured: true
 legacy:
   nodeId: 235

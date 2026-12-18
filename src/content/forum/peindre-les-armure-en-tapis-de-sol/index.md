@@ -4,6 +4,7 @@ description: "Peindre une armure en mousse ou en tapis de sol : colle vinylique 
 author: "briareos"
 pubDate: 2006-05-15T19:10:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 1762

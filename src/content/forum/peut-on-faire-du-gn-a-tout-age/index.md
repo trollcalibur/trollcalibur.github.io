@@ -4,6 +4,7 @@ description: "Peut-on faire du GN à tout âge ? Mineurs, accord des parents, as
 author: "Golum"
 pubDate: 2003-04-07T15:49:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 3
   type: forum

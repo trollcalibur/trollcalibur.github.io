@@ -4,6 +4,7 @@ description: "Armure japonaise d'ashigaru (hatamaki) en lino pour le GN : pièce
 author: "Katz"
 pubDate: 2008-03-19T22:45:00+01:00
 category: "Armures"
+rubrique: armures
 legacy:
   nodeId: 7305
   type: article

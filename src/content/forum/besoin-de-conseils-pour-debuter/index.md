@@ -4,6 +4,7 @@ description: "Débuter en GN médiéval fantastique : budget, personnage, armure
 author: "khorne95"
 pubDate: 2014-04-05T19:21:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 7799
   type: forum

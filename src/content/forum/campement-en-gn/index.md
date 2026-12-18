@@ -4,6 +4,7 @@ description: "Campement de GN : camoufler une tente du commerce, tonnelles, tent
 author: "sylicer"
 pubDate: 2004-06-15T17:22:00+02:00
 category: "Intendance"
+rubrique: camp-decors
 featured: true
 legacy:
   nodeId: 213

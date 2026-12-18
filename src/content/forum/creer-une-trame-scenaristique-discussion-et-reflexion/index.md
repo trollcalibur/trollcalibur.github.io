@@ -4,6 +4,7 @@ description: "Discussion sur la création d'une trame de scénario de GN : unive
 author: "Tilleul"
 pubDate: 2009-10-14T20:28:00+02:00
 category: "Personnages & Scenarii"
+rubrique: organiser-un-gn
 legacy:
   nodeId: 4898
   type: forum

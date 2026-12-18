@@ -4,6 +4,7 @@ description: "Ce qui distingue le GN du spectacle médiéval, de la murder party
 author: "Golum"
 pubDate: 2003-04-07T22:00:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 10
   type: forum

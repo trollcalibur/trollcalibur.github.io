@@ -4,6 +4,7 @@ description: "Premières questions sur le GN : PJ et PNJ, pluie, allergie aux ma
 author: "AuFilduGN"
 pubDate: 2003-02-14
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 ---
 Quelques généralités concernant le Grandeur nature ; utiles si vous n’avez pas encore vécu votre premier jeu...
 

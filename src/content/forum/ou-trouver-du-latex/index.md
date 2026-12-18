@@ -4,6 +4,7 @@ description: "Où trouver du latex pour les armes de GN, et ses substituts Sikaf
 author: "sylicer"
 pubDate: 2005-02-16T14:34:00+01:00
 category: "Outils Materiaux & Produits"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 597

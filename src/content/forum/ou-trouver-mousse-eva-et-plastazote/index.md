@@ -4,6 +4,7 @@ description: "Où trouver de la mousse EVA, de l'évazote et du plastazote pour 
 author: "sylicer"
 pubDate: 2004-10-29T14:17:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 424

@@ -1,0 +1,58 @@
+---
+// Encadré « Série … » sous le titre d'un article qui fait partie d'une série (champ `serie`, voir src/series.ts).
+// L'article lu est en vert gras, signalé par une flèche (choix de Golum du 18/12/2026).
+import type { CollectionEntry } from 'astro:content';
+import { serie } from '../series';
+import { displayTitle } from '../utils';
+
+interface Props {
+	article: CollectionEntry<'blog'>;
+	articles: CollectionEntry<'blog'>[]; // articles de la série, dans l'ordre
+}
+const { article, articles } = Astro.props;
+---
+
+{article.data.serie && articles.length > 1 && (
+	<aside class="serie" data-pagefind-ignore>
+		<strong>Série « {serie(article.data.serie).nom} » ({articles.length} articles)</strong>
+		<ol>
+			{articles.map((a) =>
+				a.id === article.id ? (
+					<li class="ici" aria-current="page">
+						{displayTitle(a.data)} <span aria-hidden="true">←</span>
+					</li>
+				) : (
+					<li>
+						<a href={`/blog/${a.id}/`}>{displayTitle(a.data)}</a>
+					</li>
+				),
+			)}
+		</ol>
+	</aside>
+)}
+
+<style>
+	.serie {
+		margin: 0 0 1.8em;
+		padding: 1em 1.4em;
+		background: var(--pierre-2);
+		border: 1px solid var(--bordure);
+		border-radius: 6px;
+		font-family: var(--font-texte);
+		font-size: 0.95em;
+	}
+	ol {
+		margin: 0.4em 0 0;
+		padding-left: 1.4em;
+	}
+	li {
+		margin: 0.3em 0;
+	}
+	.ici {
+		color: var(--vert);
+		font-weight: 700;
+	}
+	.ici span {
+		font-size: 1.2em;
+	}
+</style>

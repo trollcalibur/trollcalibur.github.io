@@ -4,6 +4,7 @@ description: "Faut-il apprendre son rôle par cœur en GN ? Improvisation, prép
 author: "Golum"
 pubDate: 2003-04-07T15:51:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 4
   type: forum

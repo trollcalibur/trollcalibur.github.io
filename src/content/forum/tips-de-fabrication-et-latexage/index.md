@@ -4,6 +4,7 @@ description: "Astuces de fabrication et de latexage des armes de GN : outils de 
 author: "Tiksam"
 pubDate: 2014-10-31T12:43:00+01:00
 category: "Armes"
+rubrique: armes
 legacy:
   nodeId: 7912
   type: forum

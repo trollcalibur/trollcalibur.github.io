@@ -4,6 +4,7 @@ description: "Flora partage les scans de ses enluminures (lettrines gothiques, r
 author: "Flora"
 pubDate: 2013-01-27T13:33:00+01:00
 category: "Accessoires"
+rubrique: accessoires-de-jeu
 legacy:
   nodeId: 7391
   type: forum

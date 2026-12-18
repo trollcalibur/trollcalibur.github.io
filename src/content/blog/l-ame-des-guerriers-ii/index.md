@@ -3,6 +3,7 @@ title: "L’âme des guerriers - II -"
 description: "Escrime adaptée au GN : position de garde, distance de combat, parades prime à quarte, feintes, combat à plusieurs, contre bouclier et contre bâton."
 author: "AuFilduGN"
 rubrique: jouer-en-gn
+serie: ame-des-guerriers
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-05-07
 ---

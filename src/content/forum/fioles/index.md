@@ -4,6 +4,7 @@ description: "Fioles de GN pour potions de soin ou de poison : où les trouver, 
 author: "sylicer"
 pubDate: 2004-07-07T17:06:00+02:00
 category: "Accessoires"
+rubrique: accessoires-de-jeu
 featured: true
 legacy:
   nodeId: 251

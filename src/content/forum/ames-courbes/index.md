@@ -4,6 +4,7 @@ description: "Âmes courbes pour cimeterres et katanas de GN : lame droite désa
 author: "Sheppy"
 pubDate: 2005-02-17T12:15:00+01:00
 category: "Outils Materiaux & Produits"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 603

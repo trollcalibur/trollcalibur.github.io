@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { IDS_RUBRIQUES } from './rubriques';
+import { IDS_SERIES } from './series';
 
 // Trace de l'ancien site Drupal (numéro, type et titre du contenu d'origine)
 const legacy = z
@@ -18,6 +19,8 @@ const blog = defineCollection({
 			author: z.string(),
 			// Rubrique (identifiant, voir src/rubriques.ts) : obligatoire, une seule par article
 			rubrique: z.enum(IDS_RUBRIQUES),
+			// Série (identifiant, voir src/series.ts) : facultatif, pour les articles qui se suivent
+			serie: z.enum(IDS_SERIES).optional(),
 			description: z.string(),
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
@@ -47,6 +50,8 @@ const forum = defineCollection({
 		pubDate: z.coerce.date(),
 		// Rubrique de l'ancien forum (ex. « FAQ du GN »)
 		category: z.string().optional(),
+		// Rubrique des articles la plus proche (voir src/rubriques.ts) : relie le fil aux articles du même sujet
+		rubrique: z.enum(IDS_RUBRIQUES).optional(),
 		// Résumé soigné (ancien « [RESUM] ») ; pas de signe visible pour l'instant
 		featured: z.boolean().optional(),
 		legacy,

@@ -4,6 +4,7 @@ description: "Discussion sur la création de personnages joueurs en GN : contrai
 author: "Tilleul"
 pubDate: 2011-07-07T11:18:00+02:00
 category: "Personnages & Scenarii"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 6381
   type: forum

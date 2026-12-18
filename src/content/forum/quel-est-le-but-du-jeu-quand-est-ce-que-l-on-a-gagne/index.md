@@ -4,6 +4,7 @@ description: "Quel est le but d'un GN et quand a-t-on gagné ? Jouer son rôle, 
 author: "Golum"
 pubDate: 2003-04-07T15:52:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 5
   type: forum

@@ -4,6 +4,7 @@ description: "Quelle place pour les combats en GN ? Combat beau et théâtral, r
 author: "Rohirim"
 pubDate: 2008-06-10T17:44:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 3872
   type: forum

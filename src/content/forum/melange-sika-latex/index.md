@@ -4,6 +4,7 @@ description: "Mélanger Sikafill et latex pour revêtir les armes en mousse de G
 author: "Sheppy"
 pubDate: 2004-10-02T00:35:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 391

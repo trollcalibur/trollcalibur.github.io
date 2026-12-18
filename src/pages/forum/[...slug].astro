@@ -1,8 +1,10 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
+import ALireAussi from '../../components/ALireAussi.astro';
 import Comments from '../../components/Comments.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
 import { jsonLdForum } from '../../jsonld';
+import { articlesPourFil } from '../../liens';
 import { displayTitle, vignette } from '../../utils';
 
 export async function getStaticPaths() {
@@ -28,6 +30,8 @@ const jsonLd = jsonLdForum({
 	body: thread.body,
 	reponses,
 });
+// Articles de la même rubrique (src/liens.ts), affichés avant les réponses
+const articlesLies = articlesPourFil(thread, await getCollection('blog'), await getCollection('forum'));
 const kicker = ['Archives du forum', thread.data.category].filter(Boolean).join(' · ');
 ---
 
@@ -39,5 +43,6 @@ const kicker = ['Archives du forum', thread.data.category].filter(Boolean).join(
 	jsonLd={jsonLd}
 >
 	<Content />
+	<ALireAussi titre="Articles sur le même sujet" articles={articlesLies} dansArticle />
 	<Comments collection="forum" slug={thread.id} heading="Réponses" />
 </BlogPost>

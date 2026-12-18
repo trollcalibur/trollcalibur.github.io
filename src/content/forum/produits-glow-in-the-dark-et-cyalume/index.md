@@ -4,6 +4,7 @@ description: "Bâtons lumineux glow in the dark et cyalume en GN : toxicité, us
 author: "sylicer"
 pubDate: 2004-12-10T22:53:00+01:00
 category: "Outils Materiaux & Produits"
+rubrique: accessoires-de-jeu
 featured: true
 legacy:
   nodeId: 466

@@ -4,6 +4,7 @@ description: "Thermoformage et vacuum forming du plastique pour armures et acces
 author: "briareos"
 pubDate: 2007-12-24T09:48:00+01:00
 category: "Outils Materiaux & Produits"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 3306

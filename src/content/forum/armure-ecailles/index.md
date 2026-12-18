@@ -4,6 +4,7 @@ description: "Armure d'écailles pour le GN : ressources, patrons, écailles en 
 author: "sylicer"
 pubDate: 2005-06-13T19:33:00+02:00
 category: "Metal"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 922

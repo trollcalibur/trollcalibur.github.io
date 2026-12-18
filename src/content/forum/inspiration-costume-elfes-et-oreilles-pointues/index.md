@@ -4,6 +4,7 @@ description: "Inspiration pour costumes d'elfes de GN : rôles, couleurs, vêtem
 author: "sylicer"
 pubDate: 2006-10-09T21:01:00+02:00
 category: "Costumes"
+rubrique: costumes-couture
 featured: true
 legacy:
   nodeId: 2216

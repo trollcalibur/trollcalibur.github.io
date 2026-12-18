@@ -4,6 +4,7 @@ description: "Pas-à-pas d’un chemisier pseudo-victorien pour le GN à partir 
 author: "Saki"
 pubDate: 2010-03-25T16:48:00+01:00
 category: "Costumes"
+rubrique: costumes-couture
 legacy:
   nodeId: 5222
   type: forum

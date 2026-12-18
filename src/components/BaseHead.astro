@@ -43,7 +43,7 @@ const imagePropre = image !== undefined;
 
 // L'image d'aperçu complète les données structurées des contenus qui n'ont pas d'image propre
 const ajouterImage = (e: Record<string, unknown>) =>
-	imagePropre && !('image' in e) && !['WebSite', 'Organization'].includes(String(e['@type']))
+	imagePropre && !('image' in e) && !['WebSite', 'Organization', 'BreadcrumbList'].includes(String(e['@type']))
 		? { ...e, image: ogImage.url.href }
 		: e;
 const donnees = jsonLd && (Array.isArray(jsonLd) ? jsonLd.map(ajouterImage) : ajouterImage(jsonLd));

@@ -4,6 +4,7 @@ description: "Qu'est-ce que le GN ? La communauté cherche une définition du je
 author: "Golum"
 pubDate: 2003-04-07T15:48:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 2
   type: forum

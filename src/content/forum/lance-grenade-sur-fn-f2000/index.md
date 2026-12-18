@@ -4,6 +4,7 @@ description: "Lance-grenade sous une réplique airsoft FN F2000 : fabrication d'
 author: "Tiksam"
 pubDate: 2008-02-23T19:30:00+01:00
 category: "Airsoft"
+rubrique: armes
 legacy:
   nodeId: 3439
   type: forum

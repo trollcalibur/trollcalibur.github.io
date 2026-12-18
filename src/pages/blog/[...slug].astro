@@ -1,10 +1,14 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
+import ALireAussi from '../../components/ALireAussi.astro';
 import Comments from '../../components/Comments.astro';
+import DansLeForum from '../../components/DansLeForum.astro';
+import EncadreSerie from '../../components/EncadreSerie.astro';
 import Licence from '../../components/Licence.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
 import { rubrique, urlRubrique } from '../../rubriques';
-import { jsonLdArticle } from '../../jsonld';
+import { jsonLdArticle, jsonLdFilAriane } from '../../jsonld';
+import { aLireAussi, articlesSerie, filsPourArticle } from '../../liens';
 import { displayTitle, vignette } from '../../utils';
 
 export async function getStaticPaths() {
@@ -19,8 +23,20 @@ type Props = CollectionEntry<'blog'>;
 const post = Astro.props;
 const { Content } = await render(post);
 const chemin = `/blog/${post.id}/`;
-const jsonLd = jsonLdArticle({ chemin, ...post.data, title: displayTitle(post.data) });
 const rubriqueArticle = { nom: rubrique(post.data.rubrique).nom, url: urlRubrique(post.data.rubrique) };
+const jsonLd = [
+	jsonLdArticle({ chemin, ...post.data, title: displayTitle(post.data) }),
+	jsonLdFilAriane([
+		{ nom: 'Articles', chemin: '/blog/' },
+		{ nom: rubriqueArticle.nom, chemin: rubriqueArticle.url },
+		{ nom: displayTitle(post.data) },
+	]),
+];
+
+// Maillage interne (src/liens.ts)
+const articles = await getCollection('blog');
+const fils = await getCollection('forum');
+const serie = articlesSerie(post, articles);
 ---
 
 <BlogPost
@@ -38,6 +54,11 @@ const rubriqueArticle = { nom: rubrique(post.data.rubrique).nom, url: urlRubriqu
 	)}
 	{post.data.license && <Licence author={post.data.author} license={post.data.license} />}
 	<Comments collection="blog" slug={post.id} />
+	<EncadreSerie slot="entete" article={post} articles={serie} />
+	<Fragment slot="apres">
+		<DansLeForum fils={filsPourArticle(post, articles, fils)} />
+		<ALireAussi titre="À lire aussi" articles={aLireAussi(post, articles, fils)} />
+	</Fragment>
 </BlogPost>
 
 <style>

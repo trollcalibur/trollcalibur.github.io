@@ -4,6 +4,7 @@ description: "Fabriquer une rondache, bouclier rond de GN : taille, poignées, u
 author: "sylicer"
 pubDate: 2004-10-02T13:43:00+02:00
 category: "Boucliers"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 561

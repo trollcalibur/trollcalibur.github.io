@@ -4,6 +4,7 @@ description: "Baudriers et fourreaux pour épées de GN : définitions, système
 author: "sylicer"
 pubDate: 2005-01-05T14:46:00+01:00
 category: "Accessoires"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 507

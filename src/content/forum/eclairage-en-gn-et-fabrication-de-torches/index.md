@@ -4,6 +4,7 @@ description: "S'éclairer en GN sans lampe de poche anachronique : lampes LED ca
 author: "sylicer"
 pubDate: 2004-07-26T10:22:00+02:00
 category: "Intendance"
+rubrique: camp-decors
 featured: true
 legacy:
   nodeId: 308

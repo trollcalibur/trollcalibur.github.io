@@ -4,6 +4,7 @@ description: "Bottes de GN : côté historique, bottes du commerce à customiser
 author: "sylicer"
 pubDate: 2004-07-15T17:06:00+02:00
 category: "Costumes"
+rubrique: costumes-couture
 featured: true
 legacy:
   nodeId: 266

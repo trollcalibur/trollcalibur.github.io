@@ -69,6 +69,18 @@ export const jsonLdArticle = (a: {
 	...(a.license === 'CC BY-NC-SA 4.0' && { license: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr' }),
 });
 
+// Fil d'Ariane d'un article (« Articles › Rubrique › titre », déjà affiché au-dessus du titre)
+export const jsonLdFilAriane = (etapes: { nom: string; chemin?: string }[]): Entite => ({
+	'@context': 'https://schema.org',
+	'@type': 'BreadcrumbList',
+	itemListElement: etapes.map((e, i) => ({
+		'@type': 'ListItem',
+		position: i + 1,
+		name: e.nom,
+		...(e.chemin && { item: url(e.chemin) }),
+	})),
+});
+
 // Fil des archives du forum : premier message + réponses
 export const jsonLdForum = (f: {
 	chemin: string;

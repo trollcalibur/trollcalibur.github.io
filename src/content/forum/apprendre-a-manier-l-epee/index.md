@@ -4,6 +4,7 @@ description: "Apprendre à manier l'épée en GN : trouver quelqu'un pour enseig
 author: "MissUndomiel."
 pubDate: 2007-04-12T13:40:00+02:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 2795
   type: forum

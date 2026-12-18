@@ -4,6 +4,7 @@ description: "Où trouver des joncs de fibre de verre pour l'âme des armes de G
 author: "sylicer"
 pubDate: 2004-10-01T23:21:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 390

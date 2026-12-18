@@ -4,6 +4,7 @@ description: "Garde, pommeau et fusée d'une arme de GN : mousse latexée ou ren
 author: "sylicer"
 pubDate: 2005-08-05T20:10:00+02:00
 category: "Armes"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 1056

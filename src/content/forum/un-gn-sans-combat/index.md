@@ -4,6 +4,7 @@ description: "Un GN peut-il se passer de combat ? Époques, contextes et scénar
 author: "Lyse"
 pubDate: 2011-03-12T22:13:00+01:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 6087
   type: forum

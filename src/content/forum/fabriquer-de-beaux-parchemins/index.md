@@ -4,6 +4,7 @@ description: "Vieillir du papier pour faire des parchemins de GN : café, thé, 
 author: "AuFilduGN"
 pubDate: 2003-03-22
 category: "Accessoires"
+rubrique: accessoires-de-jeu
 ---
 Une petite recette agrémentée de quelques trucs bien utiles pour faire de jolis parchemins
 

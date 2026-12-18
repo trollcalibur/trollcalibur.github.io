@@ -4,6 +4,7 @@ description: "L'assurance en GN : responsabilité des organisateurs et des joueu
 author: "Isilnor"
 pubDate: 2005-07-14T21:31:00+02:00
 category: "FAQ du GN"
+rubrique: organiser-un-gn
 legacy:
   nodeId: 1055
   type: forum

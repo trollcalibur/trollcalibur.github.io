@@ -4,6 +4,7 @@ description: "Décorer la poignée d'une arme de GN : cuir, grip de raquette, sc
 author: "sylicer"
 pubDate: 2004-08-12T11:08:00+02:00
 category: "Armes"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 327

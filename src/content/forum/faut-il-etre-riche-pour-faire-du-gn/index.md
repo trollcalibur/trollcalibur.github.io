@@ -4,6 +4,7 @@ description: "Faut-il être riche pour faire du GN ? Débuter avec peu, costumes
 author: "Anonyme"
 pubDate: 2005-03-14T19:23:00+01:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 655
   type: forum

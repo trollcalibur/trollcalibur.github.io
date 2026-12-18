@@ -4,6 +4,7 @@ description: "Les attaques à mains nues sont-elles sûres en GN ? Retours d'exp
 author: "Tilleul"
 pubDate: 2011-08-02T12:03:00+02:00
 category: "Regles & Organisation"
+rubrique: regles-aides-de-jeu
 legacy:
   nodeId: 6476
   type: forum

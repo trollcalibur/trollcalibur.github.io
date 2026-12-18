@@ -1,6 +1,7 @@
 ---
 title: "L'arc de GN"
 description: "L'arc de GN : liens d'archerie, fabrication d'un arc, puissance tolérée en GN, achat d'arcs recurve ou primitifs et réglage de la corde."
+rubrique: armes
 author: "sylicer"
 pubDate: 2005-12-01T22:24:00+01:00
 featured: true

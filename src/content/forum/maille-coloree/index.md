@@ -4,6 +4,7 @@ description: "Colorer une cotte de mailles : métaux colorés ou anodisés, anod
 author: "Sheppy"
 pubDate: 2004-07-08T15:41:00+02:00
 category: "Cottes de Mailles"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 255

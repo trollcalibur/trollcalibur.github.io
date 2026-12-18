@@ -4,6 +4,7 @@ description: "Glossaire des outils et produits du fabricant d'accessoires de GN,
 author: "Sheppy"
 pubDate: 2004-07-13T12:22:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: accessoires-de-jeu
 featured: true
 legacy:
   nodeId: 264

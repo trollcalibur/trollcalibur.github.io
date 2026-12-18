@@ -4,6 +4,7 @@ description: "Entre GN et reconstitution historique : SCA, GN historiques et exi
 author: "Skilgannon"
 pubDate: 2012-12-06T22:48:00+01:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 7308
   type: forum

@@ -4,6 +4,7 @@ description: "Où trouver du cuir pour le GN : mégisseries, grossistes, Emmaüs
 author: "sylicer"
 pubDate: 2005-04-12T21:55:00+02:00
 category: "Outils Materiaux & Produits"
+rubrique: travail-du-cuir
 featured: true
 legacy:
   nodeId: 728

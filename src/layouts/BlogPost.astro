@@ -141,11 +141,13 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 						</div>
 						<h1>{title}</h1>
 					</div>
+					<slot name="entete" />
 					<div class="contenu">
 						<slot />
 					</div>
 				</div>
 			</article>
+			<slot name="apres" />
 		</main>
 		<Footer />
 	</body>

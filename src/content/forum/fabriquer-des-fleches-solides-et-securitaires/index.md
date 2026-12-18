@@ -4,6 +4,7 @@ description: "Fabriquer des flèches de GN solides et sécuritaires : techniques
 author: "sylicer"
 pubDate: 2005-08-05T20:24:00+02:00
 category: "Armes de Lancer & de Tir"
+rubrique: armes
 featured: true
 legacy:
   nodeId: 1057

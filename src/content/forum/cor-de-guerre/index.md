@@ -4,6 +4,7 @@ description: "Fabriquer un cor de guerre pour le GN : obtenir une corne, la nett
 author: "Sheppy"
 pubDate: 2004-06-30T12:36:00+02:00
 category: "Accessoires"
+rubrique: accessoires-de-jeu
 featured: true
 legacy:
   nodeId: 238

@@ -4,6 +4,7 @@ description: "Comment graver un texte fin sur des tablettes en plâtre pour un G
 author: "Tilleul"
 pubDate: 2010-03-09T12:15:00+01:00
 category: "Accessoires"
+rubrique: accessoires-de-jeu
 legacy:
   nodeId: 5185
   type: forum

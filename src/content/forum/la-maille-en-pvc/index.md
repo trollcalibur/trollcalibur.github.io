@@ -4,6 +4,7 @@ description: "Cotte de maille en PVC pour le GN : découper le tuyau en anneaux,
 author: "Sheppy"
 pubDate: 2004-05-07T01:01:00+02:00
 category: "Cottes de Mailles"
+rubrique: armures
 featured: true
 legacy:
   nodeId: 157

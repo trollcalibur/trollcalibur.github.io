@@ -4,6 +4,7 @@ description: "Équipement de base pour un premier GN : costume, braies, accessoi
 author: "Morigana"
 pubDate: 2012-01-31T15:27:00+01:00
 category: "FAQ du GN"
+rubrique: jouer-en-gn
 legacy:
   nodeId: 6830
   type: forum

@@ -4,6 +4,7 @@ description: "Pourquoi si peu de joueuses en GN et en jeu de rôle ? Synthèse e
 author: "sylicer"
 pubDate: 2004-10-04T22:46:00+02:00
 category: "Divers"
+rubrique: regards-sur-le-gn
 featured: true
 legacy:
   nodeId: 398

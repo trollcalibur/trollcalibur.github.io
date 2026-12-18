@@ -3,6 +3,7 @@ title: "L’âme des guerriers - I -"
 description: "Plaidoyer pour le combat roleplay en GN : jouer la peur, prendre son temps, jouer ses blessures, se séparer après chaque touche, avec le débat des joueurs."
 author: "AuFilduGN"
 rubrique: jouer-en-gn
+serie: ame-des-guerriers
 license: "CC BY-NC-SA 4.0"
 pubDate: 2003-04-28
 ---
