@@ -23,7 +23,7 @@ const { titre, articles, dansArticle = false } = Astro.props;
 					<a class="carte" href={`/blog/${a.id}/`}>
 						<div class="img">
 							{image ? (
-								<Image src={image} alt="" width={340} height={255} fit="cover" />
+								<Image src={image} alt={displayTitle(a.data)} width={340} height={255} fit="cover" />
 							) : (
 								<span class="sans-image" aria-hidden="true">⚒</span>
 							)}

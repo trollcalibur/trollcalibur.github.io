@@ -15,7 +15,7 @@ const image = vignette(post);
 <a class="carte" href={`/blog/${post.id}/`}>
 	<div class="img">
 		{image ? (
-			<Image src={image} alt="" width={480} height={300} fit="cover" />
+			<Image src={image} alt={displayTitle(post.data)} width={480} height={300} fit="cover" />
 		) : (
 			<span class="sans-image" aria-hidden="true">⚒</span>
 		)}

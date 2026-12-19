@@ -115,7 +115,7 @@ const rubrique = rubriques[Astro.url.pathname.split('/').filter(Boolean)[0] ?? '
 		<main>
 			<article data-pagefind-body data-pagefind-filter={rubrique ? `rubrique:${rubrique}` : undefined}>
 				<div class="hero-image">
-					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
+					{heroImage && <Image width={1020} height={510} src={heroImage} alt={title} />}
 				</div>
 				<div class="prose pierre">
 					<div class="title">
