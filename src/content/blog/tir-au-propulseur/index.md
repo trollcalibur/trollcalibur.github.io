@@ -2,6 +2,7 @@
 title: "Tir au propulseur"
 description: "Le propulseur préhistorique en GN : propulseurs mâle et femelle, tenue du javelot, modèle facile à faire avec une planche, idées de jeu et de compétition."
 author: "briareos"
+license: "CC BY-NC-SA 4.0"
 rubrique: armes
 pubDate: 2011-07-28T23:24:00+02:00
 legacy:

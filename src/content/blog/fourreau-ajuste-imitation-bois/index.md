@@ -2,6 +2,7 @@
 title: "Fourreau ajusté imitation bois"
 description: "Fourreau en mousse imitation bois ajusté à la lame, sans couture : bandes d'evazote collées autour de la lame pour simuler les veines, peinture au latex."
 author: "briareos"
+license: "CC BY-NC-SA 4.0"
 rubrique: armes
 pubDate: 2013-09-06T22:12:00+02:00
 legacy:
