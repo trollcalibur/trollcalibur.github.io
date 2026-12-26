@@ -1,0 +1,212 @@
+[
+	{
+		"id": 77170,
+		"author": "Arphyss",
+		"date": "2012-08-16T12:18:00+02:00",
+		"text": "je mettrais du cuir entre chaque couche de mousse, et encore une bande de cuir dans la courbure concave, recouverte d'une fine bande de mousse.\n\nAprès, comme c'est de toute façon la partie arrondie qui va frapper et qui va plier, j'hésiterais pas trop à mettre plus de DIP que d'habitude dans les couches de latex ; un pied de biche c'est pas très épais, donc la mousse va de toute façon plier un max."
+	},
+	{
+		"id": 77172,
+		"author": "Tilleul",
+		"date": "2012-08-16T17:33:00+02:00",
+		"text": "Ce topic tombe bien, ca fait un petit temps que je pense à faire un pied de biche mais je reste coincé pour  deux raison:\n\nJe n'arrive pas à jauger l'épaisseur minimum acceptable de mousse, le cuir est une bonne idée mais est ce que ca ne rigidifiera pas encore plus le tout ? Rajouter du dip, ca signifie aussi augmenter la rigidité de l'arme.  Sur l'extrémité sans fibre de verre ca devrait passer sans probleme  mais je suis sur que l'orga vérifiera aussi la dureté du \"manche\" ou se trouve la fdv. (En belgique, ils sont assez strict sur les check d'armes)\n\nJ'ai le même problème avec les batons fins (canne par exemple), la mousse est trop fine et on sent trop la fibre de verre. J'ai pensé utiliser du profilé mais ca devient trop flexible. J'envisage d' utiliser un jonc de fibre de carbone  fin.\n\nJe coince aussi sur l'aspect arrondi de l'arme , comment obtenir un une forme cylindrique  ou octogonale correcte (j'arrive pas à avoir un rendu satisfaisant en utilisant la ponceuse à bande, encore moin au dremel) Y a t'il des \"trucs\" ou c'est le coup de main à prendre (maudit soit la sculpture soustractive :) )"
+	},
+	{
+		"id": 77173,
+		"author": "briareos",
+		"date": "2012-08-16T18:58:00+02:00",
+		"text": "je peux proposer ma solution perso dans ce cas :\n\nune ame en évazote haute densitée (100 à 120 kg le m3)pour la rigiditée et une couche de plastazote à 40 kg le m3 par dessus. des renforts textile interne augment la résilience et aide la structure à ne pas se déformer au repos sous son poids. si l'arme est full mousse, elle est totalement secure, mais elle aura du mal à parer les coups d'épée (pas grave si c'est pour taper sur du zombie !)\n\non peut aussi mettre une âme en fibre de verre dans la partie rectiligne et ne placer l'évazote haute densité que dans le crochet.\n\npour la forme octogonale à la ponceuse à bande, ce b'est pourtant pas très complexe. il suffit de prévoir la largeur des profil de mousse pour qu'une fois collés et assemblé, le sandwitch de mousse ai une section carrée. ensuite on fait une bande de papier de la largeur d'une face d'octogone et on se sert de ce gabari pour délimiter 8 arrêtes des faces de l'octogones en appliquant 4 fois ce gabari sur le centre de chaque face du sandwitch de mousse.\n\nexemple : 3 couches de mousse de 1 cm d'épaisseur assemblés font environ 3 cm. le rayon (du cercle inscrit dans ) cet octogone est donc de 1, 5 cm (soit \"R\") et la longueur d'un segment d'octogone (soit \"a\") est environ a=R/1, 2071 , soit a=1,5/1,2071= 1,24 cm environ.\n\nune fois que les arrêtes sont tracées, il suffit d'abraser les 4 coins du sandwitch de mousse en se servant du tracé des arrêtes comme repère, en tenant le sanwitch de mousse à 45° par rapport à la ponceuse à bande. ça marche ayssi avec une lame de cuter ou une lame de rasoir (pensez aux gants anticoupure dans ce cas) : on inssère la lame à 45° et on suitle tracé de 2 arrêtes en m^me temps.\n\npour les fractions de cercles (il y a toujours moyen de résumer un morceau de courbe d'arme en plusieurs fraction de cercles) , c'est assez simple. on dessine la forme courbe souhaitée sur un papier ou un carton finà l'aide d'un compas. une fois déterminé le rayon extérieur, on trace le tracé extérieur, puis on retranche la largeur (3 cm dans l'exemple précédent) au rayon du compas. Pour 2 des faces, on obtient le gabari en rétrécissant le rayon du compas de 1,24 cm pour le tracé extérieur et en l'augmentant de 1,24 cm pour le tracé intérieur. les 2 autres faces , le gabari tracé pour la partie rectiligne suffit."
+	},
+	{
+		"id": 77174,
+		"author": "Tilleul",
+		"date": "2012-08-16T19:40:00+02:00",
+		"text": "Merci pour les info, tu utilises quoi comme textile ? Du coton ? (J'utilise souvent des compresses)\n\nPour la forme octogonale, c'est vrai que c'est tout con de partir d'un carré ;)\n\nMerci pour ces conseils, je me rend compte que je veux faire compliquer  alors que les solutions sont simples et similaires à celle des  épées."
+	},
+	{
+		"id": 77175,
+		"author": "briareos",
+		"date": "2012-08-16T19:48:00+02:00",
+		"text": "de la toile coton, bien solide et rigide.\n\nje vois pas bien l'intérêtde gaze médicale dans ce cas.\n\npour la partie en courbe en courbe, on peut aussi faire un sandwitch de mousse sans tissu de renfort  à cet endroit, puis chauffer , puis en rouler autour d'un poteau pour thermoformer la courbe."
+	},
+	{
+		"id": 77177,
+		"author": "Eowyn",
+		"date": "2012-08-16T21:42:00+02:00",
+		"text": "OK donc a priori, un renfort en cuire ou tissus dans la partie arrondie, et/ou une âme en mousse plus dense et ça devrait tenir.\n\nMoi perso pour la partie arrondie, je pensais simplement découper la mousse de cette forme. En gros je prend ma plaque de mousse, je dessine la silhouette du pied de biche \"de profil\" dessus, et je découpe. Ainsi j'ai la forme arrondie, sans me prendre la tête à devoir la courber par après.\n\nEncore une petite question, je profite, si on part dans l'hipothèse d'un diamètre de 3cm comme pour ton exemple (ça fait déjà du gros pied de biche, mais je pense qu'il faudra bien ça pour pas sentir l'âme...) L'âme en fibre de verre, quel diamètre dans l'idéal? Je pense à 4 ou 5mm ça parrait raisonable?"
+	},
+	{
+		"id": 77178,
+		"author": "briareos",
+		"date": "2012-08-16T22:00:00+02:00",
+		"text": "> OK donc a priori, un renfort en cuire ou tissus dans la partie arrondie, et/ou une âme en mousse plus dense et ça devrait tenir.\n\nah, bah non., du cuir ou du tissu sans une âme en mousse haute densité, ça va pendouiller.\n\n> Moi perso pour la partie arrondie, je pensais simplement découper la mousse de cette forme. En gros je prend ma plaque de mousse, je dessine la silhouette du pied de biche \"de profil\" dessus, et je découpe. Ainsi j'ai la forme arrondie, sans me prendre la tête à devoir la courber par après.\n\nla suggestion de thermoformage c'était pour faciliter la taille des facette préalable.\n\n>  L'âme en fibre de verre, quel diamètre dans l'idéal? Je pense à 4 ou 5mm ça parrait raisonable?\n\nnon, il te faut au moins du 10 mm en fibre de verre ou du 8 mm en fibre de carbone."
+	},
+	{
+		"id": 77179,
+		"author": "Eowyn",
+		"date": "2012-08-16T22:04:00+02:00",
+		"text": "Ok donc l'âme en mousse haute densité c'était pas une option. Je note.\n\nMais 8mm en fibre de carbon avec un diamètre total de l'arme de seulement 3cm ça suffira comme couche de mousse pour pas sentir l'âme?"
+	},
+	{
+		"id": 77180,
+		"author": "Tilleul",
+		"date": "2012-08-16T22:57:00+02:00",
+		"text": "J'ai commencé le tracé dans du tapis de sol décathlon haute densité , je devrai etre à même de poster des photos ce weekend."
+	},
+	{
+		"id": 77215,
+		"author": "Eowyn",
+		"date": "2012-08-19T23:10:00+02:00",
+		"text": "Moi je vais achter tout le matos cette semaine et je m'y mets ce weekend. Je mettrai des photos si j'arrive a quelque chose.\n\nTilleul, tu pars sur quoi comme ratio diamètre de l'âme/diamètre total de l'arme?"
+	},
+	{
+		"id": 77223,
+		"author": "Tilleul",
+		"date": "2012-08-20T08:50:00+02:00",
+		"text": "Je te réponds ce soir et je met les photos en ligne si tout va bien. Je vais partir sur un petit jonc en fibre de carbone pour la partie inférieure de l'arme."
+	},
+	{
+		"id": 77261,
+		"author": "Eowyn",
+		"date": "2012-08-22T08:44:00+02:00",
+		"text": "ça avance ton pied de biche? Je suis impatiente de voir ce que ça donne.\n\nJ'avoue que j'attend un peu tes retours avant de me lancer, car tu as plus d'expériences que moi sur le sujet. En tous cas si tu as des conseils à me donner ou des avertissements sur des points qui te posent problème, je suis preneuse.\n\nJe fais un peu mon parasite sur ce coup là c'est vrai, mais ça m'ennuierai d'aller acheter tout mon matos pour m'entendre dire une fois fini \"Mais non! C'est pas ça qu'il fallait utiliser! C'est pas comme ça qu'il fallait le faire!\"\n\nParce que là où je doute encore, c'est sur l'épaisseur de la mousse que je dois acheter... Je pense prendre du 1cm d'épais, ce qui me fera soit un pied de biche de 2cm soit de 3cm (l'un me parrait un peu petit, et l'autre un peu gros). Pour l'âme, j'espère trouver un jonc de carbon de 8mm comme me l'a conseillé briareos."
+	},
+	{
+		"id": 77262,
+		"author": "Tilleul",
+		"date": "2012-08-22T09:58:00+02:00",
+		"text": "Pas de souci, ce forum est la pour ca. Ce n'est pas être un parasite que de se renseigner avant de dépenser de l'argent en matière première.    J'ai pas tant d'expérience que ça dans la fabrication d'arme en latex, on peut sans doute apprendre beaucoup de mes erreurs :p.   Donc attend les remarques des autres sur mon travail avant de t'en inspirer.      Voila ce que cela donne pour l'instant:\n\n   J'ai enfin réussi à transférer les photos (imageshack déconne de ces temps ci) Bon la qualité est pas top, j'ai du les prendre de nuit et à faible éclairage.\n\n*\\[image indisponible : img1064ot.jpg\\]*\n\n*\\[image indisponible : img1066vk.jpg\\]*\n\n*\\[image indisponible : img1060n.jpg\\]*\n\nElle est composée de deux couche de plastazote 1cm et 33 kg m2 et d'une couche d'un cm de plastazote haute densité du tapis de sol décathlon. Il fait 3 cm de largeur pour  56 cm. Je vais y insérer un fin  jonc en fibre de carbone de  35 cm de longueur pour 8 mm de largeur.     Les renforts en tissu sont encore à coudre et à encoller.\n\nAu fait, j'entend beaucoup parler de certaines armes style rapière faites par des artisans pro avec des tubes de fibre de verre. Je suis assez étonné qu'on utilise ce matériau mais on me jure par tout les grands dieux que ce type d'ame est assez solide pour autant qu'on prenne des tubes de bonne qualité. Je reste sceptique, quelqu'un à des infos la dessus ?"
+	},
+	{
+		"id": 77265,
+		"author": "orion",
+		"date": "2012-08-22T11:39:00+02:00",
+		"text": "pour tes questions de tubes et de joncs :\n\nà masses égales, le tube est d'un diametre plus élevé que le jonc (ouais, un tube c'est creux !)\n\nle tube est TRES sensible a l'ecrasement, contrairement au jonc qui n'en a rien a secouer\n\npour les contraintes longitudinales (estoc) :\na masse égale, le comportement est identique\na diametre égal, le jonc est plus résistant et fléchira moins\n\npour une flexion :\nà masse égale, le tube est plus résistant puisque diametre plus important.\na diametre exterieur égal, le comportement est le meme\n\nbon, en clair, tube et jonc ca depend totalement de l'utilisation, mais le tube a le gros defaut de pas supporter d'etre écrasé\n\n comme on sait jamais ce qui va arriver a notre arme ni quel est l'etat de la fibre dans l'arme, vaut mieux éviter le tube"
+	},
+	{
+		"id": 77267,
+		"author": "briareos",
+		"date": "2012-08-22T12:18:00+02:00",
+		"text": "concernant le comportement mécanique d'un tube par rapport à un jonc, je ne suis pas d'accord : à poids égal, le tube est 4 fois plus résistant à l'écrasement longitudinal que le jonc. le tube est largement suffisant pour un usage \"normal\" (parade d'une autre arme de GN)... évidement le tube peut ne pas résister à une voiture qui roule sur l'épée ou à du savatage de mur en béton, ou à un gros bill en armure qui marche dessus.\n\n@Tilleul : tu ne met pas de renfort en tissu entre tes couches ? juste sur la pointe ?"
+	},
+	{
+		"id": 77269,
+		"author": "Tilleul",
+		"date": "2012-08-22T13:16:00+02:00",
+		"text": "Ca dépend, j'en met parfois quand je fait de la full mousse ou quand j'utilise uniquement de la mousse à 33kg.  La, vu la rigidité de base de la mousse haute densité plus le petit jonc , je me dis que ce sera déja suffisant. Ya pas mal de tuto ou ils n' utilisent  pas de renfort.\n\n  A noter que je pourrai en mettre une de ce coté. Qu'en penses tu  bria ?"
+	},
+	{
+		"id": 77270,
+		"author": "briareos",
+		"date": "2012-08-22T13:22:00+02:00",
+		"text": "... j'ai tendance à toujours mettre des renforts en tissu, pour réduire le risque de vrillage ou de percement de la mousse par l'âme, mais je suis peut être extrémiste, ce n'est pas obligatoire."
+	},
+	{
+		"id": 77295,
+		"author": "Eowyn",
+		"date": "2012-08-23T13:35:00+02:00",
+		"text": "Je suis entrain de rassembler ce qu'il faut pour pouvoir commencer et je me pose une question à propos du DIP/Sikafill et autre produit du même nom avec les mêmes propriétés. Ils ne sont pas incolores? Du coup, comme ça se passe pour la peinture de l'arme si on utilise la formule 50/50 latex/DIP? Si on mélange la peinture à du Sikafill blanc, ça va pas être facil d'optenir du noir par exemple. Ou alors j'ai mal cherché et on peut en trouver de l'incolor?\n\nEdit : J'ai rien dit... je viens de voir sur le net qu'il existe du sikafill incolor. Je sens que ça va être galère pour en trouver, déjà que le sikafill tout court est une denrée rare."
+	},
+	{
+		"id": 77298,
+		"author": "Bigoute",
+		"date": "2012-08-23T14:24:00+02:00",
+		"text": "Pour ne pas faire de pub, les magasins comme [celui-ci](http://www.leroymerlin.fr/v3/p/produits/revetement-impermeabilisant-sikafill-incolore-4-l-sika-e94746#&xtmc=sikafill&xtcr=2) ou encore [celui-là](http://www.castorama.fr/store/Sikafill-Color-incolor-1L-prod4430031.html?navAction=jump&isSearchResult=true) en vendent, comme quoi, pas besoin d'aller chercher bien loin ;)"
+	},
+	{
+		"id": 77302,
+		"author": "Eowyn",
+		"date": "2012-08-23T15:14:00+02:00",
+		"text": "Pour un français peut-être. Moi je suis Suisse."
+	},
+	{
+		"id": 77304,
+		"author": "Tilleul",
+		"date": "2012-08-23T16:01:00+02:00",
+		"text": "Tu peux très bien faire ton arme completement en latex. Ca a aussi des avantages comme de pouvoir la réparer plus facilement.\n\nJ'ai une précision à demander, qu'utilisez vous comme guide de tracage quand vous utilisez un cutter ou un scalpel. (Ici à 45 degré) J'ai déja vu des gars en faire en mousse ou en bois mais je me demande si il n'y aurai pas moyen d'en trouver tout fait dans le commerce. (Les seuls guides que je trouve en magasin de brico sont ceux pour scie)"
+	},
+	{
+		"id": 77305,
+		"author": "Bigoute",
+		"date": "2012-08-23T16:07:00+02:00",
+		"text": "Personnellement j'utilise une ponceuse vibrante. Ca n'attaque pas autant qu'une ponceuse à bande, donc moins de risque d'erreur. C'est un peu plus long, mais le résultat me convient tout à fait, et ça fait des tranchants droits"
+	},
+	{
+		"id": 77307,
+		"author": "bomber-marc",
+		"date": "2012-08-23T17:20:00+02:00",
+		"text": "> Pour un français peut-être. Moi je suis Suisse.\n\nEn Suisse tout les bricolo que je connais vernissent leurs armes au vernis Coelan pour bateau, au lieu d'utiliser du Sikafill-qu'on-arrive-pas-à-trouver. Sauf erreur t'en as chez Swiss-Composite."
+	},
+	{
+		"id": 77314,
+		"author": "Eowyn",
+		"date": "2012-08-23T19:19:00+02:00",
+		"text": "Ok merci! Parce que je viens encore d'aller jeter un oeil dans un gros magasin de brico/construction, et je pense qu'ils devaient avoir la quasi totalité de l'assortiment des produits Sika, A L'EXEPTION DU Sikafill...\n\nJe vais chercher le Coelan pour bateau alors, j'aurais peut-être plus de chances.\n\nEt si je trouve vraiment pas, et bien mon arme sera full latex."
+	},
+	{
+		"id": 77317,
+		"author": "Bigoute",
+		"date": "2012-08-23T19:51:00+02:00",
+		"text": "Attention, je crois que vous vous etes mal compris. Eowyn tu veux du sika pour remplacer le latex, exacte ? Le vernis décrit par Bomber est, comme son nom l'indique, un vernis, pas un substitut au latex. Méfiance, méfiance :p"
+	},
+	{
+		"id": 77318,
+		"author": "Eowyn",
+		"date": "2012-08-23T20:03:00+02:00",
+		"text": "Non je chercher du Sika pour l'utiliser mélangé au latex, comme expliqué à plusieurs endroits sur ce forum. Pour la protection UV, éviter que les armes collents, que ça fasse moins facilement des grumeaux, etc...\n\nQuestion au niveau de l'épaisseur de l'arme, vu que j'ai trouvé les deux options. J'ai du tapis de sol de 10mm et j'ai trouvé une plaque de plasta (un équivalent) en 5mm. Du coup, une arme de 25mm de diamètre avec une ame de 8mm c'est raisonable? Ou bien vaut mieux 30mm ?"
+	},
+	{
+		"id": 77319,
+		"author": "Bigoute",
+		"date": "2012-08-23T20:27:00+02:00",
+		"text": "25 ça va très bien, j'en fais de 20mm moi et ça pose pas de soucis ^^ Du coup le vernis proposé par Bomber ne correspond pas à ce que tu recherches, enfin il ne me semble pas !"
+	},
+	{
+		"id": 77321,
+		"author": "bomber-marc",
+		"date": "2012-08-23T20:40:00+02:00",
+		"text": "> Pour la protection UV, éviter que les armes collents\n\nC'est bien pour ça qu'on vernis :D. Après, c'est clair que faut pas mélanger ça au latex, c'est plus old school comme technique :p"
+	},
+	{
+		"id": 77339,
+		"author": "Eowyn",
+		"date": "2012-08-26T10:51:00+02:00",
+		"text": "Bon je m'y suis mise, j'ai fais un max avec ce que j'ai appris sur ce forum et en me débrouillant avec les matériaux que j'ai réussi a trouver.\n\nJ'ai opté pour la forme américaine des pied de biche (j'assume mes références jusqu'au bout), il fait presque 80cm pour 3cm d'épais. L'ame est un tube (oui tube, j'ai pas trouvé du plein) de carbon de 8mm.\n\nJ'en suis là, prochaine étape, le latexage. Faites pas attention au masque, c'est une pièce de déco pour le fun, rien a voir avec une arme.\n\n*\\[image indisponible : amres002.jpg\\]*\n\nPour le détail, voila un peu comment j'ai fais. J'ai pas trouvé de mousse plus dense, alors j'ai renforcé la tête avec deux bandes de cuires (une entre chanque épaisseur de mousse). Et sur l'extérieur on voit que j'ai collé une bande de cuire dans l'arrondi pour consolider (aucune chance de tapper avec cette zone). Le tout le \"pend\" pas, c'est pas mal.\n\nVoila un petit schéma de comment c'est dedans. En bleu l'ame, en rouge le cuire.\n\n*\\[image indisponible : copiedeamres002.jpg\\]*\n\nVoila... vous trouvez comment?"
+	},
+	{
+		"id": 77382,
+		"author": "Tilleul",
+		"date": "2012-09-04T09:07:00+02:00",
+		"text": "Ouaip, il a l'air bien symétrique, tout ce qu'il faut. Fait attention par rapport au couche de latex chargées de rouge. Sur du noir, il en faut quelques unes au moin avant d'avoir un beau rouge (ou alors faire une couche de blanc pour faire ressortir une couche de rouge dessus)\n\nDe mon coté, je l'ai à demi foirée faute d'empressement (Faut pas finir ses armes quelques heures avant son départ en gn ;) )\n\nje posterai des photo dès que j'aurai fait le tri."
+	},
+	{
+		"id": 77384,
+		"author": "Eowyn",
+		"date": "2012-09-04T10:53:00+02:00",
+		"text": "J'avoue que pour la découpe, je me suis pas amusée à calculer un truc compliqué comme l'a proposé Briareos, mais j'ai tiré des lignes à la règle là où ça me semblait bien et j'ai découpé au cutter.\n\nPour le latexage je fais de mon mieux. Pour l'instant j'ai fais 2 (ou 3 je sais plus) couches nature + 4 couches de noir. Je fini le latexage ce weekend normalement. On voit pas mal la trace du pinceau, mais j'ai assez bien réussi à éviter les petites boulettes. (vive le produit vaiselle!)\n\nPour le rouge, j'hésite à d'abord tout peindre en gris métalisé puis mettre le rouge par dessus, comme ça si il couvre pas bien, ça fera un effet usé, comme si la peinture s'écaillait. Pi si non au pire, et bien je ferai plus de couches de couleur.\n\nArf, pas de bol Tilleul. Fais voir quand même, je suis intéressée de voir ce que ça donne chez toi."
+	},
+	{
+		"id": 77386,
+		"author": "Tilleul",
+		"date": "2012-09-04T11:22:00+02:00",
+		"text": "C'est vrai que si tu met du vernis au dessu, tu peux utiliser de la peinture pure, ce qui est plus facile (j'avais pas accès à mon sikafil, du coup j'ai du me contenter de latex teinté dans la masse) Avec du rouge sur du métallisé, tu peux essuyé une partie au chiffon pour donner de chouette effet usés."
+	},
+	{
+		"id": 77438,
+		"author": "Eowyn",
+		"date": "2012-09-09T16:18:00+02:00",
+		"text": "Voila j'ai fini. Je suis pas 100% satisfaite de mon effet \"peinture abimée\" mais bon c'est pas non plus évident de faire de genre d'effets avec du latex teinté... J'ai fais au mieux. Finalement une amie m'a prêté du verni pour latex qu'elle avait récupéré chez un pote à elle qui faisait des armes de GN. Alors bon, aucune idée de ce que c'était à la base vu qu'elle en avait dans une bouteille neutre, mais ça semble faire son effet. Au pire j'aurais peut-être le verni qui finira par se craqueler à la longue... on verra bien. L'important pour moi c'est que le latex ne colle plus.\n\nPlace aux photos :\n\n*\\[image indisponible : armes005.jpg\\]*\n\nAvec le couteau que j'ai fais en même temps.\n\n*\\[image indisponible : armes009.jpg\\]*\n\nVoila, maintenant plus qu'à espérer que ça passe le check d'arme... Normalement c'est bon, le seul détail qui m'inquiète un peu, c'est le bout de tissu encollé  qui protège la pointe de l'âme, on le sens sur la tranche quand on serre la mousse..."
+	},
+	{
+		"id": 77446,
+		"author": "bomber-marc",
+		"date": "2012-09-09T21:04:00+02:00",
+		"text": "Nice :)\n\nA voir avec tes orgas, mais un bout de tissu à priori ça devrait pas risquer grand chose ;)"
+	},
+	{
+		"id": 77451,
+		"author": "Eowyn",
+		"date": "2012-09-09T22:58:00+02:00",
+		"text": "Ouai mais la colle l'a pas mal durci, c'est pour ça que je m'inquiète un peu... En tous cas une chose est sure, c'est que l'âme n'est pas pête de bouger vu la quantité de colle contact qui la fait tenir."
+	}
+]
